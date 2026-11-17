@@ -10,11 +10,10 @@
 <script src="./pagefind/pagefind-component-ui.js" type="text/javascript"></script>
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <link href="https://cdn.jsdelivr.net/gh/sugina-dev/latin-modern-web@1.0.1/style/latinmodern-mono.css" rel="stylesheet"/>
-<link href="https://cdn.jsdelivr.net/gh/dTmC0945/Wb-LMS-WebBook-Infrastructure/flatweb.css" rel="stylesheet" type="text/css"/>
-<script async="true" crossorigin="anonymous" src="https://cdn.jsdelivr.net/gh/dTmC0945/Wb-LMS-WebBook-Infrastructure/flatweb.js"></script>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/default.min.css" rel="stylesheet"/>
+<link href="flatweb.css" rel="stylesheet" type="text/css"/>
+<script src="flatweb.js" type="text/javascript"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/base16/solarized-light.min.css" rel="stylesheet"/>
+<link href="style-code/gruvbox-light-hard.min.css" id="code-style" rel="stylesheet"/>
 <script src="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.js"></script>
 <link href="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.css" rel="stylesheet"/>
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
@@ -31,9 +30,9 @@
 <nav class="wide"> <div class="header"><div class="header-left"><span class="header-lecture-grade">B.Sc</span>
 <span class="header-lecture-name">Drive Technology</span>
 <span class="header-webBook">WebBook 2.1</span></div><div class="header-right"><span class="header-version">WS.2026</span>
-<span class="header-chapter">Transformers</span></div></div><div class="toc"><pagefind-modal-trigger></pagefind-modal-trigger><pagefind-modal></pagefind-modal><div class="toc-links"><a href="https://github.com/dTmC0945" title="Lecturer GitHub Repo"><i class="fab fa-github" style="font-size:20px"></i></a><a href="https://scholar.google.com/citations?view_op=list_works\&amp;hl=en\&amp;user=lxQGADMAAAAJ" title="Lecturer Google Scholar Page"><i class="fa-brands fa-google-scholar" style="font-size:20px"></i></a><a href="https://www.researchgate.net/profile/Daniel-Mcguiness-2" title="Lecturer ResearchGate Account"><i class="fa-brands fa-researchgate" style="font-size:20px"></i></a><a href="https://dtmc0945.github.io/Th-MCI-Thesis-Topics/" title="Lecturer Thesis Ideas for B.Sc and M.Sc"><i class="fa-solid fa-book" style="font-size:20px"></i></a><a href="https://github.com/dTmC0945/C-MCI-LaTeX-Class-mcidoc/tree/main" title="mcidoc LaTeX Standard"><i class="fa-regular fa-file-lines" style="font-size:20px"></i></a></div><hr/><span class="chapterToc"><span class="number"></span><span class="title"><a href="index.html#x2-10000">Entry Point</a></span></span><span class="chapterToc"><span class="number">1</span><span class="title"><a href="MagneticCircuitsandMaterials.html#x3-20001">Magnetic Circuits and Materials</a></span></span><span class="sectionToc"><span class="number">1.1</span><span class="title"><a href="AnOverviewonMagneticCircuits.html#x4-30001.1">An Overview on Magnetic Circuits</a></span></span><span class="subsectionToc"><span class="number">1.1.1</span><span class="title"><a href="AnOverviewonMagneticCircuits.html#x4-40001.1.1">Maxwell’s
-Equations</a></span></span><span class="sectionToc"><span class="number">1.2</span><span class="title"><a href="FluxLinkageInductanceandEnergy.html#x5-50001.2">Flux Linkage, Inductance, and Energy</a></span></span><span class="sectionToc"><span class="number">1.3</span><span class="title"><a href="MagneticMaterialProperties.html#x6-60001.3">Magnetic Material
-Properties</a></span></span><span class="subsectionToc"><span class="number">1.3.1</span><span class="title"><a href="MagneticMaterialProperties.html#x6-70001.3.1">Ferromagnetic Materials</a></span></span><span class="sectionToc"><span class="number">1.4</span><span class="title"><a href="ACExcitation.html#x7-80001.4">AC Excitation</a></span></span><span class="chapterToc"><span class="number">2</span><span class="title"><a href="Transformers.html#x8-110002">Transformers</a></span></span><span class="sectionToc"><span class="number">2.1</span><span class="title"><a href="TheStationaryElectricMachine.html#x9-120002.1">The
+<span class="header-chapter">Transformers</span></div></div><div class="toc"><pagefind-modal-trigger></pagefind-modal-trigger><pagefind-modal></pagefind-modal><div class="toc-links"><a href="https://github.com/dTmC0945" title="Lecturer GitHub Repo"><i class="fab fa-github" style="font-size:20px"></i></a><a href="https://scholar.google.com/citations?view_op=list_works\&amp;hl=en\&amp;user=lxQGADMAAAAJ" title="Lecturer Google Scholar Page"><i class="fa-brands fa-google-scholar" style="font-size:20px"></i></a><a href="https://www.researchgate.net/profile/Daniel-Mcguiness-2" title="Lecturer ResearchGate Account"><i class="fa-brands fa-researchgate" style="font-size:20px"></i></a><a href="https://dtmc0945.github.io/Th-MCI-Thesis-Topics/" title="Lecturer Thesis Ideas for B.Sc and M.Sc"><i class="fa-solid fa-book" style="font-size:20px"></i></a><a href="https://github.com/dTmC0945/C-MCI-LaTeX-Class-mcidoc/tree/main" title="mcidoc LaTeX Standard"><i class="fa-regular fa-file-lines" style="font-size:20px"></i></a></div><hr/><span class="chapterToc"><span class="number"></span><span class="title"><a href="index.html#x2-10000">Entry Point</a></span></span><span class="chapterToc"><span class="number">1</span><span class="title"><a href="MagneticCircuitsandMaterials.html#x3-20001">Magnetic  Circuits  and  Materials</a></span></span><span class="sectionToc"><span class="number">1.1</span><span class="title"><a href="AnOverviewonMagneticCircuits.html#x4-30001.1">An  Overview  on  Magnetic
+Circuits</a></span></span><span class="subsectionToc"><span class="number">1.1.1</span><span class="title"><a href="AnOverviewonMagneticCircuits.html#x4-40001.1.1">Maxwell’s Equations</a></span></span><span class="sectionToc"><span class="number">1.2</span><span class="title"><a href="FluxLinkageInductanceandEnergy.html#x5-50001.2">Flux Linkage, Inductance, and Energy</a></span></span><span class="sectionToc"><span class="number">1.3</span><span class="title"><a href="MagneticMaterialProperties.html#x6-60001.3">Magnetic
+Material Properties</a></span></span><span class="subsectionToc"><span class="number">1.3.1</span><span class="title"><a href="MagneticMaterialProperties.html#x6-70001.3.1">Ferromagnetic Materials</a></span></span><span class="sectionToc"><span class="number">1.4</span><span class="title"><a href="ACExcitation.html#x7-80001.4">AC Excitation</a></span></span><span class="chapterToc"><span class="number">2</span><span class="title"><a href="Transformers.html#x8-110002">Transformers</a></span></span><span class="sectionToc"><span class="number">2.1</span><span class="title"><a href="TheStationaryElectricMachine.html#x9-120002.1">The
 Stationary Electric Machine</a></span></span><span class="subsectionToc"><span class="number">2.1.1</span><span class="title"><a href="TheStationaryElectricMachine.html#x9-130002.1.1">An Overview of Transformers</a></span></span><span class="sectionToc"><span class="number">2.2</span><span class="title"><a href="AMathematicalModeloftheTransformer.html#x10-140002.2">A Mathematical
 Model of the Transformer</a></span></span><span class="subsectionToc"><span class="number">2.2.1</span><span class="title"><a href="AMathematicalModeloftheTransformer.html#x10-150002.2.1">Transformers under No-Load Conditions</a></span></span><span class="subsectionToc"><span class="number">2.2.2</span><span class="title"><a href="AMathematicalModeloftheTransformer.html#x10-160002.2.2">The Effect
 of Secondary Current on an Ideal Transformer</a></span></span><span class="subsectionToc"><span class="number">2.2.3</span><span class="title"><a href="AMathematicalModeloftheTransformer.html#x10-170002.2.3">Reactances and Types of Equivalent
@@ -41,45 +40,39 @@ Circuits</a></span></span><span class="sectionToc"><span class="number">2.3</spa
 Test</a></span></span><span class="sectionToc"><span class="number">2.4</span><span class="title"><a href="#x12-220002.4">Transformers in the Wild</a></span></span><span class="subsectionToc"><span class="number">2.4.1</span><span class="title"><a href="#x12-230002.4.1">Auto and Multiwinding Transformers</a></span></span><span class="subsectionToc"><span class="number">2.4.2</span><span class="title"><a href="#x12-270002.4.2">Poly-Phase
 Transformers</a></span></span><span class="subsectionToc"><span class="number">2.4.3</span><span class="title"><a href="#x12-290002.4.3">Voltage and Current Transformers</a></span></span><span class="chapterToc"><span class="number">3</span><span class="title"><a href="ElectromechanicEnergyConversion.html#x13-320003">Electromechanic Energy
 Conversion</a></span></span><span class="sectionToc"><span class="number">3.1</span><span class="title"><a href="ForcesandTorqueunderMagneticField.html#x14-330003.1">Forces and Torque under Magnetic Field</a></span></span><span class="subsectionToc"><span class="number">3.1.1</span><span class="title"><a href="ForcesandTorqueunderMagneticField.html#x14-340003.1.1">The Theory of Energy
-Balance</a></span></span><span class="subsectionToc"><span class="number">3.1.2</span><span class="title"><a href="ForcesandTorqueunderMagneticField.html#x14-360003.1.2">Energy in a Singly Excited Magnetic Circuit</a></span></span><span class="sectionToc"><span class="number">3.2</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-370003.2">Determining Force and
-Torque from Energy</a></span></span><span class="subsectionToc"><span class="number">3.2.1</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-380003.2.1">Linear Motion</a></span></span><span class="subsectionToc"><span class="number">3.2.2</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-390003.2.2">Rotating Motion</a></span></span><span class="subsectionToc"><span class="number">3.2.3</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-400003.2.3">Case Study: Inductance
-of a Solenoid</a></span></span><span class="sectionToc"><span class="number">3.3</span><span class="title"><a href="DeterminingMagneticForceandTorquefromCoEnergy.html#x16-410003.3">Determining Magnetic Force and Torque from Co-Energy</a></span></span><span class="subsectionToc"><span class="number">3.3.1</span><span class="title"><a href="DeterminingMagneticForceandTorquefromCoEnergy.html#x16-420003.3.1">Linear
-Motion</a></span></span><span class="subsectionToc"><span class="number">3.3.2</span><span class="title"><a href="DeterminingMagneticForceandTorquefromCoEnergy.html#x16-430003.3.2">Rotating Motion</a></span></span><span class="sectionToc"><span class="number">3.4</span><span class="title"><a href="MultiplyExcitedMagneticSystems.html#x17-440003.4">Multiply Excited Magnetic Systems</a></span></span><span class="subsectionToc"><span class="number">3.4.1</span><span class="title"><a href="MultiplyExcitedMagneticSystems.html#x17-450003.4.1">Linear
-Motion</a></span></span><span class="chapterToc"><span class="number">4</span><span class="title"><a href="RotatingMagneticFields.html#x18-460004">Rotating Magnetic Fields</a></span></span><span class="sectionToc"><span class="number">4.1</span><span class="title"><a href="FundamentalConcepts.html#x19-470004.1">Fundamental Concepts</a></span></span><span class="subsectionToc"><span class="number">4.1.1</span><span class="title"><a href="FundamentalConcepts.html#x19-480004.1.1">A Look at AC and DC
-Drives</a></span></span><span class="subsectionToc"><span class="number">4.1.2</span><span class="title"><a href="FundamentalConcepts.html#x19-510004.1.2">DC Machines</a></span></span><span class="sectionToc"><span class="number">4.2</span><span class="title"><a href="MMFofDistributedWindings.html#x20-520004.2">MMF of Distributed Windings</a></span></span><span class="subsectionToc"><span class="number">4.2.1</span><span class="title"><a href="MMFofDistributedWindings.html#x20-530004.2.1">AC Machines</a></span></span><span class="sectionToc"><span class="number">4.3</span><span class="title"><a href="MagneticFieldinRotatingMachinery.html#x21-540004.3">Magnetic
-Field in Rotating Machinery</a></span></span><span class="subsectionToc"><span class="number">4.3.1</span><span class="title"><a href="MagneticFieldinRotatingMachinery.html#x21-550004.3.1">Machines with Uniform Air-Gaps</a></span></span><span class="sectionToc"><span class="number">4.4</span><span class="title"><a href="DescribingRotatingMMFWavesinACMachines.html#x22-560004.4">Describing Rotating
-MMF Waves in AC Machines</a></span></span><span class="subsectionToc"><span class="number">4.4.1</span><span class="title"><a href="DescribingRotatingMMFWavesinACMachines.html#x22-570004.4.1">MMF Wave of a Single-Phase Winding</a></span></span><span class="subsectionToc"><span class="number">4.4.2</span><span class="title"><a href="DescribingRotatingMMFWavesinACMachines.html#x22-580004.4.2">MMF
-Wave of a Polyphase Winding</a></span></span><span class="sectionToc"><span class="number">4.5</span><span class="title"><a href="GeneratedVoltage.html#x23-600004.5">Generated Voltage</a></span></span><span class="subsectionToc"><span class="number">4.5.1</span><span class="title"><a href="GeneratedVoltage.html#x23-610004.5.1">AC Machines</a></span></span><span class="sectionToc"><span class="number">4.6</span><span class="title"><a href="TorqueinNonSalientPoleMachines.html#x24-620004.6">Torque
-in Non-Salient-Pole Machines</a></span></span><span class="subsectionToc"><span class="number">4.6.1</span><span class="title"><a href="TorqueinNonSalientPoleMachines.html#x24-630004.6.1">Coupled-Circuit Viewpoint</a></span></span><span class="subsectionToc"><span class="number">4.6.2</span><span class="title"><a href="TorqueinNonSalientPoleMachines.html#x24-640004.6.2">Magnetic Field
-Viewpoint</a></span></span><span class="sectionToc"><span class="number">4.7</span><span class="title"><a href="MaterialLimitations.html#x25-650004.7">Material Limitations</a></span></span><span class="subsectionToc"><span class="number">4.7.1</span><span class="title"><a href="MaterialLimitations.html#x25-660004.7.1">Magnetic Saturation</a></span></span><span class="subsectionToc"><span class="number">4.7.2</span><span class="title"><a href="MaterialLimitations.html#x25-670004.7.2">Leakage Flux</a></span></span><span class="chapterToc"><span class="number">5</span><span class="title"><a href="SynchronousMachines.html#x26-710005">Synchronous
-Machines</a></span></span><span class="sectionToc"><span class="number">5.1</span><span class="title"><a href="SynchronousMachines1.html#x27-720005.1">Synchronous Machines</a></span></span><span class="subsectionToc"><span class="number">5.1.1</span><span class="title"><a href="SynchronousMachines1.html#x27-730005.1.1">Construction</a></span></span><span class="subsectionToc"><span class="number">5.1.2</span><span class="title"><a href="SynchronousMachines1.html#x27-740005.1.2">Excitation</a></span></span><span class="subsectionToc"><span class="number">5.1.3</span><span class="title"><a href="SynchronousMachines1.html#x27-750005.1.3">Parallel
-Operation</a></span></span><span class="subsectionToc"><span class="number">5.1.4</span><span class="title"><a href="SynchronousMachines1.html#x27-760005.1.4">Starting Method</a></span></span><span class="sectionToc"><span class="number">5.2</span><span class="title"><a href="EquivalentCircuits.html#x28-770005.2">Equivalent Circuits</a></span></span><span class="subsectionToc"><span class="number">5.2.1</span><span class="title"><a href="EquivalentCircuits.html#x28-780005.2.1">The Rotor Self-Inductance</a></span></span><span class="subsectionToc"><span class="number">5.2.2</span><span class="title"><a href="EquivalentCircuits.html#x28-790005.2.2">Stator-to-Rotor
+Balance</a></span></span><span class="subsectionToc"><span class="number">3.1.2</span><span class="title"><a href="ForcesandTorqueunderMagneticField.html#x14-360003.1.2">Energy in a Singly Excited Magnetic Circuit</a></span></span><span class="sectionToc"><span class="number">3.2</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-370003.2">Determining Force
+and Torque from Energy</a></span></span><span class="subsectionToc"><span class="number">3.2.1</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-380003.2.1">Linear Motion</a></span></span><span class="subsectionToc"><span class="number">3.2.2</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-390003.2.2">Rotating Motion</a></span></span><span class="subsectionToc"><span class="number">3.2.3</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-400003.2.3">Case
+Study: Inductance of a Solenoid</a></span></span><span class="sectionToc"><span class="number">3.3</span><span class="title"><a href="DeterminingMagneticForceandTorquefromCoEnergy.html#x16-410003.3">Determining Magnetic Force and Torque from
+Co-Energy</a></span></span><span class="subsectionToc"><span class="number">3.3.1</span><span class="title"><a href="DeterminingMagneticForceandTorquefromCoEnergy.html#x16-420003.3.1">Linear Motion</a></span></span><span class="subsectionToc"><span class="number">3.3.2</span><span class="title"><a href="DeterminingMagneticForceandTorquefromCoEnergy.html#x16-430003.3.2">Rotating Motion</a></span></span><span class="sectionToc"><span class="number">3.4</span><span class="title"><a href="MultiplyExcitedMagneticSystems.html#x17-440003.4">Multiply Excited Magnetic
+Systems</a></span></span><span class="subsectionToc"><span class="number">3.4.1</span><span class="title"><a href="MultiplyExcitedMagneticSystems.html#x17-450003.4.1">Linear Motion</a></span></span><span class="chapterToc"><span class="number">4</span><span class="title"><a href="RotatingMagneticFields.html#x18-460004">Rotating Magnetic Fields</a></span></span><span class="sectionToc"><span class="number">4.1</span><span class="title"><a href="FundamentalConcepts.html#x19-470004.1">Fundamental Concepts</a></span></span><span class="subsectionToc"><span class="number">4.1.1</span><span class="title"><a href="FundamentalConcepts.html#x19-480004.1.1">A
+Look at AC and DC Drives</a></span></span><span class="subsectionToc"><span class="number">4.1.2</span><span class="title"><a href="FundamentalConcepts.html#x19-510004.1.2">DC Machines</a></span></span><span class="sectionToc"><span class="number">4.2</span><span class="title"><a href="MMFofDistributedWindings.html#x20-520004.2">MMF of Distributed Windings</a></span></span><span class="subsectionToc"><span class="number">4.2.1</span><span class="title"><a href="MMFofDistributedWindings.html#x20-530004.2.1">AC
+Machines</a></span></span><span class="sectionToc"><span class="number">4.3</span><span class="title"><a href="MagneticFieldinRotatingMachinery.html#x21-540004.3">Magnetic Field in Rotating Machinery</a></span></span><span class="subsectionToc"><span class="number">4.3.1</span><span class="title"><a href="MagneticFieldinRotatingMachinery.html#x21-550004.3.1">Machines with Uniform
+Air-Gaps</a></span></span><span class="sectionToc"><span class="number">4.4</span><span class="title"><a href="DescribingRotatingMMFWavesinACMachines.html#x22-560004.4">Describing Rotating MMF Waves in AC Machines</a></span></span><span class="subsectionToc"><span class="number">4.4.1</span><span class="title"><a href="DescribingRotatingMMFWavesinACMachines.html#x22-570004.4.1">MMF Wave
+of a Single-Phase Winding</a></span></span><span class="subsectionToc"><span class="number">4.4.2</span><span class="title"><a href="DescribingRotatingMMFWavesinACMachines.html#x22-580004.4.2">MMF Wave of a Polyphase Winding</a></span></span><span class="sectionToc"><span class="number">4.5</span><span class="title"><a href="GeneratedVoltage.html#x23-600004.5">Generated
+Voltage</a></span></span><span class="subsectionToc"><span class="number">4.5.1</span><span class="title"><a href="GeneratedVoltage.html#x23-610004.5.1">AC Machines</a></span></span><span class="sectionToc"><span class="number">4.6</span><span class="title"><a href="TorqueinNonSalientPoleMachines.html#x24-620004.6">Torque in Non-Salient-Pole Machines</a></span></span><span class="subsectionToc"><span class="number">4.6.1</span><span class="title"><a href="TorqueinNonSalientPoleMachines.html#x24-630004.6.1">Coupled-Circuit
+Viewpoint</a></span></span><span class="subsectionToc"><span class="number">4.6.2</span><span class="title"><a href="TorqueinNonSalientPoleMachines.html#x24-640004.6.2">Magnetic Field Viewpoint</a></span></span><span class="sectionToc"><span class="number">4.7</span><span class="title"><a href="MaterialLimitations.html#x25-650004.7">Material Limitations</a></span></span><span class="subsectionToc"><span class="number">4.7.1</span><span class="title"><a href="MaterialLimitations.html#x25-660004.7.1">Magnetic
+Saturation</a></span></span><span class="subsectionToc"><span class="number">4.7.2</span><span class="title"><a href="MaterialLimitations.html#x25-670004.7.2">Leakage     Flux</a></span></span><span class="chapterToc"><span class="number">5</span><span class="title"><a href="SynchronousMachines.html#x26-710005">Synchronous     Machines</a></span></span><span class="sectionToc"><span class="number">5.1</span><span class="title"><a href="SynchronousMachines1.html#x27-720005.1">Synchronous
+Machines</a></span></span><span class="subsectionToc"><span class="number">5.1.1</span><span class="title"><a href="SynchronousMachines1.html#x27-730005.1.1">Construction</a></span></span><span class="subsectionToc"><span class="number">5.1.2</span><span class="title"><a href="SynchronousMachines1.html#x27-740005.1.2">Excitation</a></span></span><span class="subsectionToc"><span class="number">5.1.3</span><span class="title"><a href="SynchronousMachines1.html#x27-750005.1.3">Parallel Operation</a></span></span><span class="subsectionToc"><span class="number">5.1.4</span><span class="title"><a href="SynchronousMachines1.html#x27-760005.1.4">Starting
+Method</a></span></span><span class="sectionToc"><span class="number">5.2</span><span class="title"><a href="EquivalentCircuits.html#x28-770005.2">Equivalent Circuits</a></span></span><span class="subsectionToc"><span class="number">5.2.1</span><span class="title"><a href="EquivalentCircuits.html#x28-780005.2.1">The Rotor Self-Inductance</a></span></span><span class="subsectionToc"><span class="number">5.2.2</span><span class="title"><a href="EquivalentCircuits.html#x28-790005.2.2">Stator-to-Rotor
 Mutual Inductance</a></span></span><span class="subsectionToc"><span class="number">5.2.3</span><span class="title"><a href="EquivalentCircuits.html#x28-800005.2.3">Synchronous Inductance</a></span></span><span class="subsectionToc"><span class="number">5.2.4</span><span class="title"><a href="EquivalentCircuits.html#x28-820005.2.4">Deriving the Equivalent
 Circuit</a></span></span><span class="sectionToc"><span class="number">5.3</span><span class="title"><a href="OpenandShortCircuitCharacteristics.html#x29-840005.3">Open and Short Circuit Characteristics</a></span></span><span class="subsectionToc"><span class="number">5.3.1</span><span class="title"><a href="OpenandShortCircuitCharacteristics.html#x29-850005.3.1">Open-Circuit Saturation
 and No-Load Rotational Losses</a></span></span><span class="subsectionToc"><span class="number">5.3.2</span><span class="title"><a href="OpenandShortCircuitCharacteristics.html#x29-860005.3.2">Short-Circuit Characteristic and Load
 Loss</a></span></span><span class="sectionToc"><span class="number">5.4</span><span class="title"><a href="SteadyStatePowerAngleCharacteristics.html#x30-870005.4">Steady-State Power-Angle Characteristics</a></span></span><span class="subsectionToc"><span class="number">5.4.1</span><span class="title"><a href="SteadyStatePowerAngleCharacteristics.html#x30-880005.4.1">Describing the Equivalent
 Circuit</a></span></span><span class="subsectionToc"><span class="number">5.4.2</span><span class="title"><a href="SteadyStatePowerAngleCharacteristics.html#x30-890005.4.2">The Power Relation</a></span></span><span class="sectionToc"><span class="number">5.5</span><span class="title"><a href="SteadyStateOperatingCharacteristics.html#x31-900005.5">Steady-State Operating Characteristics</a></span></span><span class="subsectionToc"><span class="number">5.5.1</span><span class="title"><a href="SteadyStateOperatingCharacteristics.html#x31-910005.5.1">Capability
-Curves</a></span></span><span class="subsectionToc"><span class="number">5.5.2</span><span class="title"><a href="SteadyStateOperatingCharacteristics.html#x31-920005.5.2">V-Curves</a></span></span><span class="chapterToc"><span class="number">6</span><span class="title"><a href="InductionMachines.html#x32-940006">Induction Machines</a></span></span><span class="sectionToc"><span class="number">6.1</span><span class="title"><a href="PolyphaseInductionMachines.html#x33-950006.1">Polyphase Induction Machines</a></span></span><span class="subsectionToc"><span class="number">6.1.1</span><span class="title"><a href="PolyphaseInductionMachines.html#x33-960006.1.1">Speed
-Analysis</a></span></span><span class="subsectionToc"><span class="number">6.1.2</span><span class="title"><a href="PolyphaseInductionMachines.html#x33-970006.1.2">Torque Behaviour</a></span></span><span class="subsectionToc"><span class="number">6.1.3</span><span class="title"><a href="PolyphaseInductionMachines.html#x33-980006.1.3">Current and Flux Flow</a></span></span><span class="sectionToc"><span class="number">6.2</span><span class="title"><a href="InductionMachineEquivalentCircuit.html#x34-990006.2">Induction Machine
-Equivalent Circuit</a></span></span><span class="subsectionToc"><span class="number">6.2.1</span><span class="title"><a href="InductionMachineEquivalentCircuit.html#x34-1020006.2.1">Analysing the Equivalent Circuit</a></span></span><span class="subsectionToc"><span class="number">6.2.2</span><span class="title"><a href="InductionMachineEquivalentCircuit.html#x34-1030006.2.2">Determining
-Power and Torque</a></span></span><span class="sectionToc"><span class="number">6.3</span><span class="title"><a href="ParametersTests.html#x35-1040006.3">Parameters Tests</a></span></span><span class="subsectionToc"><span class="number">6.3.1</span><span class="title"><a href="ParametersTests.html#x35-1050006.3.1">No-Load Test</a></span></span><span class="subsectionToc"><span class="number">6.3.2</span><span class="title"><a href="ParametersTests.html#x35-1080006.3.2">Blocked-Rotor
-Test</a></span></span><span class="sectionToc"><span class="number">6.4</span><span class="title"><a href="EffectsofRotorResistance.html#x36-1090006.4">Effects of Rotor Resistance</a></span></span><span class="subsectionToc"><span class="number">6.4.1</span><span class="title"><a href="EffectsofRotorResistance.html#x36-1100006.4.1">Wound-Rotor Machines</a></span></span><span class="subsectionToc"><span class="number">6.4.2</span><span class="title"><a href="EffectsofRotorResistance.html#x36-1110006.4.2">Deep-Bar
-and Double-Squirrel-Cage Rotors</a></span></span><span class="subsectionToc"><span class="number">6.4.3</span><span class="title"><a href="EffectsofRotorResistance.html#x36-1130006.4.3">Motor-Application Considerations and
-Classes</a></span></span><span class="appendixToc"><span class="number">A</span><span class="title"><a href="SIUnit.html#x37-118000A">SI Unit</a></span></span><span class="sectionToc"><span class="number">A.1</span><span class="title"><a href="AnIntroductiontoScientificQuantification.html#x38-119000A.1">An Introduction to Scientific Quantification</a></span></span><span class="subsectionToc"><span class="number">A.1.1</span><span class="title"><a href="AnIntroductiontoScientificQuantification.html#x38-120000A.1.1">A Historical
-Background</a></span></span><span class="subsectionToc"><span class="number">A.1.2</span><span class="title"><a href="AnIntroductiontoScientificQuantification.html#x38-121000A.1.2">Base Units</a></span></span><span class="subsectionToc"><span class="number">A.1.3</span><span class="title"><a href="AnIntroductiontoScientificQuantification.html#x38-124000A.1.3">Decimal Multiples and Sub-multiples of SI
-Units</a></span></span><span class="subsectionToc"><span class="number">A.1.4</span><span class="title"><a href="AnIntroductiontoScientificQuantification.html#x38-127000A.1.4">Expressing the Values of Quantities</a></span></span><span class="appendixToc"><span class="number">B</span><span class="title"><a href="DimensionalAnalysis.html#x39-128000B">Dimensional Analysis</a></span></span><span class="sectionToc"><span class="number">B.1</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-129000B.1">Physical
-Quantities and Equations</a></span></span><span class="subsectionToc"><span class="number">B.1.1</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-130000B.1.1">Physical properties</a></span></span><span class="subsectionToc"><span class="number">B.1.2</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-131000B.1.2">Physical Quantities
-and Base Quantities</a></span></span><span class="subsectionToc"><span class="number">B.1.3</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-132000B.1.3">Unit and numerical value</a></span></span><span class="subsectionToc"><span class="number">B.1.4</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-133000B.1.4">Derived quantities,
-dimensions, and dimensionless quantities</a></span></span><span class="subsectionToc"><span class="number">B.1.5</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-134000B.1.5">Physical Equations and Constants,
-Dimensional homogeneity</a></span></span><span class="subsectionToc"><span class="number">B.1.6</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-137000B.1.6">Systems of units</a></span></span><span class="subsectionToc"><span class="number">B.1.7</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-141000B.1.7">Recapitulation</a></span></span><span class="sectionToc"><span class="number">B.2</span><span class="title"><a href="ThePrincipleofDimensionalAnalysis.html#x41-142000B.2">The Principle
-of Dimensional Analysis</a></span></span><span class="subsectionToc"><span class="number">B.2.1</span><span class="title"><a href="ThePrincipleofDimensionalAnalysis.html#x41-143000B.2.1">The steps of dimensional analysis and Buckingham’s
-<math display="inline"><mi>Π</mi></math>-theorem</a></span></span><span class="subsectionToc"><span class="number">B.2.2</span><span class="title"><a href="ThePrincipleofDimensionalAnalysis.html#x41-148000B.2.2">An
-example: Deformation of an elastic ball striking a wall</a></span></span><span class="subsectionToc"><span class="number">B.2.3</span><span class="title"><a href="ThePrincipleofDimensionalAnalysis.html#x41-153000B.2.3">On the Utility and Difficulties
-of Dimensional Analysis</a></span></span><span class="subsectionToc"><span class="number">B.2.4</span><span class="title"><a href="ThePrincipleofDimensionalAnalysis.html#x41-163000B.2.4">When Independent Quantities Have Fixed Values</a></span></span>
-<div class="nav-footer"><div class="nav-footer-left"><span class="nav-footer-lecture">D. T. McGuiness, PhD</span> ˙<span class="nav-footer-webBook"><b>Last Updated:</b> 29.9.2026, at 14:47.</span></div></div><p class="nav-comments">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </p></div></nav>
+Curves</a></span></span><span class="subsectionToc"><span class="number">5.5.2</span><span class="title"><a href="SteadyStateOperatingCharacteristics.html#x31-920005.5.2">V-Curves</a></span></span><span class="sectionToc"><span class="number">5.6</span><span class="title"><a href="AStudyindqAxisTheory.html#x32-940005.6">A Study in dq-Axis Theory</a></span></span><span class="subsectionToc"><span class="number">5.6.1</span><span class="title"><a href="AStudyindqAxisTheory.html#x32-950005.6.1">FLux and MMF Waves</a></span></span><span class="subsectionToc"><span class="number">5.6.2</span><span class="title"><a href="AStudyindqAxisTheory.html#x32-980005.6.2">Phasor
+Diagrams for Salient-Pole Machines</a></span></span><span class="subsectionToc"><span class="number">5.6.3</span><span class="title"><a href="AStudyindqAxisTheory.html#x32-990005.6.3">Power Angle Characteristics</a></span></span><span class="sectionToc"><span class="number">5.7</span><span class="title"><a href="PermanentMagnetACMachines.html#x33-1000005.7">Permanent Magnet
+AC Machines</a></span></span><span class="subsectionToc"><span class="number">5.7.1</span><span class="title"><a href="PermanentMagnetACMachines.html#x33-1010005.7.1">Merits and Demerits</a></span></span><span class="subsectionToc"><span class="number">5.7.2</span><span class="title"><a href="PermanentMagnetACMachines.html#x33-1020005.7.2">Case Study: A Machine with Permanent
+Magnets</a></span></span><span class="subsectionToc"><span class="number">5.7.3</span><span class="title"><a href="PermanentMagnetACMachines.html#x33-1040005.7.3">Interior Magnet Design</a></span></span><span class="subsectionToc"><span class="number">5.7.4</span><span class="title"><a href="PermanentMagnetACMachines.html#x33-1050005.7.4">Applications</a></span></span><span class="chapterToc"><span class="number">6</span><span class="title"><a href="InductionMachines.html#x34-1060006">Induction Machines</a></span></span><span class="sectionToc"><span class="number">6.1</span><span class="title"><a href="PolyphaseInductionMachines.html#x35-1070006.1">Polyphase
+Induction Machines</a></span></span><span class="subsectionToc"><span class="number">6.1.1</span><span class="title"><a href="PolyphaseInductionMachines.html#x35-1080006.1.1">Speed Analysis</a></span></span><span class="subsectionToc"><span class="number">6.1.2</span><span class="title"><a href="PolyphaseInductionMachines.html#x35-1090006.1.2">Torque Behaviour</a></span></span><span class="subsectionToc"><span class="number">6.1.3</span><span class="title"><a href="PolyphaseInductionMachines.html#x35-1100006.1.3">Current and
+Flux Flow</a></span></span><span class="sectionToc"><span class="number">6.2</span><span class="title"><a href="InductionMachineEquivalentCircuit.html#x36-1110006.2">Induction Machine Equivalent Circuit</a></span></span><span class="subsectionToc"><span class="number">6.2.1</span><span class="title"><a href="InductionMachineEquivalentCircuit.html#x36-1140006.2.1">Analysing the Equivalent
+Circuit</a></span></span><span class="subsectionToc"><span class="number">6.2.2</span><span class="title"><a href="InductionMachineEquivalentCircuit.html#x36-1150006.2.2">Determining Power and Torque</a></span></span><span class="sectionToc"><span class="number">6.3</span><span class="title"><a href="ParametersTests.html#x37-1160006.3">Parameters Tests</a></span></span><span class="subsectionToc"><span class="number">6.3.1</span><span class="title"><a href="ParametersTests.html#x37-1170006.3.1">No-Load
+Test</a></span></span><span class="subsectionToc"><span class="number">6.3.2</span><span class="title"><a href="ParametersTests.html#x37-1200006.3.2">Blocked-Rotor Test</a></span></span><span class="sectionToc"><span class="number">6.4</span><span class="title"><a href="EffectsofRotorResistance.html#x38-1210006.4">Effects of Rotor Resistance</a></span></span><span class="subsectionToc"><span class="number">6.4.1</span><span class="title"><a href="EffectsofRotorResistance.html#x38-1220006.4.1">Wound-Rotor
+Machines</a></span></span><span class="subsectionToc"><span class="number">6.4.2</span><span class="title"><a href="EffectsofRotorResistance.html#x38-1230006.4.2">Deep-Bar and Double-Squirrel-Cage Rotors</a></span></span><span class="subsectionToc"><span class="number">6.4.3</span><span class="title"><a href="EffectsofRotorResistance.html#x38-1250006.4.3">Motor-Application
+Considerations and Classes</a></span></span>
+<div class="nav-footer"><div class="nav-footer-left"><span class="nav-footer-lecture">D. T. McGuiness, PhD</span>
+<span class="nav-footer-webBook"><b>Last Updated:</b> 16.11.2026, at 20:22.</span></div></div><p class="nav-comments">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </p></div></nav>
 <article class="chapter">
-<nav class="crosslinks-top"> <span class="nav-button"><i class="fa-solid fa-caret-right"></i><a class="nav-link" href="ElectromechanicEnergyConversion.html">Chapter: Electromechanic
-Energy Conversion</a></span><span class="nav-button"><i class="fa-solid fa-caret-left"></i><a class="nav-link" href="UnderstandingTransformerBehaviour.html">Understanding Transformer Behaviour</a></span><span class="nav-button"><i class="fa-solid fa-caret-up"></i><a class="nav-link" href="Transformers.html#TransformersintheWild.html">Chapter: Transformers</a></span><span class="nav-button">
+<nav class="crosslinks-top"> <span class="nav-button"><i class="fa-solid fa-caret-right"></i><a class="nav-link" href="ElectromechanicEnergyConversion.html">Chapter: Electromechanic Energy Conversion</a></span><span class="nav-button"><i class="fa-solid fa-caret-left"></i><a class="nav-link" href="UnderstandingTransformerBehaviour.html">Understanding Transformer Behaviour</a></span><span class="nav-button"><i class="fa-solid fa-caret-up"></i><a class="nav-link" href="Transformers.html#TransformersintheWild.html">Chapter: Transformers</a></span><span class="nav-button">
 <a href="index.html" rel="index" title="Visit Entry Point">
 <i class="fa-solid fa-table-list">
 </i>
@@ -89,20 +82,19 @@ Energy Conversion</a></span><span class="nav-button"><i class="fa-solid fa-caret
 <i class="fa-brands fa-git-alt"></i>
 <span class="nav-info">Visit Material GitHub Repo</span>
 </a></span></nav>
-<div class="section-header"> <h3 id="header-section-2.4"> <a class="pdf-icon" href="DriveTechnologyLectureBook.pdf#section.2.4"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a> <span class="number">2.4</span> <span class="title"> <a id="x12-220002.4"></a>Transformers in the
+<div class="section-header"><h3 id="header-section-2.4"><span class="number">2.4</span><a class="pdf-icon" href="DriveTechnologyLectureBook.pdf#section.2.4"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x12-220002.4"></a>Transformers in the
 Wild</span></h3></div>
 <p class="noindent">We’ve now developed the necessary mathematical and conceptual understanding required to
 appreciate the utility of transformers and as we can imagine, there are a wide variety of
 transformer types available which are designed for specific purposes which this section aims to
 cover.
 </p>
-<p class="noindent"><div class="subsection-header"> <h4 id="header-subsection-2.4.1"> <a class="pdf-icon" href="DriveTechnologyLectureBook.pdf#subsection.2.4.1"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="number">2.4.1</span> <span class="title"> <a id="x12-230002.4.1"></a>Auto and Multiwinding Transformers</span></h4></div>
-</p><p class="noindent">The core concept we have developed up to now were for two-winding transformers only. However, these
+<div class="subsection-header"><h4 id="header-subsection-2.4.1"><span class="number">2.4.1</span><a class="pdf-icon" href="DriveTechnologyLectureBook.pdf#subsection.2.4.1"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x12-230002.4.1"></a>Auto and Multiwinding Transformers</span></h4></div>
+<p class="noindent">The core concept we have developed up to now were for two-winding transformers only. However, these
 can also be applied to transformers with other winding configurations such as <b>auto-transformers</b> and
 <b>multi-winding</b> transformers which will be the focus here.
 </p>
-<p class="noindent"><h5 class="subsubsectionHead" id="header-subsubsection-2"> <a id="x12-24000"></a>AutoTransformers</h5>
-</p>
+<div class="subsubsection-header"><h5 id="header-subsubsection-2.4.1.2"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x12-24000"></a>AutoTransformers</span></h5></div>
 <div class="sidenote"> <span class="figure">
 <p class="noindent"> <img alt="PIC" src="figures/Transformers/figures-12.png" style=""/> <a id="x12-24001r10"></a>
 </p>
@@ -118,7 +110,7 @@ on the primary and secondary windings respectively. The same transformation effe
 currents, and impedances can also be obtained when these windings are connected as shown in
 <b>Fig.</b> <a href="#x12-24001r10">2.10</a>b.
 </p>
-<div class="warning"><div class="warning-upper">Warning</div><div class="body">
+<div class="block-minor warning"><div class="body">
 <p class="noindent">In <b>Fig.</b> <a href="#x12-24001r10">2.10</a>b, winding <i>bc</i> is common to both the primary and secondary circuits. </p></div></div>
 <p class="noindent">This type of transformer is called an <b>autotransformer</b>. From construction point of view, it is little
 more than a normal transformer connected in a special way.
@@ -127,7 +119,7 @@ isolated</b> whereas those of the autotransformer are connected directly togethe
 autotransformer connection, winding <i>ab</i> must be provided with <span class="alert">extra insulation</span> as it must be insulated against the full
 maximum voltage of the autotransformer.
 </p>
-<div class="knowledge"><div class="knowledge-upper">Knowledge</div><div class="body">
+<div class="block-minor knowledge"><div class="body">
 <p class="noindent">They have lower leakage reactances, lower losses, and smaller exciting current and cost
 less than two-winding transformers when the voltage ratio does not differ too greatly from
 <math display="inline"><mn>1</mn><mo class="MathClass-rel" stretchy="false"> :</mo> <mn>1</mn></math>.
@@ -141,8 +133,8 @@ as:
 </p><math display="block"><mtable class="align-star" columnalign="left" displaystyle="true">
 <mtr><mtd class="align-odd" columnalign="right"><mstyle class="text"><mtext>Low-Voltage</mtext></mstyle></mtd>
 <mtd class="align-even"><mspace width="2em"></mspace></mtd>
-<mtd class="align-odd" columnalign="right"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>V</mi> </mrow><mrow><msub><mrow><mi>L</mi></mrow><mrow>
-<mstyle class="text"><mtext class="textup" mathvariant="normal">rated</mtext></mstyle></mrow></msub></mrow><mrow></mrow></msubsup></mstyle></mtd>
+<mtd class="align-odd" columnalign="right"><msubsup><mrow><mi>V</mi> </mrow><mrow><msub><mrow><mi>L</mi></mrow><mrow>
+<mstyle class="text"><mtext class="textup" mathvariant="normal">rated</mtext></mstyle></mrow></msub></mrow><mrow></mrow></msubsup></mtd>
 <mtd class="align-even"> <mo class="MathClass-rel" stretchy="false">=</mo> <msub><mrow><mi>V</mi> </mrow><mrow><msub><mrow><mn>1</mn></mrow><mrow>
 <mstyle class="text"><mtext class="textup" mathvariant="normal">rated</mtext></mstyle></mrow></msub></mrow></msub><mspace width="2em"></mspace></mtd>
 <mtd class="align-label" columnalign="right"></mtd>
@@ -151,17 +143,14 @@ as:
 <mtd class="align-label">
 <mspace width="2em"></mspace></mtd></mtr><mtr><mtd class="align-odd" columnalign="right"><mstyle class="text"><mtext>High-Voltage</mtext></mstyle></mtd>
 <mtd class="align-even"><mspace width="2em"></mspace></mtd>
-<mtd class="align-odd" columnalign="right"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>V</mi> </mrow><mrow><msub><mrow><mi>H</mi></mrow><mrow>
-<mstyle class="text"><mtext class="textup" mathvariant="normal">rated</mtext></mstyle></mrow></msub></mrow><mrow></mrow></msubsup></mstyle></mtd>
-<mtd class="align-even"> <mo class="MathClass-rel" stretchy="false">=</mo> <mstyle style="color:#FF0000;"><msubsup><mrow><mi>V</mi> </mrow><mrow><msub><mrow><mn>1</mn></mrow><mrow>
-<mstyle class="text"><mtext class="textup" mathvariant="normal">rated</mtext></mstyle></mrow></msub></mrow><mrow></mrow></msubsup></mstyle> <mo class="MathClass-bin" stretchy="false">+</mo> <mstyle style="color:#FF0000;"><msubsup><mrow><mi>V</mi> </mrow><mrow><msub><mrow><mn>2</mn></mrow><mrow>
-<mstyle class="text"><mtext class="textup" mathvariant="normal">rated</mtext></mstyle></mrow></msub></mrow><mrow></mrow></msubsup></mstyle> <mo class="MathClass-rel" stretchy="false">=</mo><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mfrac><mrow><mstyle style="color:#FF0000;"><msubsup><mrow><mi>N</mi></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup></mstyle>
-<mo class="MathClass-bin" stretchy="false">+</mo> <mstyle style="color:#FF0000;"><msubsup><mrow><mi>N</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle></mrow>
-<mrow>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mi>N</mi></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup></mstyle>
-</mrow>
-</mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup><mstyle style="color:#FF0000;"><msubsup><mrow><mi>V</mi> </mrow><mrow><msub><mrow><mi>L</mi></mrow><mrow>
-<mstyle class="text"><mtext class="textup" mathvariant="normal">rated</mtext></mstyle></mrow></msub></mrow><mrow></mrow></msubsup></mstyle><mspace width="2em"></mspace></mtd>
+<mtd class="align-odd" columnalign="right"><msubsup><mrow><mi>V</mi> </mrow><mrow><msub><mrow><mi>H</mi></mrow><mrow>
+<mstyle class="text"><mtext class="textup" mathvariant="normal">rated</mtext></mstyle></mrow></msub></mrow><mrow></mrow></msubsup></mtd>
+<mtd class="align-even"> <mo class="MathClass-rel" stretchy="false">=</mo> <msubsup><mrow><mi>V</mi> </mrow><mrow><msub><mrow><mn>1</mn></mrow><mrow>
+<mstyle class="text"><mtext class="textup" mathvariant="normal">rated</mtext></mstyle></mrow></msub></mrow><mrow></mrow></msubsup> <mo class="MathClass-bin" stretchy="false">+</mo> <msubsup><mrow><mi>V</mi> </mrow><mrow><msub><mrow><mn>2</mn></mrow><mrow>
+<mstyle class="text"><mtext class="textup" mathvariant="normal">rated</mtext></mstyle></mrow></msub></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mfrac><mrow><msubsup><mrow><mi>N</mi></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup> <mo class="MathClass-bin" stretchy="false">+</mo> <msubsup><mrow><mi>N</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mrow>
+<mrow><msubsup><mrow>
+<mi>N</mi></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup></mrow></mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup><msubsup><mrow><mi>V</mi> </mrow><mrow><msub><mrow><mi>L</mi></mrow><mrow>
+<mstyle class="text"><mtext class="textup" mathvariant="normal">rated</mtext></mstyle></mrow></msub></mrow><mrow></mrow></msubsup><mspace width="2em"></mspace></mtd>
 <mtd class="align-label" columnalign="right"></mtd>
 <mtd class="align-label"><mspace width="2em"></mspace></mtd>
 <mtd class="align-label" columnalign="right"></mtd>
@@ -173,8 +162,7 @@ autotransformer is equal to <math display="inline"><mo class="MathClass-open" st
 times that of the two-winding transformer, although the actual power processed by the transformer will
 <b>NOT</b> increase over that of the standard two-winding connection.
 </p>
-<p class="noindent"><h5 class="subsubsectionHead" id="header-subsubsection-3"> <a id="x12-25000"></a>Multiwinding Transformers</h5>
-</p>
+<div class="subsubsection-header"><h5 id="header-subsubsection-2.4.1.3"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x12-25000"></a>Multiwinding Transformers</span></h5></div>
 <div class="sidenote"> <span class="figure">
 <a id="x12-25001r12"></a>
 <figcaption class="caption"><span class="id">Figure 2.12: </span><span class="content">An example of a distribution transformer use for street-lighting purposes.                     </span></figcaption>
@@ -183,7 +171,7 @@ times that of the two-winding transformer, although the actual power processed b
 <p class="noindent"></p></div>
 <p class="noindent">Transformers having three (<span class="alert">3</span>) or more windings, known as <b>multi-winding</b> or <b>multi-circuit</b>
 transformers, are often used to interconnect three or more circuits which may have different <span class="margin-block">voltages.
-<span class="margin-comment"><span class="ellipsis">[49]</span>
+<span class="margin-comment"><a class="ellipsis" href="#m-ref-49">[49]</a>
 <span class="sidenote">For these applications a multiwinding transformer costs less and is more efficient than an equivalent
 number of two-winding transformers.</span></span></span>
 </p><p class="noindent">Transformers having a primary and multiple secondaries are frequently found in multiple-output <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:dc">DC</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:dc">Direct
@@ -199,14 +187,14 @@ windings, while electric ranges, domestic hot-water heaters, clothes-dryers, and
 <math display="inline"><mn>2</mn><mn>4</mn><mn>0</mn></math> <math display="inline"><mstyle mathvariant="normal"><mi>V</mi></mstyle></math>
 power from the series-connected secondaries.
 </p>
-<p class="noindent"><span class="paragraphHead"> <a id="x12-26000"></a>Distribution Systems</span>
-In a similar fashion, a large distribution system can be supplied through a three-phase bank of
+<div class="paragraph-header"><h6 id="header-paragraph-2.4.1.3.3"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x12-26000"></a>Distribution Systems</span></h6></div>
+<p class="noindent">In a similar fashion, a large distribution system can be supplied through a three-phase bank of
 multiwinding transformers from two or more transmission systems having different voltages. In
 addition, the three-phase transformer banks used to interconnect two transmission systems of different
 voltages often have a third, or tertiary, set of windings to provide voltage for auxiliary power purposes
 in substations or to supply a local distribution system.
 </p><p class="noindent">Static capacitors or synchronous condensers can be connected to the tertiary
-windings for power factor correction or voltage <span class="margin-block">regulation. <span class="margin-comment"><span class="ellipsis">[50]</span>
+windings for power factor correction or voltage <span class="margin-block">regulation. <span class="margin-comment"><a class="ellipsis" href="#m-ref-50">[50]</a>
 <span class="sidenote">Sometimes
 <math display="inline"><mi mathvariant="normal">Δ</mi></math>-connected
 tertiary windings are put on three-phase banks to provide a low-impedance path for third harmonic
@@ -216,7 +204,7 @@ of the issues arising in the use of multiwinding transformers are associated wit
 among circuits. These problems can be solved by an equivalent circuit technique mentioned
 previously.
 </p>
-<div class="info-block" id="info-block-2.13"> <a class="copiable-link" href="#info-block-2.13"> ¶</a> <span class="info-upper"> <span class="info-header"> <b>Information 2.<a id="x12-26001r13"></a>13: </b> </span> <span class="info-title"> Utility Comes at a Cost of Complexity </span> </span> <div class="body">
+<dl class="def-block block-major info-block"> <a class="copiable-link" href="#info-block-2.13" id="info-block-2.13"> ¶</a> <dt class="def-line"> <span class="upper"> <span class="header"> <b>Information 2.<a id="x12-26001r13"></a>13: </b> </span> <span class="title"> Utility Comes at a Cost of Complexity </span> </span> <input class="body-button" type="button" value="Show/Hide"/> </dt> <dd class="body">
 <p class="noindent">Unfortunately equivalent circuits of multi-winding transformers are more complicated as they must take
 into account the leakage impedances associated with each pair of windings. Typically, in these
 equivalent circuits, all quantities are referred to a common base by use of the appropriate turns ratios
@@ -225,10 +213,10 @@ as referring factors. </p>
 <p class="noindent"> 
 The <span class="alert">exciting current is generally neglected</span> in modelling for simplicity.
 </p>
-</div></div>
-<p class="noindent"><div class="subsection-header"> <h4 id="header-subsection-2.4.2"> <a class="pdf-icon" href="DriveTechnologyLectureBook.pdf#subsection.2.4.2"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="number">2.4.2</span> <span class="title"> <a id="x12-270002.4.2"></a>Poly-Phase Transformers</span></h4></div>
-</p><p class="noindent">One of the more practical applications of transformers are, of course in the use of the grid. Given most
-supplied energy across vast distances are <span class="margin-block">poly-phase, <span class="margin-comment"><span class="ellipsis">[51]</span>
+</dd></dl>
+<div class="subsection-header"><h4 id="header-subsection-2.4.2"><span class="number">2.4.2</span><a class="pdf-icon" href="DriveTechnologyLectureBook.pdf#subsection.2.4.2"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x12-270002.4.2"></a>Poly-Phase Transformers</span></h4></div>
+<p class="noindent">One of the more practical applications of transformers are, of course in the use of the grid. Given most
+supplied energy across vast distances are <span class="margin-block">poly-phase, <span class="margin-comment"><a class="ellipsis" href="#m-ref-51">[51]</a>
 <span class="sidenote">Disregarding specialty cases, this is mostly
 three.</span></span></span> we require the use of poly-phase transformers to <b>step-up</b> or <b>step-down</b> voltages as
 required.
@@ -243,21 +231,21 @@ four (<span class="alert">4</span>) ways shown in <b>Fig.</b> <a href="#x12-27
 <b>primaries</b>, those at the right are the <b>secondaries</b>, and any primary winding in one transformer
 corresponds to the secondary winding drawn parallel to it.
 </p><p class="noindent">Also shown are the voltages and currents resulting from balanced impressed primary line-to-line voltages
-(<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>V</mi> </mrow><mrow><mi>L</mi><mi>L</mi></mrow><mrow></mrow></msubsup></mstyle></math>) and line currents
-(<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>I</mi></mrow><mrow><mi>L</mi><mi>L</mi></mrow><mrow></mrow></msubsup></mstyle></math>) when the ratio of
-primary-to-secondary turns is <math display="inline"><mstyle class="text"><mtext></mtext><mstyle class="math"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>N</mi></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup></mstyle></mstyle><mtext></mtext><mstyle class="math"></mstyle><mtext></mtext><mstyle class="math"><mo class="MathClass-bin" stretchy="false">/</mo></mstyle><mtext></mtext><mstyle class="math"></mstyle><mtext></mtext><mstyle class="math"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>N</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle></mstyle><mtext></mtext></mstyle> <mo class="MathClass-rel" stretchy="false">=</mo> <mi>a</mi></math>
+(<math display="inline"><msubsup><mrow><mi>V</mi> </mrow><mrow><mi>L</mi><mi>L</mi></mrow><mrow></mrow></msubsup></math>) and line currents
+(<math display="inline"><msubsup><mrow><mi>I</mi></mrow><mrow><mi>L</mi><mi>L</mi></mrow><mrow></mrow></msubsup></math>) when the ratio of
+primary-to-secondary turns is <math display="inline"><mstyle class="text"><mtext></mtext><mstyle class="math"><msubsup><mrow><mi>N</mi></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup></mstyle><mtext></mtext><mstyle class="math"></mstyle><mtext></mtext><mstyle class="math"><mo class="MathClass-bin" stretchy="false">/</mo></mstyle><mtext></mtext><mstyle class="math"></mstyle><mtext></mtext><mstyle class="math"><msubsup><mrow><mi>N</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle><mtext></mtext></mstyle> <mo class="MathClass-rel" stretchy="false">=</mo> <mi>a</mi></math>
 and ideal transformer behaviour are assumed.
 </p>
-<div class="warning"><div class="warning-upper">Warning</div><div class="body">
+<div class="block-minor warning"><div class="body">
 <p class="noindent">The rated voltages and currents at the primary and secondary of the three-phase transformer bank
 depends on the connection used but the rated kVA of the three-phase bank is three times that of the
 individual single-phase transformers, regardless of the connection. </p></div></div>
-<p class="noindent"><h5 class="subsubsectionHead" id="header-subsubsection-4"> <a id="x12-28000"></a>Connection Types</h5>
-</p><p class="noindent">As can be seen the ability to connect transformers as either Y or
+<div class="subsubsection-header"><h5 id="header-subsubsection-2.4.2.4"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x12-28000"></a>Connection Types</span></h5></div>
+<p class="noindent">As can be seen the ability to connect transformers as either Y or
 <math display="inline"><mi mathvariant="normal">Δ</mi></math> allows
 us to do certain combinations by changing how the primary or the secondary is connected. Let’s have a
 look at them and see their advantages and disadvantages. </p>
-<dl class="description"><dt class="description"><a id="x12-28001x"></a>
+<dl class="description"><dt class="description"><a id="x12-28001x2.4.2.0"></a>
 <span style="color:#1C2E4A;">Star-Delta Connection</span>
 </dt><dd class="description">
 <p class="noindent">Commonly used in stepping down from a high voltage to a medium or low voltage. One
@@ -265,24 +253,24 @@ reason is for this is the presence of a neutral provided for grounding on the hi
 side, a procedure which can be shown to be desirable in many cases.
 </p>
 </dd>
-<dt class="description"><a id="x12-28002x"></a>
+<dt class="description"><a id="x12-28002x2.4.2.0"></a>
 <span style="color:#1C2E4A;">Delta-Star Connection</span>
 </dt><dd class="description">
 <p class="noindent">Commonly used for stepping up to a high voltage.
 </p>
 </dd>
-<dt class="description"><a id="x12-28003x"></a>
+<dt class="description"><a id="x12-28003x2.4.2.0"></a>
 <span style="color:#1C2E4A;">Delta-Delta Connection</span>
 </dt><dd class="description">
 <p class="noindent">It has the advantage that one transformer can be removed for repair or disconnected for
 maintenance while the remaining two continue to function as a three-phase bank with the rating
-reduced to 58 percent of that of the original bank. </p><div class="warning"><div class="warning-upper">Warning</div><div class="body">
+reduced to 58 percent of that of the original bank. </p><div class="block-minor warning"><div class="body">
 <p class="noindent">This is known as the <span class="alert">open-delt</span>a, or V, connection. </p></div></div>
 </dd>
-<dt class="description"><a id="x12-28004x"></a>
+<dt class="description"><a id="x12-28004x2.4.2.0"></a>
 <span style="color:#1C2E4A;">Star-Star Connection</span>
 </dt><dd class="description">
-<p class="noindent">Seldom used because of difficulties with exciting-current <span class="margin-block">phenomena. <span class="margin-comment"><span class="ellipsis">[52]</span>
+<p class="noindent">Seldom used because of difficulties with exciting-current <span class="margin-block">phenomena. <span class="margin-comment"><a class="ellipsis" href="#m-ref-52">[52]</a>
 <span class="sidenote">As there is no neutral
 connection to carry harmonics of the exciting current, harmonic voltages are produced which
 significantly distort the transformer voltages.</span></span></span></p></dd></dl>
@@ -378,7 +366,7 @@ transformer seen at its 2400-V side is
 <p class="noindent">The total series impedance to the short circuit is then the sum of this impedance, that of sending-end
 transformer and the reactance of the feeder
 </p><math display="block"><mtable class="align-star" columnalign="left" displaystyle="true">
-<mtr><mtd class="align-odd" columnalign="right"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>Z</mi></mrow><mrow><mi>t</mi><mi>o</mi><mi>t</mi></mrow><mrow></mrow></msubsup></mstyle></mtd>
+<mtr><mtd class="align-odd" columnalign="right"><msubsup><mrow><mi>Z</mi></mrow><mrow><mi>t</mi><mi>o</mi><mi>t</mi></mrow><mrow></mrow></msubsup></mtd>
 <mtd class="align-even"> <mo class="MathClass-rel" stretchy="false">=</mo> <mo class="MathClass-open" stretchy="false">(</mo><mn>0</mn><mo class="MathClass-punc" stretchy="false">.</mo><mn>4</mn><mn>7</mn> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><mn>0</mn><mo class="MathClass-punc" stretchy="false">.</mo><mn>6</mn><mn>1</mn><mo class="MathClass-close" stretchy="false">)</mo> <mo class="MathClass-bin" stretchy="false">+</mo> <mo class="MathClass-open" stretchy="false">(</mo><mn>0</mn><mo class="MathClass-punc" stretchy="false">.</mo><mn>1</mn><mn>7</mn> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><mn>0</mn><mo class="MathClass-punc" stretchy="false">.</mo><mn>9</mn><mn>2</mn><mo class="MathClass-close" stretchy="false">)</mo> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><mn>0</mn><mo class="MathClass-punc" stretchy="false">.</mo><mn>8</mn><mn>0</mn><mspace class="nbsp" width="0.33em"></mspace> <mo class="MathClass-rel" stretchy="false">=</mo> <mn>0</mn><mo class="MathClass-punc" stretchy="false">.</mo><mn>6</mn><mn>4</mn> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><mn>2</mn><mo class="MathClass-punc" stretchy="false">.</mo><mn>3</mn><mn>3</mn><mspace class="thinspace" width="0.17em"></mspace><mstyle mathvariant="normal"><mi mathvariant="normal">Ω</mi></mstyle><mspace class="thinspace" width="0.17em"></mspace><msup><mrow><mstyle mathvariant="normal"><mi>p</mi><mi>h</mi><mi>a</mi><mi>s</mi><mi>e</mi></mstyle></mrow><mrow><mo class="MathClass-bin" stretchy="false">−</mo><mn>1</mn></mrow></msup><mspace width="2em"></mspace></mtd>
 <mtd class="align-label" columnalign="right"></mtd>
 <mtd class="align-label">
@@ -426,8 +414,8 @@ transformer bank is equal to 10:1 and hence, under balanced-three-phase conditio
 phase current on the low voltage side will be 10 times that on the high-voltage side.
 <math display="inline"><mspace class="quad" width="1em"></mspace><mo class="MathClass-ord">■</mo></math> </p></div>
 </div>
-<p class="noindent"><div class="subsection-header"> <h4 id="header-subsection-2.4.3"> <a class="pdf-icon" href="DriveTechnologyLectureBook.pdf#subsection.2.4.3"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="number">2.4.3</span> <span class="title"> <a id="x12-290002.4.3"></a>Voltage and Current Transformers</span></h4></div>
-</p><p class="noindent">Transformers are often used in instrumentation applications to <span class="alert">match the magnitude of a voltage</span> or <span class="alert">current</span>
+<div class="subsection-header"><h4 id="header-subsection-2.4.3"><span class="number">2.4.3</span><a class="pdf-icon" href="DriveTechnologyLectureBook.pdf#subsection.2.4.3"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x12-290002.4.3"></a>Voltage and Current Transformers</span></h4></div>
+<p class="noindent">Transformers are often used in instrumentation applications to <span class="alert">match the magnitude of a voltage</span> or <span class="alert">current</span>
 to the range of a meter or other instrumention. As an example, most
 <math display="inline"><mn>6</mn><mn>0</mn></math> <math display="inline"><mstyle mathvariant="normal"><mi>H</mi><mi>z</mi></mstyle></math>
 power-systems’ instrumentation is based upon voltages in the range of
@@ -453,8 +441,8 @@ that of the primary and identical in phase.
 <math display="inline"><msub><mrow><mi>N</mi></mrow><mrow><mn>1</mn></mrow></msub><mo class="MathClass-bin" stretchy="false">/</mo><msub><mrow><mi>N</mi></mrow><mrow><mn>2</mn></mrow></msub></math> times
 the current input to the primary, again identical in phase.
 </p>
-<div class="warning"><div class="warning-upper">Warning</div><div class="body">
-<p class="noindent">Potential and current <span class="margin-block">transformers <span class="margin-comment"><span class="ellipsis">[53]</span>
+<div class="block-minor warning"><div class="body">
+<p class="noindent">Potential and current <span class="margin-block">transformers <span class="margin-comment"><a class="ellipsis" href="#m-ref-53">[53]</a>
 <span class="sidenote">also referred to as <b>instrumentation</b> transformers.</span></span></span> are designed to
 be ideal transformers as closely as possible. </p></div></div>
 <p class="noindent"></p><figure class="float">
@@ -466,15 +454,15 @@ be ideal transformers as closely as possible. </p></div></div>
 <math display="inline"><msub><mrow><mi>Z</mi></mrow><mrow><mi>b</mi></mrow></msub> <mo class="MathClass-rel" stretchy="false">=</mo> <msub><mrow><mi>R</mi></mrow><mrow><mi>b</mi></mrow></msub> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><msub><mrow><mi>X</mi></mrow><mrow><mi>b</mi></mrow></msub></math>
 at its secondary. For the sake of this discussion, the core-loss resistance
 <math display="inline"><msub><mrow><mi>R</mi></mrow><mrow><mi>c</mi></mrow></msub></math> has
-been <span class="margin-block">neglected. <span class="margin-comment"><span class="ellipsis">[54]</span>
+been <span class="margin-block">neglected. <span class="margin-comment"><a class="ellipsis" href="#m-ref-54">[54]</a>
 <span class="sidenote">However, if there is a need, the analysis presented here can be easily expanded to
 include its effect.</span></span></span> Following conventional terminology, the load on an instrumentation transformer is
 frequently referred to as the <b>burden</b> on that transformer, hence the subscript <i>b</i>. To simplify our
 discussion, we have chosen to refer all the secondary quantities to the primary side of the ideal
 transformer.
 </p>
-<p class="noindent"><h5 class="subsubsectionHead" id="header-subsubsection-5"> <a id="x12-30000"></a>Voltage Transformer</h5>
-</p><p class="noindent">Ideally it should accurately measure voltage while appearing as an open circuit to the system under
+<div class="subsubsection-header"><h5 id="header-subsubsection-2.4.3.5"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x12-30000"></a>Voltage Transformer</span></h5></div>
+<p class="noindent">Ideally it should accurately measure voltage while appearing as an open circuit to the system under
 measurement, meaning it should be drawing negligible current and power. Therefore, its load
 impedance should be <b>large</b>.
 </p>
@@ -514,7 +502,7 @@ reactance.
 compared to the magnetizing reactance, this inherent error can be made quite small. The situation is
 worsened by the presence of a finite burden. Including the effect of the burden impedance, <span> Eq.
 (<a href="#x12-30002r32">2.32</a>)
-</span> <span class="margin-block">becomes: <span class="margin-comment"><span class="ellipsis">[55]</span>
+</span> <span class="margin-block">becomes: <span class="margin-comment"><a class="ellipsis" href="#m-ref-55">[55]</a>
 <span class="sidenote">Please observe the burden impedance has been referred to the primary.</span></span></span>
 </p><table class="equation"><tr><td>
 <math class="equation" display="block">
@@ -548,16 +536,16 @@ worsened by the presence of a finite burden. Including the effect of the burden 
 <p class="noindent"></p>
 <p class="noindent">is the burden impedance referred to the transformer primary.
 </p><p class="noindent">From these equations, it can be seen that the characterstics of an accurate potential transformer
-include a large magnetizing <span class="margin-block">reactance <span class="margin-comment"><span class="ellipsis">[56]</span>
+include a large magnetizing <span class="margin-block">reactance <span class="margin-comment"><a class="ellipsis" href="#m-ref-56">[56]</a>
 <span class="sidenote">more accurately, a large exciting impedance since the effects of
 core loss, although neglected in the analysis presented here, must also be minimised.</span></span></span> and relatively
 small winding resistances and leakage reactances. Finally the burden impedance must be kept above a
 minimum value to avoid introducing excessive errors in the magnitude and phase angle of the measured
 voltage.
 </p>
-<p class="noindent"><h5 class="subsubsectionHead" id="header-subsubsection-6"> <a id="x12-31000"></a>Current Transformer</h5>
-</p><p class="noindent">An ideal current transformer would accurately measure voltage while appearing as a short circuit
-to the system under <span class="margin-block">measurement. <span class="margin-comment"><span class="ellipsis">[57]</span>
+<div class="subsubsection-header"><h5 id="header-subsubsection-2.4.3.6"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x12-31000"></a>Current Transformer</span></h5></div>
+<p class="noindent">An ideal current transformer would accurately measure voltage while appearing as a short circuit
+to the system under <span class="margin-block">measurement. <span class="margin-comment"><a class="ellipsis" href="#m-ref-57">[57]</a>
 <span class="sidenote">i.e., developing negligible voltage drop and drawing
 negligible power.</span></span></span> Therefore, its load impedance should be “small” in a sense we will now
 quantify.
@@ -624,7 +612,7 @@ excessive additional magnitude and phase errors in the measured current.
 <div class="section-header">
 <h3 id="header-section-glossary">
 <span class="number">
-<i aria-hidden="true" class="fa fa-list-alt"></i>
+<i class="fa-regular fa-bookmark"></i>
 </span>
 <span class="title">
 <a id="page-glossary"></a>
@@ -646,7 +634,64 @@ wire, but can also flow through semiconductors, insulators, or even through a va
 ion beams. The electric current flows in a constant direction, distinguishing it from alternating current
 (AC). A term formerly used for this type of current was galvanic current.</p></dd>
 </dl>
-</div><nav class="crosslinks-bottom"><div class="navigation"><span class="nav-button"><a href="ElectromechanicEnergyConversion.html"><i class="fa-solid fa-caret-right"></i></a></span><span class="nav-button"><a href="UnderstandingTransformerBehaviour.html"><i class="fa-solid fa-caret-left"></i></a></span><span class="nav-button"><a href="Transformers.html#TransformersintheWild.html"><i class="fa-solid fa-caret-up"></i></a></span><span class="nav-button">
+</div>
+<div class="section-header">
+<h3 id="header-section-references">
+<span class="number">
+<i class="fa-regular fa-note-sticky"></i>
+</span>
+<span class="title">
+<a id="page-glossary"></a>
+                    Page Footnotes</span>
+</h3>
+</div>
+<div class="footnote-block">
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-49"><span class="acr-short">[49].</span></dt>
+<dd class="enumerate-enumitem"><span class="">For these applications a multiwinding transformer costs less and is more efficient than an equivalent
+number of two-winding transformers.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-50"><span class="acr-short">[50].</span></dt>
+<dd class="enumerate-enumitem"><span class="">Sometimes
+<math display="inline"><mi mathvariant="normal">Δ</mi></math>-connected
+tertiary windings are put on three-phase banks to provide a low-impedance path for third harmonic
+components of the exciting current to reduce third-harmonic components of the neutral voltage.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-51"><span class="acr-short">[51].</span></dt>
+<dd class="enumerate-enumitem"><span class="">Disregarding specialty cases, this is mostly
+three.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-52"><span class="acr-short">[52].</span></dt>
+<dd class="enumerate-enumitem"><span class="">As there is no neutral
+connection to carry harmonics of the exciting current, harmonic voltages are produced which
+significantly distort the transformer voltages.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-53"><span class="acr-short">[53].</span></dt>
+<dd class="enumerate-enumitem"><span class="">also referred to as <b>instrumentation</b> transformers.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-54"><span class="acr-short">[54].</span></dt>
+<dd class="enumerate-enumitem"><span class="">However, if there is a need, the analysis presented here can be easily expanded to
+include its effect.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-55"><span class="acr-short">[55].</span></dt>
+<dd class="enumerate-enumitem"><span class="">Please observe the burden impedance has been referred to the primary.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-56"><span class="acr-short">[56].</span></dt>
+<dd class="enumerate-enumitem"><span class="">more accurately, a large exciting impedance since the effects of
+core loss, although neglected in the analysis presented here, must also be minimised.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-57"><span class="acr-short">[57].</span></dt>
+<dd class="enumerate-enumitem"><span class="">i.e., developing negligible voltage drop and drawing
+negligible power.</span></dd>
+</dl></div><nav class="crosslinks-bottom"><div class="navigation"><span class="nav-button"><a href="ElectromechanicEnergyConversion.html"><i class="fa-solid fa-caret-right"></i></a></span><span class="nav-button"><a href="UnderstandingTransformerBehaviour.html"><i class="fa-solid fa-caret-left"></i></a></span><span class="nav-button"><a href="Transformers.html#TransformersintheWild.html"><i class="fa-solid fa-caret-up"></i></a></span><span class="nav-button">
 <a href="index.html" rel="index" title="Index">
 <i class="fa-solid fa-table-list">
 </i>
@@ -654,7 +699,7 @@ ion beams. The electric current flows in a constant direction, distinguishing it
 <a href="Index.html" rel="index" title="Index">
 <i class="fa-brands fa-git-alt"></i>
 </a></span></div></nav> </p><div class="footer"> <div class="footer-left"><span class="footer-lecture">D. T. McGuiness, PhD</span>
-<span class="footer-webBook"><b>Last Updated:</b> 29.9.2026, at 14:47.</span></div></div><div class="author-notes">
+<span class="footer-webBook"><b>Last Updated:</b> 16.11.2026, at 20:22.</span></div></div><div class="author-notes">
 <span class="note">Authors Note </span>
 <span class="text">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </span>
 </div>
@@ -663,7 +708,7 @@ ion beams. The electric current flows in a constant direction, distinguishing it
 <div class="core-line"><div class="core-line-image"><img class="webbook-logo" src="logo/webbook-logo.svg"/></div>
 <div class="current-header">
 <span class="header-pretext">Viewing | </span>
-<span class="header-text">Section 2.4: Transformers in the Wild</span>
+<span class="header-text">2.4: Transformers in the Wild</span>
 </div>
 <div class="button-group">
 </div>

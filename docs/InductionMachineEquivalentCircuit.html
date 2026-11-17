@@ -10,11 +10,10 @@
 <script src="./pagefind/pagefind-component-ui.js" type="text/javascript"></script>
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <link href="https://cdn.jsdelivr.net/gh/sugina-dev/latin-modern-web@1.0.1/style/latinmodern-mono.css" rel="stylesheet"/>
-<link href="https://cdn.jsdelivr.net/gh/dTmC0945/Wb-LMS-WebBook-Infrastructure/flatweb.css" rel="stylesheet" type="text/css"/>
-<script async="true" crossorigin="anonymous" src="https://cdn.jsdelivr.net/gh/dTmC0945/Wb-LMS-WebBook-Infrastructure/flatweb.js"></script>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/default.min.css" rel="stylesheet"/>
+<link href="flatweb.css" rel="stylesheet" type="text/css"/>
+<script src="flatweb.js" type="text/javascript"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/base16/solarized-light.min.css" rel="stylesheet"/>
+<link href="style-code/gruvbox-light-hard.min.css" id="code-style" rel="stylesheet"/>
 <script src="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.js"></script>
 <link href="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.css" rel="stylesheet"/>
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
@@ -31,9 +30,9 @@
 <nav class="wide"> <div class="header"><div class="header-left"><span class="header-lecture-grade">B.Sc</span>
 <span class="header-lecture-name">Drive Technology</span>
 <span class="header-webBook">WebBook 2.1</span></div><div class="header-right"><span class="header-version">WS.2026</span>
-<span class="header-chapter">Induction Machines</span></div></div><div class="toc"><pagefind-modal-trigger></pagefind-modal-trigger><pagefind-modal></pagefind-modal><div class="toc-links"><a href="https://github.com/dTmC0945" title="Lecturer GitHub Repo"><i class="fab fa-github" style="font-size:20px"></i></a><a href="https://scholar.google.com/citations?view_op=list_works\&amp;hl=en\&amp;user=lxQGADMAAAAJ" title="Lecturer Google Scholar Page"><i class="fa-brands fa-google-scholar" style="font-size:20px"></i></a><a href="https://www.researchgate.net/profile/Daniel-Mcguiness-2" title="Lecturer ResearchGate Account"><i class="fa-brands fa-researchgate" style="font-size:20px"></i></a><a href="https://dtmc0945.github.io/Th-MCI-Thesis-Topics/" title="Lecturer Thesis Ideas for B.Sc and M.Sc"><i class="fa-solid fa-book" style="font-size:20px"></i></a><a href="https://github.com/dTmC0945/C-MCI-LaTeX-Class-mcidoc/tree/main" title="mcidoc LaTeX Standard"><i class="fa-regular fa-file-lines" style="font-size:20px"></i></a></div><hr/><span class="chapterToc"><span class="number"></span><span class="title"><a href="index.html#x2-10000">Entry Point</a></span></span><span class="chapterToc"><span class="number">1</span><span class="title"><a href="MagneticCircuitsandMaterials.html#x3-20001">Magnetic Circuits and Materials</a></span></span><span class="sectionToc"><span class="number">1.1</span><span class="title"><a href="AnOverviewonMagneticCircuits.html#x4-30001.1">An Overview on Magnetic Circuits</a></span></span><span class="subsectionToc"><span class="number">1.1.1</span><span class="title"><a href="AnOverviewonMagneticCircuits.html#x4-40001.1.1">Maxwell’s
-Equations</a></span></span><span class="sectionToc"><span class="number">1.2</span><span class="title"><a href="FluxLinkageInductanceandEnergy.html#x5-50001.2">Flux Linkage, Inductance, and Energy</a></span></span><span class="sectionToc"><span class="number">1.3</span><span class="title"><a href="MagneticMaterialProperties.html#x6-60001.3">Magnetic Material
-Properties</a></span></span><span class="subsectionToc"><span class="number">1.3.1</span><span class="title"><a href="MagneticMaterialProperties.html#x6-70001.3.1">Ferromagnetic Materials</a></span></span><span class="sectionToc"><span class="number">1.4</span><span class="title"><a href="ACExcitation.html#x7-80001.4">AC Excitation</a></span></span><span class="chapterToc"><span class="number">2</span><span class="title"><a href="Transformers.html#x8-110002">Transformers</a></span></span><span class="sectionToc"><span class="number">2.1</span><span class="title"><a href="TheStationaryElectricMachine.html#x9-120002.1">The
+<span class="header-chapter">Induction Machines</span></div></div><div class="toc"><pagefind-modal-trigger></pagefind-modal-trigger><pagefind-modal></pagefind-modal><div class="toc-links"><a href="https://github.com/dTmC0945" title="Lecturer GitHub Repo"><i class="fab fa-github" style="font-size:20px"></i></a><a href="https://scholar.google.com/citations?view_op=list_works\&amp;hl=en\&amp;user=lxQGADMAAAAJ" title="Lecturer Google Scholar Page"><i class="fa-brands fa-google-scholar" style="font-size:20px"></i></a><a href="https://www.researchgate.net/profile/Daniel-Mcguiness-2" title="Lecturer ResearchGate Account"><i class="fa-brands fa-researchgate" style="font-size:20px"></i></a><a href="https://dtmc0945.github.io/Th-MCI-Thesis-Topics/" title="Lecturer Thesis Ideas for B.Sc and M.Sc"><i class="fa-solid fa-book" style="font-size:20px"></i></a><a href="https://github.com/dTmC0945/C-MCI-LaTeX-Class-mcidoc/tree/main" title="mcidoc LaTeX Standard"><i class="fa-regular fa-file-lines" style="font-size:20px"></i></a></div><hr/><span class="chapterToc"><span class="number"></span><span class="title"><a href="index.html#x2-10000">Entry Point</a></span></span><span class="chapterToc"><span class="number">1</span><span class="title"><a href="MagneticCircuitsandMaterials.html#x3-20001">Magnetic  Circuits  and  Materials</a></span></span><span class="sectionToc"><span class="number">1.1</span><span class="title"><a href="AnOverviewonMagneticCircuits.html#x4-30001.1">An  Overview  on  Magnetic
+Circuits</a></span></span><span class="subsectionToc"><span class="number">1.1.1</span><span class="title"><a href="AnOverviewonMagneticCircuits.html#x4-40001.1.1">Maxwell’s Equations</a></span></span><span class="sectionToc"><span class="number">1.2</span><span class="title"><a href="FluxLinkageInductanceandEnergy.html#x5-50001.2">Flux Linkage, Inductance, and Energy</a></span></span><span class="sectionToc"><span class="number">1.3</span><span class="title"><a href="MagneticMaterialProperties.html#x6-60001.3">Magnetic
+Material Properties</a></span></span><span class="subsectionToc"><span class="number">1.3.1</span><span class="title"><a href="MagneticMaterialProperties.html#x6-70001.3.1">Ferromagnetic Materials</a></span></span><span class="sectionToc"><span class="number">1.4</span><span class="title"><a href="ACExcitation.html#x7-80001.4">AC Excitation</a></span></span><span class="chapterToc"><span class="number">2</span><span class="title"><a href="Transformers.html#x8-110002">Transformers</a></span></span><span class="sectionToc"><span class="number">2.1</span><span class="title"><a href="TheStationaryElectricMachine.html#x9-120002.1">The
 Stationary Electric Machine</a></span></span><span class="subsectionToc"><span class="number">2.1.1</span><span class="title"><a href="TheStationaryElectricMachine.html#x9-130002.1.1">An Overview of Transformers</a></span></span><span class="sectionToc"><span class="number">2.2</span><span class="title"><a href="AMathematicalModeloftheTransformer.html#x10-140002.2">A Mathematical
 Model of the Transformer</a></span></span><span class="subsectionToc"><span class="number">2.2.1</span><span class="title"><a href="AMathematicalModeloftheTransformer.html#x10-150002.2.1">Transformers under No-Load Conditions</a></span></span><span class="subsectionToc"><span class="number">2.2.2</span><span class="title"><a href="AMathematicalModeloftheTransformer.html#x10-160002.2.2">The Effect
 of Secondary Current on an Ideal Transformer</a></span></span><span class="subsectionToc"><span class="number">2.2.3</span><span class="title"><a href="AMathematicalModeloftheTransformer.html#x10-170002.2.3">Reactances and Types of Equivalent
@@ -41,45 +40,39 @@ Circuits</a></span></span><span class="sectionToc"><span class="number">2.3</spa
 Test</a></span></span><span class="sectionToc"><span class="number">2.4</span><span class="title"><a href="TransformersintheWild.html#x12-220002.4">Transformers in the Wild</a></span></span><span class="subsectionToc"><span class="number">2.4.1</span><span class="title"><a href="TransformersintheWild.html#x12-230002.4.1">Auto and Multiwinding Transformers</a></span></span><span class="subsectionToc"><span class="number">2.4.2</span><span class="title"><a href="TransformersintheWild.html#x12-270002.4.2">Poly-Phase
 Transformers</a></span></span><span class="subsectionToc"><span class="number">2.4.3</span><span class="title"><a href="TransformersintheWild.html#x12-290002.4.3">Voltage and Current Transformers</a></span></span><span class="chapterToc"><span class="number">3</span><span class="title"><a href="ElectromechanicEnergyConversion.html#x13-320003">Electromechanic Energy
 Conversion</a></span></span><span class="sectionToc"><span class="number">3.1</span><span class="title"><a href="ForcesandTorqueunderMagneticField.html#x14-330003.1">Forces and Torque under Magnetic Field</a></span></span><span class="subsectionToc"><span class="number">3.1.1</span><span class="title"><a href="ForcesandTorqueunderMagneticField.html#x14-340003.1.1">The Theory of Energy
-Balance</a></span></span><span class="subsectionToc"><span class="number">3.1.2</span><span class="title"><a href="ForcesandTorqueunderMagneticField.html#x14-360003.1.2">Energy in a Singly Excited Magnetic Circuit</a></span></span><span class="sectionToc"><span class="number">3.2</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-370003.2">Determining Force and
-Torque from Energy</a></span></span><span class="subsectionToc"><span class="number">3.2.1</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-380003.2.1">Linear Motion</a></span></span><span class="subsectionToc"><span class="number">3.2.2</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-390003.2.2">Rotating Motion</a></span></span><span class="subsectionToc"><span class="number">3.2.3</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-400003.2.3">Case Study: Inductance
-of a Solenoid</a></span></span><span class="sectionToc"><span class="number">3.3</span><span class="title"><a href="DeterminingMagneticForceandTorquefromCoEnergy.html#x16-410003.3">Determining Magnetic Force and Torque from Co-Energy</a></span></span><span class="subsectionToc"><span class="number">3.3.1</span><span class="title"><a href="DeterminingMagneticForceandTorquefromCoEnergy.html#x16-420003.3.1">Linear
-Motion</a></span></span><span class="subsectionToc"><span class="number">3.3.2</span><span class="title"><a href="DeterminingMagneticForceandTorquefromCoEnergy.html#x16-430003.3.2">Rotating Motion</a></span></span><span class="sectionToc"><span class="number">3.4</span><span class="title"><a href="MultiplyExcitedMagneticSystems.html#x17-440003.4">Multiply Excited Magnetic Systems</a></span></span><span class="subsectionToc"><span class="number">3.4.1</span><span class="title"><a href="MultiplyExcitedMagneticSystems.html#x17-450003.4.1">Linear
-Motion</a></span></span><span class="chapterToc"><span class="number">4</span><span class="title"><a href="RotatingMagneticFields.html#x18-460004">Rotating Magnetic Fields</a></span></span><span class="sectionToc"><span class="number">4.1</span><span class="title"><a href="FundamentalConcepts.html#x19-470004.1">Fundamental Concepts</a></span></span><span class="subsectionToc"><span class="number">4.1.1</span><span class="title"><a href="FundamentalConcepts.html#x19-480004.1.1">A Look at AC and DC
-Drives</a></span></span><span class="subsectionToc"><span class="number">4.1.2</span><span class="title"><a href="FundamentalConcepts.html#x19-510004.1.2">DC Machines</a></span></span><span class="sectionToc"><span class="number">4.2</span><span class="title"><a href="MMFofDistributedWindings.html#x20-520004.2">MMF of Distributed Windings</a></span></span><span class="subsectionToc"><span class="number">4.2.1</span><span class="title"><a href="MMFofDistributedWindings.html#x20-530004.2.1">AC Machines</a></span></span><span class="sectionToc"><span class="number">4.3</span><span class="title"><a href="MagneticFieldinRotatingMachinery.html#x21-540004.3">Magnetic
-Field in Rotating Machinery</a></span></span><span class="subsectionToc"><span class="number">4.3.1</span><span class="title"><a href="MagneticFieldinRotatingMachinery.html#x21-550004.3.1">Machines with Uniform Air-Gaps</a></span></span><span class="sectionToc"><span class="number">4.4</span><span class="title"><a href="DescribingRotatingMMFWavesinACMachines.html#x22-560004.4">Describing Rotating
-MMF Waves in AC Machines</a></span></span><span class="subsectionToc"><span class="number">4.4.1</span><span class="title"><a href="DescribingRotatingMMFWavesinACMachines.html#x22-570004.4.1">MMF Wave of a Single-Phase Winding</a></span></span><span class="subsectionToc"><span class="number">4.4.2</span><span class="title"><a href="DescribingRotatingMMFWavesinACMachines.html#x22-580004.4.2">MMF
-Wave of a Polyphase Winding</a></span></span><span class="sectionToc"><span class="number">4.5</span><span class="title"><a href="GeneratedVoltage.html#x23-600004.5">Generated Voltage</a></span></span><span class="subsectionToc"><span class="number">4.5.1</span><span class="title"><a href="GeneratedVoltage.html#x23-610004.5.1">AC Machines</a></span></span><span class="sectionToc"><span class="number">4.6</span><span class="title"><a href="TorqueinNonSalientPoleMachines.html#x24-620004.6">Torque
-in Non-Salient-Pole Machines</a></span></span><span class="subsectionToc"><span class="number">4.6.1</span><span class="title"><a href="TorqueinNonSalientPoleMachines.html#x24-630004.6.1">Coupled-Circuit Viewpoint</a></span></span><span class="subsectionToc"><span class="number">4.6.2</span><span class="title"><a href="TorqueinNonSalientPoleMachines.html#x24-640004.6.2">Magnetic Field
-Viewpoint</a></span></span><span class="sectionToc"><span class="number">4.7</span><span class="title"><a href="MaterialLimitations.html#x25-650004.7">Material Limitations</a></span></span><span class="subsectionToc"><span class="number">4.7.1</span><span class="title"><a href="MaterialLimitations.html#x25-660004.7.1">Magnetic Saturation</a></span></span><span class="subsectionToc"><span class="number">4.7.2</span><span class="title"><a href="MaterialLimitations.html#x25-670004.7.2">Leakage Flux</a></span></span><span class="chapterToc"><span class="number">5</span><span class="title"><a href="SynchronousMachines.html#x26-710005">Synchronous
-Machines</a></span></span><span class="sectionToc"><span class="number">5.1</span><span class="title"><a href="SynchronousMachines1.html#x27-720005.1">Synchronous Machines</a></span></span><span class="subsectionToc"><span class="number">5.1.1</span><span class="title"><a href="SynchronousMachines1.html#x27-730005.1.1">Construction</a></span></span><span class="subsectionToc"><span class="number">5.1.2</span><span class="title"><a href="SynchronousMachines1.html#x27-740005.1.2">Excitation</a></span></span><span class="subsectionToc"><span class="number">5.1.3</span><span class="title"><a href="SynchronousMachines1.html#x27-750005.1.3">Parallel
-Operation</a></span></span><span class="subsectionToc"><span class="number">5.1.4</span><span class="title"><a href="SynchronousMachines1.html#x27-760005.1.4">Starting Method</a></span></span><span class="sectionToc"><span class="number">5.2</span><span class="title"><a href="EquivalentCircuits.html#x28-770005.2">Equivalent Circuits</a></span></span><span class="subsectionToc"><span class="number">5.2.1</span><span class="title"><a href="EquivalentCircuits.html#x28-780005.2.1">The Rotor Self-Inductance</a></span></span><span class="subsectionToc"><span class="number">5.2.2</span><span class="title"><a href="EquivalentCircuits.html#x28-790005.2.2">Stator-to-Rotor
+Balance</a></span></span><span class="subsectionToc"><span class="number">3.1.2</span><span class="title"><a href="ForcesandTorqueunderMagneticField.html#x14-360003.1.2">Energy in a Singly Excited Magnetic Circuit</a></span></span><span class="sectionToc"><span class="number">3.2</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-370003.2">Determining Force
+and Torque from Energy</a></span></span><span class="subsectionToc"><span class="number">3.2.1</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-380003.2.1">Linear Motion</a></span></span><span class="subsectionToc"><span class="number">3.2.2</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-390003.2.2">Rotating Motion</a></span></span><span class="subsectionToc"><span class="number">3.2.3</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-400003.2.3">Case
+Study: Inductance of a Solenoid</a></span></span><span class="sectionToc"><span class="number">3.3</span><span class="title"><a href="DeterminingMagneticForceandTorquefromCoEnergy.html#x16-410003.3">Determining Magnetic Force and Torque from
+Co-Energy</a></span></span><span class="subsectionToc"><span class="number">3.3.1</span><span class="title"><a href="DeterminingMagneticForceandTorquefromCoEnergy.html#x16-420003.3.1">Linear Motion</a></span></span><span class="subsectionToc"><span class="number">3.3.2</span><span class="title"><a href="DeterminingMagneticForceandTorquefromCoEnergy.html#x16-430003.3.2">Rotating Motion</a></span></span><span class="sectionToc"><span class="number">3.4</span><span class="title"><a href="MultiplyExcitedMagneticSystems.html#x17-440003.4">Multiply Excited Magnetic
+Systems</a></span></span><span class="subsectionToc"><span class="number">3.4.1</span><span class="title"><a href="MultiplyExcitedMagneticSystems.html#x17-450003.4.1">Linear Motion</a></span></span><span class="chapterToc"><span class="number">4</span><span class="title"><a href="RotatingMagneticFields.html#x18-460004">Rotating Magnetic Fields</a></span></span><span class="sectionToc"><span class="number">4.1</span><span class="title"><a href="FundamentalConcepts.html#x19-470004.1">Fundamental Concepts</a></span></span><span class="subsectionToc"><span class="number">4.1.1</span><span class="title"><a href="FundamentalConcepts.html#x19-480004.1.1">A
+Look at AC and DC Drives</a></span></span><span class="subsectionToc"><span class="number">4.1.2</span><span class="title"><a href="FundamentalConcepts.html#x19-510004.1.2">DC Machines</a></span></span><span class="sectionToc"><span class="number">4.2</span><span class="title"><a href="MMFofDistributedWindings.html#x20-520004.2">MMF of Distributed Windings</a></span></span><span class="subsectionToc"><span class="number">4.2.1</span><span class="title"><a href="MMFofDistributedWindings.html#x20-530004.2.1">AC
+Machines</a></span></span><span class="sectionToc"><span class="number">4.3</span><span class="title"><a href="MagneticFieldinRotatingMachinery.html#x21-540004.3">Magnetic Field in Rotating Machinery</a></span></span><span class="subsectionToc"><span class="number">4.3.1</span><span class="title"><a href="MagneticFieldinRotatingMachinery.html#x21-550004.3.1">Machines with Uniform
+Air-Gaps</a></span></span><span class="sectionToc"><span class="number">4.4</span><span class="title"><a href="DescribingRotatingMMFWavesinACMachines.html#x22-560004.4">Describing Rotating MMF Waves in AC Machines</a></span></span><span class="subsectionToc"><span class="number">4.4.1</span><span class="title"><a href="DescribingRotatingMMFWavesinACMachines.html#x22-570004.4.1">MMF Wave
+of a Single-Phase Winding</a></span></span><span class="subsectionToc"><span class="number">4.4.2</span><span class="title"><a href="DescribingRotatingMMFWavesinACMachines.html#x22-580004.4.2">MMF Wave of a Polyphase Winding</a></span></span><span class="sectionToc"><span class="number">4.5</span><span class="title"><a href="GeneratedVoltage.html#x23-600004.5">Generated
+Voltage</a></span></span><span class="subsectionToc"><span class="number">4.5.1</span><span class="title"><a href="GeneratedVoltage.html#x23-610004.5.1">AC Machines</a></span></span><span class="sectionToc"><span class="number">4.6</span><span class="title"><a href="TorqueinNonSalientPoleMachines.html#x24-620004.6">Torque in Non-Salient-Pole Machines</a></span></span><span class="subsectionToc"><span class="number">4.6.1</span><span class="title"><a href="TorqueinNonSalientPoleMachines.html#x24-630004.6.1">Coupled-Circuit
+Viewpoint</a></span></span><span class="subsectionToc"><span class="number">4.6.2</span><span class="title"><a href="TorqueinNonSalientPoleMachines.html#x24-640004.6.2">Magnetic Field Viewpoint</a></span></span><span class="sectionToc"><span class="number">4.7</span><span class="title"><a href="MaterialLimitations.html#x25-650004.7">Material Limitations</a></span></span><span class="subsectionToc"><span class="number">4.7.1</span><span class="title"><a href="MaterialLimitations.html#x25-660004.7.1">Magnetic
+Saturation</a></span></span><span class="subsectionToc"><span class="number">4.7.2</span><span class="title"><a href="MaterialLimitations.html#x25-670004.7.2">Leakage     Flux</a></span></span><span class="chapterToc"><span class="number">5</span><span class="title"><a href="SynchronousMachines.html#x26-710005">Synchronous     Machines</a></span></span><span class="sectionToc"><span class="number">5.1</span><span class="title"><a href="SynchronousMachines1.html#x27-720005.1">Synchronous
+Machines</a></span></span><span class="subsectionToc"><span class="number">5.1.1</span><span class="title"><a href="SynchronousMachines1.html#x27-730005.1.1">Construction</a></span></span><span class="subsectionToc"><span class="number">5.1.2</span><span class="title"><a href="SynchronousMachines1.html#x27-740005.1.2">Excitation</a></span></span><span class="subsectionToc"><span class="number">5.1.3</span><span class="title"><a href="SynchronousMachines1.html#x27-750005.1.3">Parallel Operation</a></span></span><span class="subsectionToc"><span class="number">5.1.4</span><span class="title"><a href="SynchronousMachines1.html#x27-760005.1.4">Starting
+Method</a></span></span><span class="sectionToc"><span class="number">5.2</span><span class="title"><a href="EquivalentCircuits.html#x28-770005.2">Equivalent Circuits</a></span></span><span class="subsectionToc"><span class="number">5.2.1</span><span class="title"><a href="EquivalentCircuits.html#x28-780005.2.1">The Rotor Self-Inductance</a></span></span><span class="subsectionToc"><span class="number">5.2.2</span><span class="title"><a href="EquivalentCircuits.html#x28-790005.2.2">Stator-to-Rotor
 Mutual Inductance</a></span></span><span class="subsectionToc"><span class="number">5.2.3</span><span class="title"><a href="EquivalentCircuits.html#x28-800005.2.3">Synchronous Inductance</a></span></span><span class="subsectionToc"><span class="number">5.2.4</span><span class="title"><a href="EquivalentCircuits.html#x28-820005.2.4">Deriving the Equivalent
 Circuit</a></span></span><span class="sectionToc"><span class="number">5.3</span><span class="title"><a href="OpenandShortCircuitCharacteristics.html#x29-840005.3">Open and Short Circuit Characteristics</a></span></span><span class="subsectionToc"><span class="number">5.3.1</span><span class="title"><a href="OpenandShortCircuitCharacteristics.html#x29-850005.3.1">Open-Circuit Saturation
 and No-Load Rotational Losses</a></span></span><span class="subsectionToc"><span class="number">5.3.2</span><span class="title"><a href="OpenandShortCircuitCharacteristics.html#x29-860005.3.2">Short-Circuit Characteristic and Load
 Loss</a></span></span><span class="sectionToc"><span class="number">5.4</span><span class="title"><a href="SteadyStatePowerAngleCharacteristics.html#x30-870005.4">Steady-State Power-Angle Characteristics</a></span></span><span class="subsectionToc"><span class="number">5.4.1</span><span class="title"><a href="SteadyStatePowerAngleCharacteristics.html#x30-880005.4.1">Describing the Equivalent
 Circuit</a></span></span><span class="subsectionToc"><span class="number">5.4.2</span><span class="title"><a href="SteadyStatePowerAngleCharacteristics.html#x30-890005.4.2">The Power Relation</a></span></span><span class="sectionToc"><span class="number">5.5</span><span class="title"><a href="SteadyStateOperatingCharacteristics.html#x31-900005.5">Steady-State Operating Characteristics</a></span></span><span class="subsectionToc"><span class="number">5.5.1</span><span class="title"><a href="SteadyStateOperatingCharacteristics.html#x31-910005.5.1">Capability
-Curves</a></span></span><span class="subsectionToc"><span class="number">5.5.2</span><span class="title"><a href="SteadyStateOperatingCharacteristics.html#x31-920005.5.2">V-Curves</a></span></span><span class="chapterToc"><span class="number">6</span><span class="title"><a href="InductionMachines.html#x32-940006">Induction Machines</a></span></span><span class="sectionToc"><span class="number">6.1</span><span class="title"><a href="PolyphaseInductionMachines.html#x33-950006.1">Polyphase Induction Machines</a></span></span><span class="subsectionToc"><span class="number">6.1.1</span><span class="title"><a href="PolyphaseInductionMachines.html#x33-960006.1.1">Speed
-Analysis</a></span></span><span class="subsectionToc"><span class="number">6.1.2</span><span class="title"><a href="PolyphaseInductionMachines.html#x33-970006.1.2">Torque Behaviour</a></span></span><span class="subsectionToc"><span class="number">6.1.3</span><span class="title"><a href="PolyphaseInductionMachines.html#x33-980006.1.3">Current and Flux Flow</a></span></span><span class="sectionToc"><span class="number">6.2</span><span class="title"><a href="#x34-990006.2">Induction Machine
-Equivalent Circuit</a></span></span><span class="subsectionToc"><span class="number">6.2.1</span><span class="title"><a href="#x34-1020006.2.1">Analysing the Equivalent Circuit</a></span></span><span class="subsectionToc"><span class="number">6.2.2</span><span class="title"><a href="#x34-1030006.2.2">Determining
-Power and Torque</a></span></span><span class="sectionToc"><span class="number">6.3</span><span class="title"><a href="ParametersTests.html#x35-1040006.3">Parameters Tests</a></span></span><span class="subsectionToc"><span class="number">6.3.1</span><span class="title"><a href="ParametersTests.html#x35-1050006.3.1">No-Load Test</a></span></span><span class="subsectionToc"><span class="number">6.3.2</span><span class="title"><a href="ParametersTests.html#x35-1080006.3.2">Blocked-Rotor
-Test</a></span></span><span class="sectionToc"><span class="number">6.4</span><span class="title"><a href="EffectsofRotorResistance.html#x36-1090006.4">Effects of Rotor Resistance</a></span></span><span class="subsectionToc"><span class="number">6.4.1</span><span class="title"><a href="EffectsofRotorResistance.html#x36-1100006.4.1">Wound-Rotor Machines</a></span></span><span class="subsectionToc"><span class="number">6.4.2</span><span class="title"><a href="EffectsofRotorResistance.html#x36-1110006.4.2">Deep-Bar
-and Double-Squirrel-Cage Rotors</a></span></span><span class="subsectionToc"><span class="number">6.4.3</span><span class="title"><a href="EffectsofRotorResistance.html#x36-1130006.4.3">Motor-Application Considerations and
-Classes</a></span></span><span class="appendixToc"><span class="number">A</span><span class="title"><a href="SIUnit.html#x37-118000A">SI Unit</a></span></span><span class="sectionToc"><span class="number">A.1</span><span class="title"><a href="AnIntroductiontoScientificQuantification.html#x38-119000A.1">An Introduction to Scientific Quantification</a></span></span><span class="subsectionToc"><span class="number">A.1.1</span><span class="title"><a href="AnIntroductiontoScientificQuantification.html#x38-120000A.1.1">A Historical
-Background</a></span></span><span class="subsectionToc"><span class="number">A.1.2</span><span class="title"><a href="AnIntroductiontoScientificQuantification.html#x38-121000A.1.2">Base Units</a></span></span><span class="subsectionToc"><span class="number">A.1.3</span><span class="title"><a href="AnIntroductiontoScientificQuantification.html#x38-124000A.1.3">Decimal Multiples and Sub-multiples of SI
-Units</a></span></span><span class="subsectionToc"><span class="number">A.1.4</span><span class="title"><a href="AnIntroductiontoScientificQuantification.html#x38-127000A.1.4">Expressing the Values of Quantities</a></span></span><span class="appendixToc"><span class="number">B</span><span class="title"><a href="DimensionalAnalysis.html#x39-128000B">Dimensional Analysis</a></span></span><span class="sectionToc"><span class="number">B.1</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-129000B.1">Physical
-Quantities and Equations</a></span></span><span class="subsectionToc"><span class="number">B.1.1</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-130000B.1.1">Physical properties</a></span></span><span class="subsectionToc"><span class="number">B.1.2</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-131000B.1.2">Physical Quantities
-and Base Quantities</a></span></span><span class="subsectionToc"><span class="number">B.1.3</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-132000B.1.3">Unit and numerical value</a></span></span><span class="subsectionToc"><span class="number">B.1.4</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-133000B.1.4">Derived quantities,
-dimensions, and dimensionless quantities</a></span></span><span class="subsectionToc"><span class="number">B.1.5</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-134000B.1.5">Physical Equations and Constants,
-Dimensional homogeneity</a></span></span><span class="subsectionToc"><span class="number">B.1.6</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-137000B.1.6">Systems of units</a></span></span><span class="subsectionToc"><span class="number">B.1.7</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-141000B.1.7">Recapitulation</a></span></span><span class="sectionToc"><span class="number">B.2</span><span class="title"><a href="ThePrincipleofDimensionalAnalysis.html#x41-142000B.2">The Principle
-of Dimensional Analysis</a></span></span><span class="subsectionToc"><span class="number">B.2.1</span><span class="title"><a href="ThePrincipleofDimensionalAnalysis.html#x41-143000B.2.1">The steps of dimensional analysis and Buckingham’s
-<math display="inline"><mi>Π</mi></math>-theorem</a></span></span><span class="subsectionToc"><span class="number">B.2.2</span><span class="title"><a href="ThePrincipleofDimensionalAnalysis.html#x41-148000B.2.2">An
-example: Deformation of an elastic ball striking a wall</a></span></span><span class="subsectionToc"><span class="number">B.2.3</span><span class="title"><a href="ThePrincipleofDimensionalAnalysis.html#x41-153000B.2.3">On the Utility and Difficulties
-of Dimensional Analysis</a></span></span><span class="subsectionToc"><span class="number">B.2.4</span><span class="title"><a href="ThePrincipleofDimensionalAnalysis.html#x41-163000B.2.4">When Independent Quantities Have Fixed Values</a></span></span>
-<div class="nav-footer"><div class="nav-footer-left"><span class="nav-footer-lecture">D. T. McGuiness, PhD</span> ˙<span class="nav-footer-webBook"><b>Last Updated:</b> 29.9.2026, at 14:47.</span></div></div><p class="nav-comments">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </p></div></nav>
+Curves</a></span></span><span class="subsectionToc"><span class="number">5.5.2</span><span class="title"><a href="SteadyStateOperatingCharacteristics.html#x31-920005.5.2">V-Curves</a></span></span><span class="sectionToc"><span class="number">5.6</span><span class="title"><a href="AStudyindqAxisTheory.html#x32-940005.6">A Study in dq-Axis Theory</a></span></span><span class="subsectionToc"><span class="number">5.6.1</span><span class="title"><a href="AStudyindqAxisTheory.html#x32-950005.6.1">FLux and MMF Waves</a></span></span><span class="subsectionToc"><span class="number">5.6.2</span><span class="title"><a href="AStudyindqAxisTheory.html#x32-980005.6.2">Phasor
+Diagrams for Salient-Pole Machines</a></span></span><span class="subsectionToc"><span class="number">5.6.3</span><span class="title"><a href="AStudyindqAxisTheory.html#x32-990005.6.3">Power Angle Characteristics</a></span></span><span class="sectionToc"><span class="number">5.7</span><span class="title"><a href="PermanentMagnetACMachines.html#x33-1000005.7">Permanent Magnet
+AC Machines</a></span></span><span class="subsectionToc"><span class="number">5.7.1</span><span class="title"><a href="PermanentMagnetACMachines.html#x33-1010005.7.1">Merits and Demerits</a></span></span><span class="subsectionToc"><span class="number">5.7.2</span><span class="title"><a href="PermanentMagnetACMachines.html#x33-1020005.7.2">Case Study: A Machine with Permanent
+Magnets</a></span></span><span class="subsectionToc"><span class="number">5.7.3</span><span class="title"><a href="PermanentMagnetACMachines.html#x33-1040005.7.3">Interior Magnet Design</a></span></span><span class="subsectionToc"><span class="number">5.7.4</span><span class="title"><a href="PermanentMagnetACMachines.html#x33-1050005.7.4">Applications</a></span></span><span class="chapterToc"><span class="number">6</span><span class="title"><a href="InductionMachines.html#x34-1060006">Induction Machines</a></span></span><span class="sectionToc"><span class="number">6.1</span><span class="title"><a href="PolyphaseInductionMachines.html#x35-1070006.1">Polyphase
+Induction Machines</a></span></span><span class="subsectionToc"><span class="number">6.1.1</span><span class="title"><a href="PolyphaseInductionMachines.html#x35-1080006.1.1">Speed Analysis</a></span></span><span class="subsectionToc"><span class="number">6.1.2</span><span class="title"><a href="PolyphaseInductionMachines.html#x35-1090006.1.2">Torque Behaviour</a></span></span><span class="subsectionToc"><span class="number">6.1.3</span><span class="title"><a href="PolyphaseInductionMachines.html#x35-1100006.1.3">Current and
+Flux Flow</a></span></span><span class="sectionToc"><span class="number">6.2</span><span class="title"><a href="#x36-1110006.2">Induction Machine Equivalent Circuit</a></span></span><span class="subsectionToc"><span class="number">6.2.1</span><span class="title"><a href="#x36-1140006.2.1">Analysing the Equivalent
+Circuit</a></span></span><span class="subsectionToc"><span class="number">6.2.2</span><span class="title"><a href="#x36-1150006.2.2">Determining Power and Torque</a></span></span><span class="sectionToc"><span class="number">6.3</span><span class="title"><a href="ParametersTests.html#x37-1160006.3">Parameters Tests</a></span></span><span class="subsectionToc"><span class="number">6.3.1</span><span class="title"><a href="ParametersTests.html#x37-1170006.3.1">No-Load
+Test</a></span></span><span class="subsectionToc"><span class="number">6.3.2</span><span class="title"><a href="ParametersTests.html#x37-1200006.3.2">Blocked-Rotor Test</a></span></span><span class="sectionToc"><span class="number">6.4</span><span class="title"><a href="EffectsofRotorResistance.html#x38-1210006.4">Effects of Rotor Resistance</a></span></span><span class="subsectionToc"><span class="number">6.4.1</span><span class="title"><a href="EffectsofRotorResistance.html#x38-1220006.4.1">Wound-Rotor
+Machines</a></span></span><span class="subsectionToc"><span class="number">6.4.2</span><span class="title"><a href="EffectsofRotorResistance.html#x38-1230006.4.2">Deep-Bar and Double-Squirrel-Cage Rotors</a></span></span><span class="subsectionToc"><span class="number">6.4.3</span><span class="title"><a href="EffectsofRotorResistance.html#x38-1250006.4.3">Motor-Application
+Considerations and Classes</a></span></span>
+<div class="nav-footer"><div class="nav-footer-left"><span class="nav-footer-lecture">D. T. McGuiness, PhD</span>
+<span class="nav-footer-webBook"><b>Last Updated:</b> 16.11.2026, at 20:22.</span></div></div><p class="nav-comments">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </p></div></nav>
 <article class="chapter">
-<nav class="crosslinks-top"> <span class="nav-button"><i class="fa-solid fa-caret-right"></i><a class="nav-link" href="ParametersTests.html">Parameters Tests</a></span><span class="nav-button"><i class="fa-solid fa-caret-left"></i><a class="nav-link" href="PolyphaseInductionMachines.html">Polyphase Induction Machines</a></span><span class="nav-button"><i class="fa-solid fa-caret-up"></i><a class="nav-link" href="InductionMachines.html#InductionMachineEquivalentCircuit.html">Chapter: Induction
-Machines</a></span><span class="nav-button">
+<nav class="crosslinks-top"> <span class="nav-button"><i class="fa-solid fa-caret-right"></i><a class="nav-link" href="ParametersTests.html">Parameters Tests</a></span><span class="nav-button"><i class="fa-solid fa-caret-left"></i><a class="nav-link" href="PolyphaseInductionMachines.html">Polyphase Induction Machines</a></span><span class="nav-button"><i class="fa-solid fa-caret-up"></i><a class="nav-link" href="InductionMachines.html#InductionMachineEquivalentCircuit.html">Chapter: Induction Machines</a></span><span class="nav-button">
 <a href="index.html" rel="index" title="Visit Entry Point">
 <i class="fa-solid fa-table-list">
 </i>
@@ -89,16 +82,16 @@ Machines</a></span><span class="nav-button">
 <i class="fa-brands fa-git-alt"></i>
 <span class="nav-info">Visit Material GitHub Repo</span>
 </a></span></nav>
-<div class="section-header"> <h3 id="header-section-6.2"> <a class="pdf-icon" href="DriveTechnologyLectureBook.pdf#section.6.2"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a> <span class="number">6.2</span> <span class="title"> <a id="x34-990006.2"></a>Induction Machine
+<div class="section-header"><h3 id="header-section-6.2"><span class="number">6.2</span><a class="pdf-icon" href="DriveTechnologyLectureBook.pdf#section.6.2"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x36-1110006.2"></a>Induction Machine
 Equivalent Circuit</span></h3></div>
 <p class="noindent"></p><figure class="float">
-<a id="x34-99001r6"></a>
+<a id="x36-111001r6"></a>
 <figcaption class="caption"><span class="id">Figure 6.6: </span><span class="content">The Stator equivalent circuit for a poly-phase induction machine.                           </span></figcaption>
 <img alt="PIC" src="figures/Induction-Machines/figures-6.png" style=""/>
 </figure>
 <p class="noindent">The considerations of flux and <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:mmf">MMF</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:mmf">Magneto-motive Force</a></span><span class="acronym-desc"><a class="glossary" href="#glo:mmf">The magnetic pressure which drives
 magnetic flux in a magnetic circuit, and is the work done to move a unit magnetic pole.</a></span></span></span> waves discussed
-previously can easily be translated to a <span class="alert">steady-state</span> equivalent <span class="margin-block">circuit <span class="margin-comment"><span class="ellipsis">[157]</span>
+previously can easily be translated to a <span class="alert">steady-state</span> equivalent <span class="margin-block">circuit <span class="margin-comment"><a class="ellipsis" href="#m-ref-163">[163]</a>
 <span class="sidenote">The behaviour of a transient
 <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:im">IM</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:im">Induction Machine</a></span><span class="acronym-desc"><a class="glossary" href="#glo:im">an AC electric motor in which the electric current in the rotor that
 produces torque is obtained by electromagnetic induction from the magnetic field of the
@@ -107,16 +100,16 @@ poly-phase <span class="acronym"><span class="acronym-short"><a class="glossary
 produces torque is obtained by electromagnetic induction from the magnetic field of the stator
 winding.</a></span></span></span>.
 </p>
-<div class="warning"><div class="warning-upper">Warning</div><div class="body">
+<div class="block-minor warning"><div class="body">
 <p class="noindent">In this derivation, only machines with <span class="alert">symmetric</span> poly-phase windings excited by <span class="alert">balanced</span> poly-phase voltages are
-<span class="margin-block">considered. <span class="margin-comment"><span class="ellipsis">[158]</span>
+<span class="margin-block">considered. <span class="margin-comment"><a class="ellipsis" href="#m-ref-164">[164]</a>
 <span class="sidenote">Unbalanced phase input will be covered in <b>M.Sc Drive Systems</b>.</span></span></span> </p></div></div>
 <p class="noindent">As in many other discussions of poly-phase devices, it helps to think of three-phase machines as
 being Y-connected, so currents are always line values and voltages always line-to-neutral
 values.
 </p><p class="noindent">In this case, we can derive the equivalent circuit for a single-phase, with the understanding that the voltages
 and currents in the remaining phases can be found simply by an appropriate phase shift of those of the phase
-under <span class="margin-block">study. <span class="margin-comment"><span class="ellipsis">[159]</span>
+under <span class="margin-block">study. <span class="margin-comment"><a class="ellipsis" href="#m-ref-165">[165]</a>
 <span class="sidenote"><math display="inline"><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mi>±</mi><mn>1</mn><mn>2</mn><mn>0</mn><mstyle mathvariant="normal"><mi>◦</mi></mstyle></mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup></math>
 in the case of a three-phase machine.</span></span></span> First, let us consider conditions in the stator. The
 synchronously-rotating air-gap flux wave generates balanced poly-phase counter-<span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:emf">EMF</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:emf">Electro-motive
@@ -136,7 +129,7 @@ electromotive force itself is not a physical force</a></span></span></span> by t
 <math display="inline"><msub><mrow><mi>Z</mi></mrow><mrow><mn>1</mn></mrow></msub> <mo class="MathClass-rel" stretchy="false">=</mo> <msub><mrow><mi>R</mi></mrow><mrow><mn>1</mn></mrow></msub> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><msub><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow></msub></math>.
 Therefore: </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-99002r8"></mstyle><msub><mrow>
+<mstyle class="label" id="x36-111002r8"></mstyle><msub><mrow>
 <mover accent="true"><mrow><mi>V</mi> </mrow><mo accent="true">^</mo></mover>
 </mrow><mrow><mn>1</mn></mrow></msub>
 <mo class="MathClass-rel" stretchy="false">=</mo><msub><mrow> <mi>Ê</mi></mrow><mrow><mn>2</mn></mrow></msub> <mo class="MathClass-bin" stretchy="false">+</mo><msub><mrow> <mi>Î</mi></mrow><mrow><mn>1</mn></mrow></msub><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><msub><mrow><mi>R</mi></mrow><mrow><mn>1</mn></mrow></msub> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><msub><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup>
@@ -173,7 +166,7 @@ physical force</a></span></span></span> (line-to-neutral) generated by the resul
 <li class="itemize">
 <p class="noindent"><math display="inline"><msub><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow></msub></math>
 = Stator leakage reactance.</p></li></ul>
-<p class="noindent">The polarity of the voltages and currents are shown in the equivalent circuit of <b>Fig.</b> <a href="#x34-99001r6">6.6</a>.
+<p class="noindent">The polarity of the voltages and currents are shown in the equivalent circuit of <b>Fig.</b> <a href="#x36-111001r6">6.6</a>.
 </p><p class="noindent">The resultant air-gap flux is created by the combined <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:mmf">MMF</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:mmf">Magneto-motive Force</a></span><span class="acronym-desc"><a class="glossary" href="#glo:mmf">The
 magnetic pressure which drives magnetic flux in a magnetic circuit, and is the work done
 to move a unit magnetic pole.</a></span></span></span>s of the stator and rotor currents. Just as in the case of a
@@ -201,26 +194,26 @@ The exciting current can be resolved into a core-loss component
 component (<math display="inline"><msub><mrow><mi>Î</mi></mrow><mrow><mi>m</mi></mrow></msub></math>)
 lagging <math display="inline"><msub><mrow><mi>Ê</mi></mrow><mrow><mn>2</mn></mrow></msub></math> by
 <math display="inline"><mn>9</mn><mn>0</mn></math><math display="inline"><mstyle mathvariant="normal"><mi>◦</mi></mstyle></math>.
-In the equivalent circuit shown in <b>Fig.</b> <a href="#x34-99001r6">6.6</a>, the exciting current can be
+In the equivalent circuit shown in <b>Fig.</b> <a href="#x36-111001r6">6.6</a>, the exciting current can be
 accounted for by means of a shunt branch, formed by a <b>core-loss resistance</b>
 (<math display="inline"><msub><mrow><mi>R</mi></mrow><mrow><mi>C</mi></mrow></msub></math>) and a <b>magnetizing
 reactance</b> (<math display="inline"><msub><mrow><mi>X</mi></mrow><mrow><mi>m</mi></mrow></msub></math>) in parallel,
 connected across <math display="inline"><msub><mrow><mi>Ê</mi></mrow><mrow><mn>2</mn></mrow></msub></math>.
 </p>
-<div class="knowledge"><div class="knowledge-upper">Knowledge</div><div class="body">
+<div class="block-minor knowledge"><div class="body">
 <p class="noindent">Both <math display="inline"><msub><mrow><mi>R</mi></mrow><mrow><mi>c</mi></mrow></msub></math> and
 <math display="inline"><msub><mrow><mi>X</mi></mrow><mrow><mi>m</mi></mrow></msub></math> are usually determined
 at <span class="alert">rated stator frequency</span> and for a value of <math display="inline"><msub><mrow><mi>E</mi></mrow><mrow><mn>2</mn></mrow></msub></math>
 close to the expected operating value; they are then assumed to remain constant for the small departures of
 <math display="inline"><msub><mrow><mi>E</mi></mrow><mrow><mn>2</mn></mrow></msub></math>
 associated with normal operation of the motor. </p></div></div>
-<p class="noindent">The equivalent circuit representing stator phenomena of <b>Fig.</b> <a href="#x34-99001r6">6.6</a> is almost the same as the the primary
+<p class="noindent">The equivalent circuit representing stator phenomena of <b>Fig.</b> <a href="#x36-111001r6">6.6</a> is almost the same as the the primary
 of a transformer. To complete our model, the effects of the rotor must be incorporated. From the point
-of view of the stator equivalent circuit of <b>Fig.</b> <a href="#x34-99001r6">6.6</a>, the rotor can be represented by an equivalent impedance
+of view of the stator equivalent circuit of <b>Fig.</b> <a href="#x36-111001r6">6.6</a>, the rotor can be represented by an equivalent impedance
 (<math display="inline"><msub><mrow><mi>Z</mi></mrow><mrow><mn>2</mn></mrow></msub></math>)
 </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-99003r9"></mstyle>
+<mstyle class="label" id="x36-111003r9"></mstyle>
 <msub><mrow><mi>Z</mi></mrow><mrow><mn>2</mn></mrow></msub> <mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><msub><mrow><mi>Ê</mi></mrow><mrow><mn>2</mn></mrow></msub>
 </mrow>
 <mrow><msub><mrow>
@@ -231,12 +224,12 @@ of view of the stator equivalent circuit of <b>Fig.</b> <a href="#x34-99001r6">
 <p class="noindent">corresponding to the leakage impedance of an equivalent stationary secondary. To complete the equivalent circuit,
 we must determine <math display="inline"><msub><mrow><mi>Z</mi></mrow><mrow><mn>2</mn></mrow></msub></math>
 by representing the stator and rotor voltages and currents in terms of rotor quantities as <b>referred to
-the stator</b><span class="margin-block">. <span class="margin-comment"><span class="ellipsis">[160]</span>
+the stator</b><span class="margin-block">. <span class="margin-comment"><a class="ellipsis" href="#m-ref-166">[166]</a>
 <span class="sidenote">Remember these circuits are not physically connected and therefore we need a
 mathematical relation to explain one circuits effect onto the other.</span></span></span>
 </p>
-<p class="noindent"><h5 class="subsubsectionHead" id="header-subsubsection-11"> <a id="x34-100000"></a>Referring Values</h5>
-</p><p class="noindent">As we saw in <span class="refclass-ref">??</span>, from the point of view of the primary, the secondary winding of a transformer can be
+<div class="subsubsection-header"><h5 id="header-subsubsection-6.2.0.14"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x36-112000"></a>Referring Values</span></h5></div>
+<p class="noindent">As we saw in <span class="refclass-ref">??</span>, from the point of view of the primary, the secondary winding of a transformer can be
 replaced by an equivalent secondary winding having the same number of turns as the primary
 winding.
 </p><p class="noindent">In a transformer where the turns ratio and the secondary parameters are known, this can be done by
@@ -250,7 +243,7 @@ winding with the same number of phases and turns as the stator but producing the
 air-gap flux as the actual rotor, the performance as seen from the stator terminals would be
 unchanged.
 </p>
-<div class="warning"><div class="warning-upper">Warning</div><div class="body">
+<div class="block-minor warning"><div class="body">
 <p class="noindent">This concept, which we will adopt here, is especially useful in modelling squirrel-cage rotors for which
 the identity of the rotor “phase windings” is in <b>NOT</b> obvious. </p></div></div>
 <p class="noindent">The rotor of an <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:im">IM</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:im">Induction Machine</a></span><span class="acronym-desc"><a class="glossary" href="#glo:im">an AC electric motor in which the electric current in the rotor
@@ -262,27 +255,28 @@ of the equivalent rotor and the slip-frequency leakage impedance
 <math display="inline"><msub><mrow><mi>Z</mi></mrow><mrow><mstyle class="text"><mtext class="textup" mathvariant="normal">rotor</mtext></mstyle></mrow></msub></math> of the
 actual rotor needs to be: </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-100001r10"></mstyle>
+<mstyle class="label" id="x36-112001r10"></mstyle>
 <msub><mrow><mi>Z</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow></msub> <mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><msub><mrow><mi>Ê</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow></msub>
 </mrow>
 <mrow><msub><mrow>
 <mi>Î</mi>
-</mrow><mrow><mn>2</mn><mi>s</mi></mrow></msub></mrow></mfrac> <mo class="MathClass-rel" stretchy="false">=</mo> <mstyle style="color:#FF0000;"><msubsup><mrow><mi>N</mi></mrow><mrow><mi>e</mi><mi>f</mi><mi>f</mi></mrow><mrow><mn>2</mn></mrow></msubsup></mstyle><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mfrac><mrow><mstyle style="color:#FF0000;"><msubsup><mrow><mi>Ê</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow><mrow></mrow></msubsup></mstyle></mrow>
-<mrow>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mi>Î</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow><mrow></mrow></msubsup></mstyle></mrow></mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup> <mo class="MathClass-rel" stretchy="false">=</mo> <mstyle style="color:#FF0000;"><msubsup><mrow><mi>N</mi></mrow><mrow><mi>e</mi><mi>f</mi><mi>f</mi></mrow><mrow><mn>2</mn></mrow></msubsup></mstyle><mstyle style="color:#FF0000;"><msubsup><mrow><mi>Z</mi></mrow><mrow>
-<mi>r</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow><mrow></mrow></msubsup></mstyle>
+</mrow><mrow><mn>2</mn><mi>s</mi></mrow></msub></mrow></mfrac> <mo class="MathClass-rel" stretchy="false">=</mo> <msubsup><mrow><mi>N</mi></mrow><mrow><mi>e</mi><mi>f</mi><mi>f</mi></mrow><mrow><mn>2</mn></mrow></msubsup><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mfrac><mrow><msubsup><mrow><mi>Ê</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow><mrow></mrow></msubsup></mrow>
+<mrow><msubsup><mrow>
+<mi>Î</mi>
+</mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow><mrow></mrow></msubsup></mrow></mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup> <mo class="MathClass-rel" stretchy="false">=</mo> <msubsup><mrow><mi>N</mi></mrow><mrow><mi>e</mi><mi>f</mi><mi>f</mi></mrow><mrow><mn>2</mn></mrow></msubsup><msubsup><mrow><mi>Z</mi></mrow><mrow>
+<mi>r</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow><mrow></mrow></msubsup>
 </math></td><td class="eq-no"><span style="color:#326199;">[<math display="inline"><mstyle mathvariant="normal"><mi mathvariant="normal">Ω</mi> </mstyle> </math>]</span>(6.10)</td></tr></table>
 <p class="noindent"></p>
 <p class="noindent">where <math display="inline"><msub><mrow><mi>N</mi></mrow><mrow><mstyle class="text"><mtext class="textup" mathvariant="normal">eff</mtext></mstyle></mrow></msub></math>
 is the effective turns ratio between the stator winding and that of the actual rotor winding. Here the
 subscript <math display="inline"><msub><mrow><mo class="MathClass-open" stretchy="false">(</mo></mrow><mrow><mn>2</mn><mi>s</mi></mrow></msub><mo class="MathClass-close" stretchy="false">)</mo></math>
 refers to quantities associated with the referred rotor. Therefore
-<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>Ê</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow></mrow></msubsup></mstyle></math>
+<math display="inline"><msubsup><mrow><mi>Ê</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow></mrow></msubsup></math>
 is the voltage induced in the equivalent rotor by the resultant air-gap flux, and
-<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>Î</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow></mrow></msubsup></mstyle></math> is the
+<math display="inline"><msubsup><mrow><mi>Î</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow></mrow></msubsup></math> is the
 corresponding induced current.
 </p><p class="noindent">When one is concerned with the actual rotor currents and voltages, the turns ratio
-<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>N</mi></mrow><mrow><mi>e</mi><mi>f</mi><mi>f</mi></mrow><mrow></mrow></msubsup></mstyle></math> must
+<math display="inline"><msubsup><mrow><mi>N</mi></mrow><mrow><mi>e</mi><mi>f</mi><mi>f</mi></mrow><mrow></mrow></msubsup></math> must
 be known in order to convert back from equivalent-rotor quantities to those of the actual rotor.
 However, for the purposes of studying <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:im">IM</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:im">Induction Machine</a></span><span class="acronym-desc"><a class="glossary" href="#glo:im">an AC electric motor in which the electric
 current in the rotor that produces torque is obtained by electromagnetic induction from the magnetic
@@ -291,32 +285,31 @@ conversion and a representation in terms of equivalent-rotor quantities is fully
 equivalent circuit based upon equivalent-rotor quantities can be used to represent both coil-wound and
 squirrel-cage rotors.
 </p>
-<p class="noindent"><h5 class="subsubsectionHead" id="header-subsubsection-12"> <a id="x34-101000"></a>Taking Slip into Account</h5>
-</p><p class="noindent">Having taken care of the effects of the stator-to-rotor turns ratio, we next must take into account the
+<div class="subsubsection-header"><h5 id="header-subsubsection-6.2.0.15"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x36-113000"></a>Taking Slip into Account</span></h5></div>
+<p class="noindent">Having taken care of the effects of the stator-to-rotor turns ratio, we next must take into account the
 relative motion between the stator and the rotor with the objective of replacing the actual rotor and its
 slip-frequency voltages and currents with an equivalent stationary rotor with stator-frequency voltages
 and currents.
 </p><p class="noindent">Consider first the slip-frequency leakage impedance of the referred rotor. </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-101001r11"></mstyle>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mi>Z</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow></mrow></msubsup></mstyle>
-<mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><mstyle style="color:#FF0000;"><msubsup><mrow><mi>Ê</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow></mrow></msubsup></mstyle>
-</mrow>
-<mrow>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mi>Î</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow></mrow></msubsup></mstyle></mrow></mfrac> <mo class="MathClass-rel" stretchy="false">=</mo> <mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><mstyle style="color:#FF0000;"><mi>s</mi></mstyle><mstyle style="color:#FF0000;"><msubsup><mrow><mi>X</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle>
+<mstyle class="label" id="x36-113001r11"></mstyle>
+<msubsup><mrow><mi>Z</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><msubsup><mrow><mi>Ê</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow></mrow></msubsup></mrow>
+<mrow><msubsup><mrow>
+<mi>Î</mi>
+</mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow></mrow></msubsup></mrow></mfrac> <mo class="MathClass-rel" stretchy="false">=</mo> <msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><mi>s</mi><msubsup><mrow><mi>X</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup>
 </math></td><td class="eq-no">(6.11)</td></tr></table>
 <p class="noindent"></p>
 <p class="noindent">where </p>
 <ul class="itemize1">
 <li class="itemize">
-<p class="noindent"><math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle></math>
+<p class="noindent"><math display="inline"><msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></math>
 is the referred rotor resistance, and
 </p>
 </li>
 <li class="itemize">
-<p class="noindent"><math display="inline"><mstyle style="color:#FF0000;"><mi>s</mi></mstyle><mstyle style="color:#FF0000;"><msubsup><mrow><mi>X</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle></math>
+<p class="noindent"><math display="inline"><mi>s</mi><msubsup><mrow><mi>X</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></math>
 is the Referred rotor leakage reactance at slip frequency.</p></li></ul>
-<div class="warning"><div class="warning-upper">Warning</div><div class="body">
+<div class="block-minor warning"><div class="body">
 <p class="noindent">Here <math display="inline"><msub><mrow><mi>X</mi></mrow><mrow><mn>2</mn></mrow></msub></math>
 has been defined as the referred rotor leakage reactance at stator frequency
 <math display="inline"><msub><mrow><mi>f</mi></mrow><mrow><mi>e</mi></mrow></msub></math>
@@ -325,7 +318,7 @@ has been defined as the referred rotor leakage reactance at stator frequency
 <math display="inline"><msub><mrow><mi>X</mi></mrow><mrow><mn>2</mn></mrow></msub></math>
 has been converted to the slip-frequency reactance simply by multiplying by the slip
 (<math display="inline"><mi>s</mi></math>). The
-slip-frequency equivalent circuit of one phase of the referred rotor is shown in <b>Fig.</b> <a href="#x34-101002r7">6.7</a>.
+slip-frequency equivalent circuit of one phase of the referred rotor is shown in <b>Fig.</b> <a href="#x36-113002r7">6.7</a>.
 This is the equivalent circuit of the rotor as seen in the slip-frequency rotor reference
 frame. We next observe the resultant air-gap <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:mmf">MMF</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:mmf">Magneto-motive Force</a></span><span class="acronym-desc"><a class="glossary" href="#glo:mmf">The magnetic
 pressure which drives magnetic flux in a magnetic circuit, and is the work done to move a
@@ -333,27 +326,27 @@ unit magnetic pole.</a></span></span></span> wave is produced by the combined ef
 (<math display="inline"><msub><mrow><mi>Î</mi></mrow><mrow><mn>1</mn></mrow></msub></math>) and the equivalent
 load current (<math display="inline"><msub><mrow><mi>Î</mi></mrow><mrow><mn>2</mn></mrow></msub></math>).
 Similarly, it can be expressed in terms of the stator current and the equivalent rotor current
-(<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>Î</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow></mrow></msubsup></mstyle></math>).
+(<math display="inline"><msubsup><mrow><mi>Î</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow></mrow></msubsup></math>).
 </p>
 <div class="sidenote"> <span class="figure">
-<a id="x34-101002r7"></a>
+<a id="x36-113002r7"></a>
 <figcaption class="caption"><span class="id">Figure 6.7: </span><span class="content">Rotor equivalent circuit for a polyphase induction motor at slip frequency.                     </span></figcaption>
 <img alt="PIC" src="figures/Induction-Machines/figures-7.png" style=""/>
 </span>
 <p class="noindent"></p></div>
 <p class="noindent">These two (<span class="alert">2</span>) currents are equal in magnitude since
-<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>Î</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow></mrow></msubsup></mstyle></math> is
+<math display="inline"><msubsup><mrow><mi>Î</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow></mrow></msubsup></math> is
 defined as the current in an equivalent rotor with the same number of turns per phase as the stator.
 Because the resultant air-gap <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:mmf">MMF</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:mmf">Magneto-motive Force</a></span><span class="acronym-desc"><a class="glossary" href="#glo:mmf">The magnetic pressure which drives magnetic
 flux in a magnetic circuit, and is the work done to move a unit magnetic pole.</a></span></span></span> wave is determined by
 the phasor sum of the stator current and the rotor current of either the actual or equivalent rotor,
-<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>Î</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle></math> and
-<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>Î</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow></mrow></msubsup></mstyle></math> must
-also be equal in <span class="margin-block">phase <span class="margin-comment"><span class="ellipsis">[161]</span>
+<math display="inline"><msubsup><mrow><mi>Î</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></math> and
+<math display="inline"><msubsup><mrow><mi>Î</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow></mrow></msubsup></math> must
+also be equal in <span class="margin-block">phase <span class="margin-comment"><a class="ellipsis" href="#m-ref-167">[167]</a>
 <span class="sidenote">at their respective electrical frequencies.</span></span></span> and therefore we can write:
 </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-101003r12"></mstyle><msub><mrow>
+<mstyle class="label" id="x36-113003r12"></mstyle><msub><mrow>
 <mi>Î</mi>
 </mrow><mrow><mn>2</mn><mi>s</mi></mrow></msub>
 <mo class="MathClass-rel" stretchy="false">=</mo><msub><mrow> <mi>Î</mi></mrow><mrow><mn>2</mn></mrow></msub>
@@ -386,7 +379,7 @@ energy, and generators, which convert mechanical energy. This energy conversion 
 forces applying physical work on electric charges. However, electromotive force itself is not a physical
 force</a></span></span></span>s is </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-101004r13"></mstyle>
+<mstyle class="label" id="x36-113004r13"></mstyle>
 <msub><mrow><mi>E</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow></msub> <mo class="MathClass-rel" stretchy="false">=</mo> <mi>s</mi><msub><mrow><mi>E</mi></mrow><mrow><mn>2</mn></mrow></msub>
 </math></td><td class="eq-no">(6.13)</td></tr></table>
 <p class="noindent"></p>
@@ -395,15 +388,15 @@ force</a></span></span></span>s is </p><table class="equation"><tr><td>
 then these two (<span class="alert">2</span>) voltages must also be equal in a phasor sense at their respective electrical frequencies.
 Therefore </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-101005r14"></mstyle><msub><mrow>
+<mstyle class="label" id="x36-113005r14"></mstyle><msub><mrow>
 <mi>Ê</mi>
 </mrow><mrow><mn>2</mn><mi>s</mi></mrow></msub>
 <mo class="MathClass-rel" stretchy="false">=</mo> <mi>s</mi><msub><mrow><mi>Ê</mi></mrow><mrow><mn>2</mn></mrow></msub>
 </math></td><td class="eq-no">(6.14)</td></tr></table>
 <p class="noindent"></p>
-<p class="noindent">Division of <span> Eq. (<a href="#x34-101005r14">6.14</a>)</span>  by <span> Eq. (<a href="#x34-101003r12">6.12</a>)</span>  and use of <span> Eq. (<a href="#x34-101001r11">6.11</a>)</span>  then gives: </p><table class="equation"><tr><td>
+<p class="noindent">Division of <span> Eq. (<a href="#x36-113005r14">6.14</a>)</span>  by <span> Eq. (<a href="#x36-113003r12">6.12</a>)</span>  and use of <span> Eq. (<a href="#x36-113001r11">6.11</a>)</span>  then gives: </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-101006r15"></mstyle>
+<mstyle class="label" id="x36-113006r15"></mstyle>
 <mfrac>
 <mrow><msub><mrow>
 <mi>Ê</mi>
@@ -429,21 +422,21 @@ Therefore </p><table class="equation"><tr><td>
 <p class="noindent">We have achieved our objective.
 </p>
 <p class="noindent"></p><figure class="float">
-<a id="x34-101007r8"></a>
+<a id="x36-113007r8"></a>
 <figcaption class="caption"><span class="id">Figure 6.8: </span><span class="content">Single-phase equivalent circuit for a polyphase induction motor.                            </span></figcaption>
 <img alt="PIC" src="figures/Induction-Machines/figures-8.png" style=""/>
 </figure>
 <p class="noindent"><math display="inline"><msub><mrow><mi>Z</mi></mrow><mrow><mn>2</mn></mrow></msub></math> is the
 impedance of the equivalent stationary rotor which appears across the load terminals of the stator
-equivalent circuit of <b>Fig.</b> <a href="#x34-99001r6">6.6</a>. The final result is shown in the single-phase equivalent circuit of
-<b>Fig.</b> <a href="#x34-101007r8">6.8</a>. The combined effect of shaft load and rotor resistance appears as a reflected resistance
+equivalent circuit of <b>Fig.</b> <a href="#x36-111001r6">6.6</a>. The final result is shown in the single-phase equivalent circuit of
+<b>Fig.</b> <a href="#x36-113007r8">6.8</a>. The combined effect of shaft load and rotor resistance appears as a reflected resistance
 (<math display="inline"><msub><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow></msub><mo class="MathClass-bin" stretchy="false">/</mo><mi>s</mi></math>), a function
 of slip and therefore of the mechanical load. The current in the reflected rotor impedance equals the load
 component <math display="inline"><msub><mrow><mi>Î</mi></mrow><mrow><mn>2</mn></mrow></msub></math>
 of stator current; the voltage across this impedance equals the stator voltage
 <math display="inline"><msub><mrow><mi>Ê</mi></mrow><mrow><mn>2</mn></mrow></msub></math>.
 </p>
-<div class="warning"><div class="warning-upper">Warning</div><div class="body">
+<div class="block-minor warning"><div class="body">
 <p class="noindent">When rotor currents and voltages are reflected into the stator, their <span class="alert">frequency is also changed</span> to stator frequency.
 </p></div></div>
 <p class="noindent">All rotor electrical phenomena, when viewed from the stator, become stator-frequency phenomena,
@@ -451,15 +444,15 @@ because the stator winding simply sees <span class="acronym"><span class="acrony
 magnetic flux in a magnetic circuit, and is the work done to move a unit magnetic pole.</a></span></span></span> and flux waves
 travelling at synchronous speed.
 </p>
-<p class="noindent"><div class="subsection-header"> <h4 id="header-subsection-6.2.1"> <a class="pdf-icon" href="DriveTechnologyLectureBook.pdf#subsection.6.2.1"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="number">6.2.1</span> <span class="title"> <a id="x34-1020006.2.1"></a>Analysing the Equivalent Circuit</span></h4></div>
-</p><p class="noindent">The single-phase equivalent circuit shown in <b>Fig.</b> <a href="#x34-101007r8">6.8</a> can be used to determine a wide variety of
+<div class="subsection-header"><h4 id="header-subsection-6.2.1"><span class="number">6.2.1</span><a class="pdf-icon" href="DriveTechnologyLectureBook.pdf#subsection.6.2.1"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x36-1140006.2.1"></a>Analysing the Equivalent Circuit</span></h4></div>
+<p class="noindent">The single-phase equivalent circuit shown in <b>Fig.</b> <a href="#x36-113007r8">6.8</a> can be used to determine a wide variety of
 steady-state performance characteristics of poly-phase <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:im">IM</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:im">Induction Machine</a></span><span class="acronym-desc"><a class="glossary" href="#glo:im">an AC electric motor in
 which the electric current in the rotor that produces torque is obtained by electromagnetic induction
 from the magnetic field of the stator winding.</a></span></span></span>s.
 </p>
 <div class="quote"> These include variations of <span class="alert">current</span>, <span class="alert">speed</span>, and <span class="alert">losses</span> as the load-torque requirements change, as well as the <span class="alert">starting torque</span>, and the <span class="alert">maximum torque</span>.
 </div>
-<div class="info-block" id="info-block-6.40"> <a class="copiable-link" href="#info-block-6.40"> ¶</a> <span class="info-upper"> <span class="info-header"> <b>Information 6.<a id="x34-102001r40"></a>40: </b> </span> <span class="info-title"> More than a Variable </span> </span> <div class="body">
+<dl class="def-block block-major info-block"> <a class="copiable-link" href="#info-block-6.42" id="info-block-6.42"> ¶</a> <dt class="def-line"> <span class="upper"> <span class="header"> <b>Information 6.<a id="x36-114001r42"></a>42: </b> </span> <span class="title"> More than a Variable </span> </span> <input class="body-button" type="button" value="Show/Hide"/> </dt> <dd class="body">
 <p class="noindent">In practice, the equivalent-circuit parameters may be a function of operating conditions. </p>
 <hr/>
 <p class="noindent"> 
@@ -467,103 +460,91 @@ Specifically,
 temperature will affect the values of the resistances and the rotor parameters of a squirrel-cage motor
 may change with slip.
 </p>
-</div></div>
+</dd></dl>
 <p class="noindent">The equivalent circuit shows that the total power transferred across the air gap
-(<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>g</mi><mi>a</mi><mi>p</mi></mrow><mrow></mrow></msubsup></mstyle></math>) from
+(<math display="inline"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>g</mi><mi>a</mi><mi>p</mi></mrow><mrow></mrow></msubsup></math>) from
 the stator is </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-102002r16"></mstyle>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>g</mi><mi>a</mi><mi>p</mi></mrow><mrow></mrow></msubsup></mstyle>
-<mo class="MathClass-rel" stretchy="false">=</mo> <mstyle style="color:#FF0000;"><mi>q</mi></mstyle><mstyle style="color:#FF0000;"><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></msubsup></mstyle><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mfrac><mrow><mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle></mrow>
+<mstyle class="label" id="x36-114002r16"></mstyle>
+<msubsup><mrow><mi>P</mi></mrow><mrow><mi>g</mi><mi>a</mi><mi>p</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo> <mi>q</mi><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></msubsup><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mfrac><mrow><msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mrow>
 <mrow>
-<mstyle style="color:#FF0000;"><mi>s</mi></mstyle>
-</mrow>
-</mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow></mrow><mrow></mrow></msup>
+<mi>s</mi></mrow></mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow></mrow><mrow></mrow></msup>
 </math></td><td class="eq-no">(6.16)</td></tr></table>
 <p class="noindent"></p>
-<p class="noindent">where <math display="inline"><mstyle style="color:#FF0000;"><mi>q</mi></mstyle></math> is the number of stator
-phases. The total rotor <math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>I</mi></mrow><mrow></mrow><mrow><mn>2</mn></mrow></msubsup></mstyle><mstyle style="color:#FF0000;"><mi>R</mi></mstyle></math>
-loss (<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow><mrow></mrow></msubsup></mstyle></math>) , can be
-calculated from the <math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>I</mi></mrow><mrow></mrow><mrow><mn>2</mn></mrow></msubsup></mstyle><mstyle style="color:#FF0000;"><mi>R</mi></mstyle></math>
+<p class="noindent">where <math display="inline"><mi>q</mi></math> is the number of stator
+phases. The total rotor <math display="inline"><msubsup><mrow><mi>I</mi></mrow><mrow></mrow><mrow><mn>2</mn></mrow></msubsup><mi>R</mi></math>
+loss (<math display="inline"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow><mrow></mrow></msubsup></math>) , can be
+calculated from the <math display="inline"><msubsup><mrow><mi>I</mi></mrow><mrow></mrow><mrow><mn>2</mn></mrow></msubsup><mi>R</mi></math>
 loss in the equivalent rotor as: </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-102003r17"></mstyle>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow><mrow></mrow></msubsup></mstyle>
-<mo class="MathClass-rel" stretchy="false">=</mo> <mstyle style="color:#FF0000;"><mi>q</mi></mstyle><mstyle style="color:#FF0000;"><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow><mn>2</mn></mrow></msubsup></mstyle><mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow>
-<mn>2</mn></mrow><mrow></mrow></msubsup></mstyle>
+<mstyle class="label" id="x36-114003r17"></mstyle>
+<msubsup><mrow><mi>P</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo> <mi>q</mi><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow><mn>2</mn></mrow></msubsup><msubsup><mrow><mi>R</mi></mrow><mrow>
+<mn>2</mn></mrow><mrow></mrow></msubsup>
 </math></td><td class="eq-no">(6.17)</td></tr></table>
 <p class="noindent"></p>
-<p class="noindent">Given we know <math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow></mrow></msubsup></mstyle> <mo class="MathClass-rel" stretchy="false">=</mo> <mstyle style="color:#FF0000;"><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle></math>,
-we can write <span> Eq. (<a href="#x34-102003r17">6.17</a>)</span>  as </p><table class="equation"><tr><td>
+<p class="noindent">Given we know <math display="inline"><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn><mi>s</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo> <msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></math>,
+we can write <span> Eq. (<a href="#x36-114003r17">6.17</a>)</span>  as </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-102004r18"></mstyle>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow><mrow></mrow></msubsup></mstyle>
-<mo class="MathClass-rel" stretchy="false">=</mo> <mstyle style="color:#FF0000;"><mi>q</mi></mstyle><mstyle style="color:#FF0000;"><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></msubsup></mstyle><mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow>
-<mn>2</mn></mrow><mrow></mrow></msubsup></mstyle>
+<mstyle class="label" id="x36-114004r18"></mstyle>
+<msubsup><mrow><mi>P</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo> <mi>q</mi><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></msubsup><msubsup><mrow><mi>R</mi></mrow><mrow>
+<mn>2</mn></mrow><mrow></mrow></msubsup>
 </math></td><td class="eq-no">(6.18)</td></tr></table>
 <p class="noindent"></p>
-<p class="noindent">The electromechanical power (<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle></math>)
-developed by the motor can now be determined by subtracting the rotor power dissipation of <span> Eq. (<a href="#x34-102004r18">6.18</a>)</span>  from the
-air-gap power (<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>g</mi><mi>a</mi><mi>p</mi></mrow><mrow></mrow></msubsup></mstyle></math>):
+<p class="noindent">The electromechanical power (<math display="inline"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></math>)
+developed by the motor can now be determined by subtracting the rotor power dissipation of <span> Eq. (<a href="#x36-114004r18">6.18</a>)</span>  from the
+air-gap power (<math display="inline"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>g</mi><mi>a</mi><mi>p</mi></mrow><mrow></mrow></msubsup></math>):
 </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-102005r19"></mstyle>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle>
-<mo class="MathClass-rel" stretchy="false">=</mo> <mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>g</mi><mi>a</mi><mi>p</mi></mrow><mrow></mrow></msubsup></mstyle> <mo class="MathClass-bin" stretchy="false">−</mo> <mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow><mrow></mrow></msubsup></mstyle> <mo class="MathClass-rel" stretchy="false">=</mo> <mstyle style="color:#FF0000;"><mi>q</mi></mstyle><mstyle style="color:#FF0000;"><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></msubsup></mstyle><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mfrac><mrow><mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle></mrow>
+<mstyle class="label" id="x36-114005r19"></mstyle>
+<msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo> <msubsup><mrow><mi>P</mi></mrow><mrow><mi>g</mi><mi>a</mi><mi>p</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-bin" stretchy="false">−</mo> <msubsup><mrow><mi>P</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo> <mi>q</mi><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></msubsup><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mfrac><mrow><msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mrow>
 <mrow>
-<mstyle style="color:#FF0000;"><mi>s</mi></mstyle>
-</mrow>
-</mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow></mrow><mrow></mrow></msup> <mo class="MathClass-bin" stretchy="false">−</mo> <mstyle style="color:#FF0000;"><mi>q</mi></mstyle><mstyle style="color:#FF0000;"><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></msubsup></mstyle><mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow>
-<mn>2</mn></mrow><mrow></mrow></msubsup></mstyle><mspace class="quad" width="1em"></mspace><mstyle class="text"><mtext>or</mtext></mstyle><mspace class="quad" width="1em"></mspace><mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle> <mo class="MathClass-rel" stretchy="false">=</mo> <mstyle style="color:#FF0000;"><mi>q</mi></mstyle><mstyle style="color:#FF0000;"><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></msubsup></mstyle><mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow>
-<mn>2</mn></mrow><mrow></mrow></msubsup></mstyle><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mfrac>
+<mi>s</mi></mrow></mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow></mrow><mrow></mrow></msup> <mo class="MathClass-bin" stretchy="false">−</mo> <mi>q</mi><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></msubsup><msubsup><mrow><mi>R</mi></mrow><mrow>
+<mn>2</mn></mrow><mrow></mrow></msubsup><mspace class="quad" width="1em"></mspace><mstyle class="text"><mtext>or</mtext></mstyle><mspace class="quad" width="1em"></mspace><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo> <mi>q</mi><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></msubsup><msubsup><mrow><mi>R</mi></mrow><mrow>
+<mn>2</mn></mrow><mrow></mrow></msubsup><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mfrac>
 <mrow>
-<mn>1</mn> <mo class="MathClass-bin" stretchy="false">−</mo> <mstyle style="color:#FF0000;"><mi>s</mi></mstyle></mrow>
+<mn>1</mn> <mo class="MathClass-bin" stretchy="false">−</mo> <mi>s</mi></mrow>
 <mrow>
-<mstyle style="color:#FF0000;"><mi>s</mi></mstyle>
-</mrow>
-</mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow></mrow><mrow></mrow></msup>
+<mi>s</mi></mrow></mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow></mrow><mrow></mrow></msup>
 </math></td><td class="eq-no">(6.19)</td></tr></table>
 <p class="noindent"></p>
-<p class="noindent">Comparing <span> Eq. (<a href="#x34-102002r16">6.16</a>)</span>  with <span> Eq. (<a href="#x34-102005r19">6.19</a>)</span>  gives us: </p><table class="equation"><tr><td>
+<p class="noindent">Comparing <span> Eq. (<a href="#x36-114002r16">6.16</a>)</span>  with <span> Eq. (<a href="#x36-114005r19">6.19</a>)</span>  gives us: </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-102006r20"></mstyle>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle>
-<mo class="MathClass-rel" stretchy="false">=</mo><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mn>1</mn> <mo class="MathClass-bin" stretchy="false">−</mo> <mstyle style="color:#FF0000;"><mi>s</mi></mstyle></mrow><mo fence="true" form="postfix">)</mo></mrow></mrow><mrow></mrow></msup><mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>g</mi><mi>a</mi><mi>p</mi></mrow><mrow></mrow></msubsup></mstyle><mspace class="qquad" width="2em"></mspace><mstyle class="text"><mtext>and</mtext></mstyle><mspace class="qquad" width="2em"></mspace><mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow><mrow></mrow></msubsup></mstyle> <mo class="MathClass-rel" stretchy="false">=</mo> <mstyle style="color:#FF0000;"><mi>s</mi></mstyle><mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>g</mi><mi>a</mi><mi>p</mi></mrow><mrow></mrow></msubsup></mstyle>
+<mstyle class="label" id="x36-114006r20"></mstyle>
+<msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mn>1</mn> <mo class="MathClass-bin" stretchy="false">−</mo> <mi>s</mi></mrow><mo fence="true" form="postfix">)</mo></mrow></mrow><mrow></mrow></msup><msubsup><mrow><mi>P</mi></mrow><mrow><mi>g</mi><mi>a</mi><mi>p</mi></mrow><mrow></mrow></msubsup><mspace class="qquad" width="2em"></mspace><mstyle class="text"><mtext>and</mtext></mstyle><mspace class="qquad" width="2em"></mspace><msubsup><mrow><mi>P</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo> <mi>s</mi><msubsup><mrow><mi>P</mi></mrow><mrow><mi>g</mi><mi>a</mi><mi>p</mi></mrow><mrow></mrow></msubsup>
 </math></td><td class="eq-no">(6.20)</td></tr></table>
 <p class="noindent"></p>
 <p class="noindent">We see then that, of the total power delivered across the air gap to the rotor, the fraction
 (<math display="inline"><mn>1</mn> <mo class="MathClass-bin" stretchy="false">−</mo> <mi>s</mi></math>) is converted to mechanical
 power and the fraction <math display="inline"><mi>s</mi></math>
-is dissipated as <math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>I</mi></mrow><mrow></mrow><mrow><mn>2</mn></mrow></msubsup></mstyle><mstyle style="color:#FF0000;"><mi>R</mi></mstyle></math>loss
+is dissipated as <math display="inline"><msubsup><mrow><mi>I</mi></mrow><mrow></mrow><mrow><mn>2</mn></mrow></msubsup><mi>R</mi></math>loss
 in the rotor conductors. Similarly, the power dissipated in the rotor can be expressed in terms of the
 electromechanical power as </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-102007r21"></mstyle>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow><mrow></mrow></msubsup></mstyle>
-<mo class="MathClass-rel" stretchy="false">=</mo><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow> <mfrac><mrow><mstyle style="color:#FF0000;"><mi>s</mi></mstyle></mrow>
+<mstyle class="label" id="x36-114007r21"></mstyle>
+<msubsup><mrow><mi>P</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow> <mfrac><mrow><mi>s</mi></mrow>
 <mrow>
-<mn>1</mn> <mo class="MathClass-bin" stretchy="false">−</mo> <mstyle style="color:#FF0000;"><mi>s</mi></mstyle></mrow></mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow></mrow><mrow></mrow></msup><mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle>
+<mn>1</mn> <mo class="MathClass-bin" stretchy="false">−</mo> <mi>s</mi></mrow></mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow></mrow><mrow></mrow></msup><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup>
 </math></td><td class="eq-no">(6.21)</td></tr></table>
 <p class="noindent"></p>
-<p class="noindent">From <span> Eq. (<a href="#x34-102006r20">6.20</a>)</span>  and <span> Eq. (<a href="#x34-102007r21">6.21</a>)</span> , it is evident that an <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:im">IM</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:im">Induction Machine</a></span><span class="acronym-desc"><a class="glossary" href="#glo:im">an AC electric motor in
+<p class="noindent">From <span> Eq. (<a href="#x36-114006r20">6.20</a>)</span>  and <span> Eq. (<a href="#x36-114007r21">6.21</a>)</span> , it is evident that an <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:im">IM</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:im">Induction Machine</a></span><span class="acronym-desc"><a class="glossary" href="#glo:im">an AC electric motor in
 which the electric current in the rotor that produces torque is obtained by electromagnetic induction
 from the magnetic field of the stator winding.</a></span></span></span> operating at high slip is an inefficient device. The
-equivalent of <b>Fig.</b> <a href="#x34-102008r9">6.9</a> emphasizes the relationship between rotor loss and electromechanical power. The
+equivalent of <b>Fig.</b> <a href="#x36-114008r9">6.9</a> emphasizes the relationship between rotor loss and electromechanical power. The
 rotor power dissipation per stator phase corresponds to the power dissipated in the resistance
 <math display="inline"><msub><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow></msub></math> while
 the electromechanical power per stator phase is equal to the power delivered to the resistance
 <math display="inline"><msub><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow></msub><mo class="MathClass-open" stretchy="false">(</mo><mn>1</mn> <mo class="MathClass-bin" stretchy="false">−</mo> <mi>s</mi><mo class="MathClass-close" stretchy="false">)</mo><mo class="MathClass-bin" stretchy="false">/</mo><mi>s</mi></math>.
 </p>
 <p class="noindent"></p><figure class="float">
-<a id="x34-102008r9"></a>
+<a id="x36-114008r9"></a>
 <figcaption class="caption"><span class="id">Figure 6.9: 
          </span><span class="content">Alternative         form         of         the         poly-phase         induction         machine         equivalent
          circuit.         Compared         to         the         previous         one,         please         observe         the
-         <math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle></math>
+         <math display="inline"><msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></math>
          resistance on the rotor side.                                                    </span></figcaption>
 <img alt="PIC" src="figures/Induction-Machines/figures-2.png" style=""/>
 </figure>
-<a id="x34-102009r1"></a>
+<a id="x36-114009r1"></a>
 <div class="exer-block"> <span class="exer-upper"> <span class="exer-header"> <b><b>Exercise</b> 6.1: </b> </span> <span class="exer-title"> Power Analysis </span> </span> <div class="body">
 <p class="noindent">A three-phase, two-pole, <math display="inline"><mn>6</mn><mn>0</mn></math> <math display="inline"><mstyle mathvariant="normal"><mi>H</mi><mi>z</mi></mstyle></math>
 <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:im">IM</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:im">Induction Machine</a></span><span class="acronym-desc"><a class="glossary" href="#glo:im">an AC electric motor in which the electric current in the
@@ -600,36 +581,32 @@ Therefore: </p><table class="equation-star"><tr><td>
 <msub><mrow><mi>P</mi></mrow><mrow><mstyle class="text"><mtext>rotor</mtext></mstyle></mrow></msub> <mo class="MathClass-rel" stretchy="false">=</mo> <mi>s</mi><msub><mrow><mi>P</mi></mrow><mrow><mstyle class="text"><mtext>gap</mtext></mstyle></mrow></msub> <mo class="MathClass-rel" stretchy="false">=</mo> <mn>0</mn><mo class="MathClass-punc" stretchy="false">,</mo><mn>0</mn><mn>2</mn><mn>7</mn><mn>2</mn> <mi>×</mi> <mn>1</mn><mn>5</mn><mi>,</mi><mn>4</mn><mspace class="thinspace" width="0.17em"></mspace><mstyle mathvariant="normal"><mi>k</mi><mi>W</mi></mstyle> <mo class="MathClass-rel" stretchy="false">=</mo> <mn>4</mn><mn>1</mn><mn>9</mn><mspace class="thinspace" width="0.17em"></mspace><mstyle mathvariant="normal"><mi>W</mi></mstyle><mspace class="quad" width="1em"></mspace><mo class="MathClass-ord">■</mo>
 </math></td></tr></table>
 <p class="noindent"></p></div> </div>
-<p class="noindent">The electromechanical torque (<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle></math>)
-corresponding to the power (<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle></math>)
+<p class="noindent">The electromechanical torque (<math display="inline"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></math>)
+corresponding to the power (<math display="inline"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></math>)
 can be obtained by recalling that mechanical power equals torque times angular velocity (i.e.,
-<math display="inline"><mstyle style="color:#FF0000;"><mi>P</mi></mstyle> <mo class="MathClass-rel" stretchy="false">=</mo> <mstyle style="color:#FF0000;"><mi>T</mi></mstyle><mi>ω</mi></math>).
+<math display="inline"><mi>P</mi> <mo class="MathClass-rel" stretchy="false">=</mo> <mi>T</mi><mi>ω</mi></math>).
 Therefore, </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-102010r22"></mstyle>
+<mstyle class="label" id="x36-114010r22"></mstyle>
 <msub><mrow><mi>P</mi></mrow><mrow><mstyle class="text"><mtext>mech</mtext></mstyle></mrow></msub> <mo class="MathClass-rel" stretchy="false">=</mo> <msub><mrow><mi>ω</mi></mrow><mrow><mstyle class="text"><mtext>m</mtext></mstyle></mrow></msub><msub><mrow><mi>T</mi></mrow><mrow><mstyle class="text"><mtext>mech</mtext></mstyle></mrow></msub> <mo class="MathClass-rel" stretchy="false">=</mo> <mo class="MathClass-open" stretchy="false">(</mo><mn>1</mn> <mo class="MathClass-bin" stretchy="false">−</mo> <mi>s</mi><mo class="MathClass-close" stretchy="false">)</mo><msub><mrow><mi>ω</mi></mrow><mrow><mstyle class="text"><mtext>s</mtext></mstyle></mrow></msub><msub><mrow><mi>T</mi></mrow><mrow><mstyle class="text"><mtext>mech</mtext></mstyle></mrow></msub>
 </math></td><td class="eq-no"><span style="color:#326199;">[<math display="inline"><mstyle mathvariant="normal"><mi>W</mi></mstyle> </math>]</span>(6.22)</td></tr></table>
 <p class="noindent"></p>
-<p class="noindent">where <math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle></math>
+<p class="noindent">where <math display="inline"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></math>
 is in <math display="inline"><mstyle mathvariant="normal"><mi>W</mi></mstyle></math>,
 <math display="inline"><msubsup><mrow><mi>ω</mi></mrow><mrow><mi>s</mi></mrow><mrow></mrow></msubsup></math> in
 <math display="inline"><mstyle mathvariant="normal"><mi>r</mi><mi>a</mi><mi>d</mi></mstyle><mspace class="thinspace" width="0.17em"></mspace><msup><mrow><mstyle mathvariant="normal"><mi>s</mi></mstyle></mrow><mrow><mo class="MathClass-bin" stretchy="false">−</mo><mn>1</mn></mrow></msup></math>,
-<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle></math> is in
+<math display="inline"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></math> is in
 <math display="inline"><mstyle mathvariant="normal"><mi>N</mi></mstyle><mspace class="thinspace" width="0.17em"></mspace><mstyle mathvariant="normal"><mi>m</mi></mstyle></math>. Use of
 Eq. 
-(<a href="#x34-102005r19">6.19</a>) 
-and Eq. (<a href="#x34-102006r20">6.20</a>) leads to: </p><table class="equation"><tr><td>
+(<a href="#x36-114005r19">6.19</a>) 
+and Eq. (<a href="#x36-114006r20">6.20</a>) leads to: </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-102011r23"></mstyle>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle>
-<mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle>
-</mrow>
+<mstyle class="label" id="x36-114011r23"></mstyle>
+<msubsup><mrow><mi>T</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mrow>
 <mrow><msubsup><mrow>
-<mi>ω</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup></mrow></mfrac> <mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>g</mi><mi>a</mi><mi>p</mi></mrow><mrow></mrow></msubsup></mstyle>
-</mrow>
+<mi>ω</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup></mrow></mfrac> <mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><msubsup><mrow><mi>P</mi></mrow><mrow><mi>g</mi><mi>a</mi><mi>p</mi></mrow><mrow></mrow></msubsup></mrow>
 <mrow><msubsup><mrow>
-<mi>ω</mi></mrow><mrow><mi>s</mi></mrow><mrow></mrow></msubsup></mrow></mfrac> <mo class="MathClass-rel" stretchy="false">=</mo> <mstyle style="color:#FF0000;"><mi>q</mi></mstyle><mfrac><mrow><mstyle style="color:#FF0000;"><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></msubsup></mstyle><msup><mrow>
-<mrow><mo fence="true" form="prefix">(</mo><mrow><mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle><mo class="MathClass-bin" stretchy="false">/</mo><mstyle style="color:#FF0000;"><mi>s</mi></mstyle></mrow><mo fence="true" form="postfix">)</mo></mrow></mrow><mrow></mrow></msup></mrow>
+<mi>ω</mi></mrow><mrow><mi>s</mi></mrow><mrow></mrow></msubsup></mrow></mfrac> <mo class="MathClass-rel" stretchy="false">=</mo> <mi>q</mi><mfrac><mrow><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></msubsup><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup><mo class="MathClass-bin" stretchy="false">/</mo><mi>s</mi></mrow><mo fence="true" form="postfix">)</mo></mrow></mrow><mrow></mrow></msup></mrow>
 <mrow><msubsup><mrow>
 <mi>ω</mi></mrow><mrow><mi>s</mi></mrow><mrow></mrow></msubsup></mrow></mfrac>
 </math></td><td class="eq-no"><span style="color:#326199;">[<math display="inline"><mstyle mathvariant="normal"><mi>N</mi></mstyle> <mspace class="thinspace" width="0.17em"></mspace> <mstyle mathvariant="normal"> <mi>m</mi></mstyle> </math>]</span>(6.23)</td></tr></table>
@@ -639,46 +616,41 @@ is the number of phases. We can derive the synchronous mechanical angular veloci
 (<math display="inline"><msub><mrow><mi>ω</mi></mrow><mrow><mstyle class="text"><mtext class="textup" mathvariant="normal">s</mtext></mstyle></mrow></msub></math>) as:
 </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-102012r24"></mstyle>
+<mstyle class="label" id="x36-114012r24"></mstyle>
 <msub><mrow><mi>ω</mi></mrow><mrow><mi>s</mi></mrow></msub> <mo class="MathClass-rel" stretchy="false">=</mo><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow> <mfrac><mrow><mn>2</mn></mrow>
 <mrow>
-<mstyle class="text"><mtext>poles</mtext></mstyle></mrow></mfrac><msub><mrow><mi>ω</mi></mrow><mrow><mi>e</mi></mrow></msub></mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup><mspace class="qquad" width="2em"></mspace><mstyle class="text"><mtext>where</mtext></mstyle><mspace class="qquad" width="2em"></mspace><msubsup><mrow><mi>ω</mi></mrow><mrow><mi>e</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo> <mn>2</mn><mi>π</mi><mstyle style="color:#FF0000;"><msubsup><mrow><mi>f</mi></mrow><mrow><mi>e</mi></mrow><mrow></mrow></msubsup></mstyle>
+<mstyle class="text"><mtext>poles</mtext></mstyle></mrow></mfrac><msub><mrow><mi>ω</mi></mrow><mrow><mi>e</mi></mrow></msub></mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup><mspace class="qquad" width="2em"></mspace><mstyle class="text"><mtext>where</mtext></mstyle><mspace class="qquad" width="2em"></mspace><msubsup><mrow><mi>ω</mi></mrow><mrow><mi>e</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo> <mn>2</mn><mi>π</mi><msubsup><mrow><mi>f</mi></mrow><mrow><mi>e</mi></mrow><mrow></mrow></msubsup>
 </math></td><td class="eq-no"><span style="color:#326199;">[<math display="inline"><mstyle mathvariant="normal"><mi>r</mi><mi>a</mi><mi>d</mi> </mstyle> <mspace class="thinspace" width="0.17em"></mspace><msup><mrow> <mstyle mathvariant="normal"> <mi>s</mi></mstyle> </mrow><mrow><mo class="MathClass-bin" stretchy="false">−</mo><mn>1</mn> </mrow> </msup> </math>]</span>(6.24)</td></tr></table>
 <p class="noindent"></p>
-<p class="noindent"><span> Eq. (<a href="#x34-102011r23">6.23</a>)</span>  can be written in terms of the electrical frequency
+<p class="noindent"><span> Eq. (<a href="#x36-114011r23">6.23</a>)</span>  can be written in terms of the electrical frequency
 (<math display="inline"><msubsup><mrow><mi>ω</mi></mrow><mrow><mi>e</mi></mrow><mrow></mrow></msubsup></math>) as
 </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-102013r25"></mstyle>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle>
-<mo class="MathClass-rel" stretchy="false">=</mo><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mfrac><mrow><mstyle class="text"><mtext>poles</mtext></mstyle></mrow>
+<mstyle class="label" id="x36-114013r25"></mstyle>
+<msubsup><mrow><mi>T</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mfrac><mrow><mstyle class="text"><mtext>poles</mtext></mstyle></mrow>
 <mrow>
-<mn>2</mn><msubsup><mrow><mi>ω</mi></mrow><mrow><mi>e</mi></mrow><mrow></mrow></msubsup></mrow></mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup><mstyle style="color:#FF0000;"><mi>q</mi></mstyle><mstyle style="color:#FF0000;"><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></msubsup></mstyle><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mfrac><mrow><mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle></mrow>
+<mn>2</mn><msubsup><mrow><mi>ω</mi></mrow><mrow><mi>e</mi></mrow><mrow></mrow></msubsup></mrow></mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup><mi>q</mi><msubsup><mrow><mi>I</mi></mrow><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></msubsup><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mfrac><mrow><msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mrow>
 <mrow>
-<mstyle style="color:#FF0000;"><mi>s</mi></mstyle>
-</mrow>
-</mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow></mrow><mrow></mrow></msup>
+<mi>s</mi></mrow></mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow></mrow><mrow></mrow></msup>
 </math></td><td class="eq-no"><span style="color:#326199;">[<math display="inline"><mstyle mathvariant="normal"><mi>N</mi></mstyle> <mspace class="thinspace" width="0.17em"></mspace> <mstyle mathvariant="normal"> <mi>m</mi></mstyle> </math>]</span>(6.25)</td></tr></table>
 <p class="noindent"></p>
-<p class="noindent">The mechanical torque (<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle></math>)
-and power (<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle></math>)
+<p class="noindent">The mechanical torque (<math display="inline"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></math>)
+and power (<math display="inline"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></math>)
 are <b>NOT</b> the output values available at the shaft because <span class="alert">friction</span>, <span class="alert">windage</span>, and <span class="alert">stray-load losses</span> remain to be accounted
 for. It is obviously correct to subtract friction, windage, and other rotational losses from
-<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle></math> or
-<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle></math> and it
+<math display="inline"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></math> or
+<math display="inline"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></math> and it
 is generally assumed that stray load effects can be subtracted in the same manner.
 </p><p class="noindent">The remainder is available as output power from the shaft for useful work. Therefore: </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-102014r26"></mstyle>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>s</mi><mi>h</mi><mi>a</mi><mi>f</mi><mi>t</mi></mrow><mrow></mrow></msubsup></mstyle>
-<mo class="MathClass-rel" stretchy="false">=</mo> <mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle> <mo class="MathClass-bin" stretchy="false">−</mo> <mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi></mrow><mrow></mrow></msubsup></mstyle><mspace class="qquad" width="2em"></mspace><mstyle class="text"><mtext>and</mtext></mstyle><mspace class="qquad" width="2em"></mspace><mstyle style="color:#FF0000;"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>s</mi><mi>h</mi><mi>a</mi><mi>f</mi><mi>t</mi></mrow><mrow></mrow></msubsup></mstyle> <mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>s</mi><mi>h</mi><mi>a</mi><mi>f</mi><mi>t</mi></mrow><mrow></mrow></msubsup></mstyle>
-</mrow>
+<mstyle class="label" id="x36-114014r26"></mstyle>
+<msubsup><mrow><mi>P</mi></mrow><mrow><mi>s</mi><mi>h</mi><mi>a</mi><mi>f</mi><mi>t</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo> <msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-bin" stretchy="false">−</mo> <msubsup><mrow><mi>P</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi></mrow><mrow></mrow></msubsup><mspace class="qquad" width="2em"></mspace><mstyle class="text"><mtext>and</mtext></mstyle><mspace class="qquad" width="2em"></mspace><msubsup><mrow><mi>T</mi></mrow><mrow><mi>s</mi><mi>h</mi><mi>a</mi><mi>f</mi><mi>t</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><msubsup><mrow><mi>P</mi></mrow><mrow><mi>s</mi><mi>h</mi><mi>a</mi><mi>f</mi><mi>t</mi></mrow><mrow></mrow></msubsup></mrow>
 <mrow><msubsup><mrow>
-<mi>ω</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup></mrow></mfrac> <mo class="MathClass-rel" stretchy="false">=</mo> <mstyle style="color:#FF0000;"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle> <mo class="MathClass-bin" stretchy="false">−</mo> <mstyle style="color:#FF0000;"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi></mrow><mrow></mrow></msubsup></mstyle>
+<mi>ω</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup></mrow></mfrac> <mo class="MathClass-rel" stretchy="false">=</mo> <msubsup><mrow><mi>T</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-bin" stretchy="false">−</mo> <msubsup><mrow><mi>T</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi></mrow><mrow></mrow></msubsup>
 </math></td><td class="eq-no">(6.26)</td></tr></table>
 <p class="noindent"></p>
-<p class="noindent">where <math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi></mrow><mrow></mrow></msubsup></mstyle></math>
-and <math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi></mrow><mrow></mrow></msubsup></mstyle></math> are
+<p class="noindent">where <math display="inline"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi></mrow><mrow></mrow></msubsup></math>
+and <math display="inline"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>r</mi><mi>o</mi><mi>t</mi></mrow><mrow></mrow></msubsup></math> are
 the power and torque associated with the friction, windage, and remaining rotational losses. Analysis of
 the transformer equivalent circuit is often simplified by either neglecting the magnetizing branch
 entirely or adopting the approximation of moving it out directly to the primary terminals. Such
@@ -693,34 +665,34 @@ current
 </p><p class="noindent">Some simplification of the <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:im">IM</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:im">Induction Machine</a></span><span class="acronym-desc"><a class="glossary" href="#glo:im">an AC electric motor in which the electric
 current in the rotor that produces torque is obtained by electromagnetic induction from the
 magnetic field of the stator winding.</a></span></span></span> equivalent circuit results if the core-loss resistance
-<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow><mi>c</mi></mrow><mrow></mrow></msubsup></mstyle></math>
+<math display="inline"><msubsup><mrow><mi>R</mi></mrow><mrow><mi>c</mi></mrow><mrow></mrow></msubsup></math>
 is omitted and the associated core-loss effect is deducted from
-<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle></math> or
-<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle></math> at the
+<math display="inline"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></math> or
+<math display="inline"><msubsup><mrow><mi>P</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></math> at the
 same time that rotational losses and stray load effects are subtracted.
-The equivalent circuit then becomes that of <b>Fig.</b> <a href="#x34-102015r10">6.10</a>a or b, and the error introduced is often relatively
+The equivalent circuit then becomes that of <b>Fig.</b> <a href="#x36-114015r10">6.10</a>a or b, and the error introduced is often relatively
 insignificant. Such a procedure also has an advantage during motor testing, for then the no-load core
 loss need not be separated from friction and windage. These last circuits are used in subsequent
 discussions.
 </p>
 <p class="noindent"></p><figure class="float">
-<a id="x34-102015r10"></a>
+<a id="x36-114015r10"></a>
 <figcaption class="caption"><span class="id">Figure 6.10: 
           </span><span class="content">Equivalent circuits with the core-loss resistance <math display="inline"><msub><mrow><mi>R</mi></mrow><mrow><mi>C</mi></mrow></msub></math>
-          neglected corresponding to (a) <b>Fig.</b> <a href="#x34-101007r8">6.8</a> and (b) <b>Fig.</b> <a href="#x34-102008r9">6.9</a>.                               </span></figcaption>
+          neglected corresponding to (a) <b>Fig.</b> <a href="#x36-113007r8">6.8</a> and (b) <b>Fig.</b> <a href="#x36-114008r9">6.9</a>.                               </span></figcaption>
 <img alt="PIC" src="figures/Induction-Machines/figures-9.png" style=""/>
 </figure>
-<a id="x34-102016r2"></a>
+<a id="x36-114016r2"></a>
 <div class="exer-block"> <span class="exer-upper"> <span class="exer-header"> <b><b>Exercise</b> 6.2: </b> </span> <span class="exer-title"> Induction Machine Analysis </span> </span> <div class="body">
 <hr/>
 <p class="noindent"></p></div> </div>
-<p class="noindent"><div class="subsection-header"> <h4 id="header-subsection-6.2.2"> <a class="pdf-icon" href="DriveTechnologyLectureBook.pdf#subsection.6.2.2"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="number">6.2.2</span> <span class="title"> <a id="x34-1030006.2.2"></a>Determining Power and Torque</span></h4></div>
-</p><p class="noindent">When torque and power relations are to be emphasized, considerable simplification results from
+<div class="subsection-header"><h4 id="header-subsection-6.2.2"><span class="number">6.2.2</span><a class="pdf-icon" href="DriveTechnologyLectureBook.pdf#subsection.6.2.2"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x36-1150006.2.2"></a>Determining Power and Torque</span></h4></div>
+<p class="noindent">When torque and power relations are to be emphasized, considerable simplification results from
 application of Thévenin’s theorem to the <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:im">IM</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:im">Induction Machine</a></span><span class="acronym-desc"><a class="glossary" href="#glo:im">an AC electric motor in which the
 electric current in the rotor that produces torque is obtained by electromagnetic induction from the
 magnetic field of the stator winding.</a></span></span></span> equivalent circuit.
 </p>
-<div class="theo-block" id="theo-block-6.3"> <a class="copiable-link" href="#theo-block-6.3"> ¶</a> <span class="theo-upper"> <span class="theo-header"> <b>Theory 6.<a id="x34-103001r3"></a>3: </b> </span> <span class="theo-title"> Thévenin’s theorem </span> </span> <div class="body">
+<dl class="def-block block-major theo-block"> <a class="copiable-link" href="#theo-block-6.3" id="theo-block-6.3"> ¶</a> <dt class="def-line"> <span class="upper"> <span class="header"> <b>Theory 6.<a id="x36-115001r3"></a>3: </b> </span> <span class="title"> Thévenin’s theorem </span> </span> <input class="body-button" type="button" value="Show/Hide"/> </dt> <dd class="body">
 <p class="noindent">Any linear electrical circuit can be simplified to an equivalent circuit with a single voltage source
 (<math display="inline"><msub><mrow><mi>V</mi> </mrow><mrow><mi>T</mi><mi>h</mi></mrow></msub></math>) in series with
 a single resistor (<math display="inline"><msub><mrow><mi>R</mi></mrow><mrow><mi>T</mi><mi>h</mi></mrow></msub></math>)
@@ -733,9 +705,9 @@ This theorem
 also shows its usefulness when we want to understand the <span class="alert">voltage drop across the two terminals</span> of a device as for most practical applications
 this is the only thing we care about.
 </p>
-</div> </div>
+</dd></dl>
 <p class="noindent"></p><figure class="float">
-<a id="x34-103002r11"></a>
+<a id="x36-115002r11"></a>
 <figcaption class="caption"><span class="id">Figure 6.11: 
           </span><span class="content">(a) General linear network and (b) its equivalent at terminals a-b by Thevenins theorem. Here both
           terminal ends (a and b) can be connected to any other networks.                          </span></figcaption>
@@ -743,21 +715,21 @@ this is the only thing we care about.
 </figure>
 <p class="noindent">In its general form, Thevenin’s theorem permits the replacement of any <b>network
 of linear circuit elements</b> and complex voltage sources, such as viewed from
-two terminals <i>a</i> and <i>b</i> shown in <b>Fig.</b> <a href="#x34-103002r11">6.11</a>a, by a single complex voltage source
+two terminals <i>a</i> and <i>b</i> shown in <b>Fig.</b> <a href="#x36-115002r11">6.11</a>a, by a single complex voltage source
 <math display="inline"><msub><mrow><mover accent="true"><mrow><mi>V</mi> </mrow><mo accent="true">^</mo></mover></mrow><mrow><mstyle class="text"><mtext class="textup" mathvariant="normal">eq</mtext></mstyle></mrow></msub></math> in series with a
 single impedance <math display="inline"><msub><mrow><mi>Z</mi></mrow><mrow><mstyle class="text"><mtext class="textup" mathvariant="normal">eq</mtext></mstyle></mrow></msub></math>,
-which is shown in <b>Fig.</b> <a href="#x34-103002r11">6.11</a>b.
+which is shown in <b>Fig.</b> <a href="#x36-115002r11">6.11</a>b.
 </p><p class="noindent">The Thévenin-equivalent voltage <math display="inline"><msub><mrow><mover accent="true"><mrow><mi>V</mi> </mrow><mo accent="true">^</mo></mover></mrow><mrow><mstyle class="text"><mtext class="textup" mathvariant="normal">eq</mtext></mstyle></mrow></msub></math>
 is that appearing across terminals <i>a</i> and <i>b</i> of the original network when these terminals are
 open-circuited.
 </p>
-<div class="warning"><div class="warning-upper">Warning</div><div class="body">
+<div class="block-minor warning"><div class="body">
 <p class="noindent">the Thévenin-equivalent impedance <math display="inline"><msub><mrow><mi>Z</mi></mrow><mrow><mstyle class="text"><mtext class="textup" mathvariant="normal">eq</mtext></mstyle></mrow></msub></math>
 is that viewed from the same terminals when all voltage sources within the network are set equal to
 zero. </p></div></div>
 <p class="noindent">For application to the <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:im">IM</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:im">Induction Machine</a></span><span class="acronym-desc"><a class="glossary" href="#glo:im">an AC electric motor in which the electric current in the
 rotor that produces torque is obtained by electromagnetic induction from the magnetic field of the
-stator winding.</a></span></span></span> equivalent circuit, points <i>a</i> and <i>b</i> are taken as those so designated in <b>Fig.</b> <a href="#x34-103002r11">6.11</a>a and b.
+stator winding.</a></span></span></span> equivalent circuit, points <i>a</i> and <i>b</i> are taken as those so designated in <b>Fig.</b> <a href="#x36-115002r11">6.11</a>a and b.
 The equivalent circuit then assumes the forms given in Fig. 6.12 where Thévenin’s theorem has been
 used to transform the network to the left of points a and b into an equivalent voltage source
 <math display="inline"><msub><mrow><mover accent="true"><mrow><mi>V</mi> </mrow><mo accent="true">^</mo></mover></mrow><mrow><mn>1</mn><mo class="MathClass-punc" stretchy="false">,</mo><mi>e</mi><mi>q</mi></mrow></msub></math> in series with an
@@ -768,62 +740,57 @@ voltage that would appear across terminals <i>a</i> and <i>b</i> of Fig. 6.10 wi
 removed.
 </p><p class="noindent">The result is a simple <span class="alert">voltage divider</span> and therefore: </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-103003r27"></mstyle>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mover accent="true"><mrow><mi>V</mi> </mrow><mo accent="true">^</mo></mover></mrow><mrow><mn>1</mn><mo class="MathClass-punc" stretchy="false">,</mo><mi>e</mi><mi>q</mi></mrow><mrow></mrow></msubsup></mstyle>
-<mo class="MathClass-rel" stretchy="false">=</mo> <mstyle style="color:#FF0000;"><msubsup><mrow><mover accent="true"><mrow><mi>V</mi> </mrow><mo accent="true">^</mo></mover></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup></mstyle><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow> <mfrac>
+<mstyle class="label" id="x36-115003r27"></mstyle><msubsup><mrow>
+<mover accent="true"><mrow><mi>V</mi> </mrow><mo accent="true">^</mo></mover>
+</mrow><mrow><mn>1</mn><mo class="MathClass-punc" stretchy="false">,</mo><mi>e</mi><mi>q</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo><msubsup><mrow> <mover accent="true"><mrow><mi>V</mi> </mrow><mo accent="true">^</mo></mover></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow> <mfrac>
 <mrow>
-<mi>j</mi><mstyle style="color:#FF0000;"><msubsup><mrow><mi>X</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup></mstyle></mrow>
-<mrow>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup></mstyle>
-<mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mstyle style="color:#FF0000;"><msubsup><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup></mstyle> <mo class="MathClass-bin" stretchy="false">+</mo> <mstyle style="color:#FF0000;"><msubsup><mrow><mi>X</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup></mstyle></mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup></mrow></mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup>
+<mi>j</mi><msubsup><mrow><mi>X</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup></mrow>
+<mrow><msubsup><mrow>
+<mi>R</mi></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><msubsup><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup> <mo class="MathClass-bin" stretchy="false">+</mo> <msubsup><mrow><mi>X</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup></mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup></mrow></mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup>
 </math></td><td class="eq-no"><span style="color:#326199;">[<math display="inline"><mstyle mathvariant="normal"><mi>V</mi></mstyle> </math>]</span>(6.27)</td></tr></table>
 <p class="noindent"></p>
 <p class="noindent">For most <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:im">IM</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:im">Induction Machine</a></span><span class="acronym-desc"><a class="glossary" href="#glo:im">an AC electric motor in which the electric current in the
 rotor that produces torque is obtained by electromagnetic induction from the magnetic
 field of the stator winding.</a></span></span></span>s, negligible error results from neglecting the stator resistance
-(<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle></math>)
-in <span> Eq. (<a href="#x34-103003r27">6.27</a>)</span> . The Thevenin-equivalent stator impedance
-(<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>Z</mi></mrow><mrow><mn>1</mn><mo class="MathClass-punc" stretchy="false">,</mo><mi>e</mi><mi>q</mi></mrow><mrow></mrow></msubsup></mstyle></math>) is the
+(<math display="inline"><msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></math>)
+in <span> Eq. (<a href="#x36-115003r27">6.27</a>)</span> . The Thevenin-equivalent stator impedance
+(<math display="inline"><msubsup><mrow><mi>Z</mi></mrow><mrow><mn>1</mn><mo class="MathClass-punc" stretchy="false">,</mo><mi>e</mi><mi>q</mi></mrow><mrow></mrow></msubsup></math>) is the
 impedance between terminals <i>a</i> and b of Fig. 6.10 viewed toward the source with the source
-voltage set equal to zero (<span class="alert">0</span>) <span class="margin-block">and <span class="margin-comment"><span class="ellipsis">[162]</span>
+voltage set equal to zero (<span class="alert">0</span>) <span class="margin-block">and <span class="margin-comment"><a class="ellipsis" href="#m-ref-168">[168]</a>
 <span class="sidenote">or equivalently replaced by a short circuit.</span></span></span> therefore is:
 </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-103004r28"></mstyle>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mi>Z</mi></mrow><mrow><mn>1</mn><mo class="MathClass-punc" stretchy="false">,</mo><mi>e</mi><mi>q</mi></mrow><mrow></mrow></msubsup></mstyle>
-<mo class="MathClass-rel" stretchy="false">=</mo> <mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow><mn>1</mn><mo class="MathClass-punc" stretchy="false">,</mo><mi>e</mi><mi>q</mi></mrow><mrow></mrow></msubsup></mstyle> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><mstyle style="color:#FF0000;"><msubsup><mrow><mi>X</mi></mrow><mrow><mn>1</mn><mo class="MathClass-punc" stretchy="false">,</mo><mi>e</mi><mi>q</mi></mrow><mrow></mrow></msubsup></mstyle><mspace class="quad" width="1em"></mspace> <mo class="MathClass-rel" stretchy="false">∥</mo><mspace class="quad" width="1em"></mspace><mi>j</mi><mstyle style="color:#FF0000;"><msubsup><mrow><mi>X</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup></mstyle><mspace class="qquad" width="2em"></mspace><mstyle class="text"><mtext>or</mtext></mstyle><mspace class="qquad" width="2em"></mspace><mstyle style="color:#FF0000;"><msubsup><mrow><mi>Z</mi></mrow><mrow><mn>1</mn><mo class="MathClass-punc" stretchy="false">,</mo><mi>e</mi><mi>q</mi></mrow><mrow></mrow></msubsup></mstyle> <mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><mi>j</mi><mstyle style="color:#FF0000;"><msubsup><mrow><mi>X</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup></mstyle><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup></mstyle> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><mstyle style="color:#FF0000;"><msubsup><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup></mstyle></mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup></mrow>
-<mrow>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup></mstyle>
-<mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mstyle style="color:#FF0000;"><msubsup><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup></mstyle> <mo class="MathClass-bin" stretchy="false">+</mo> <mstyle style="color:#FF0000;"><msubsup><mrow><mi>X</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup></mstyle></mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup></mrow></mfrac>
+<mstyle class="label" id="x36-115004r28"></mstyle>
+<msubsup><mrow><mi>Z</mi></mrow><mrow><mn>1</mn><mo class="MathClass-punc" stretchy="false">,</mo><mi>e</mi><mi>q</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo> <msubsup><mrow><mi>R</mi></mrow><mrow><mn>1</mn><mo class="MathClass-punc" stretchy="false">,</mo><mi>e</mi><mi>q</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><msubsup><mrow><mi>X</mi></mrow><mrow><mn>1</mn><mo class="MathClass-punc" stretchy="false">,</mo><mi>e</mi><mi>q</mi></mrow><mrow></mrow></msubsup><mspace class="quad" width="1em"></mspace> <mo class="MathClass-rel" stretchy="false">∥</mo><mspace class="quad" width="1em"></mspace><mi>j</mi><msubsup><mrow><mi>X</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup><mspace class="qquad" width="2em"></mspace><mstyle class="text"><mtext>or</mtext></mstyle><mspace class="qquad" width="2em"></mspace><msubsup><mrow><mi>Z</mi></mrow><mrow><mn>1</mn><mo class="MathClass-punc" stretchy="false">,</mo><mi>e</mi><mi>q</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><mi>j</mi><msubsup><mrow><mi>X</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><msubsup><mrow><mi>R</mi></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><msubsup><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup></mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup></mrow>
+<mrow><msubsup><mrow>
+<mi>R</mi></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><msubsup><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow><mrow></mrow></msubsup> <mo class="MathClass-bin" stretchy="false">+</mo> <msubsup><mrow><mi>X</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup></mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup></mrow></mfrac>
 </math></td><td class="eq-no"><span style="color:#326199;">[<math display="inline"><mstyle mathvariant="normal"><mi mathvariant="normal">Ω</mi> </mstyle> </math>]</span>(6.28)</td></tr></table>
 <p class="noindent"></p>
-<div class="knowledge"><div class="knowledge-upper">Knowledge</div><div class="body">
-<p class="noindent">Note that the core-loss resistance <math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow><mi>c</mi></mrow><mrow></mrow></msubsup></mstyle></math>
-has been neglected in the derivation of <span> Eq. (<a href="#x34-103003r27">6.27</a>)</span>  and <span> Eq. (<a href="#x34-103004r28">6.28</a>)</span> . </p></div></div>
+<div class="block-minor knowledge"><div class="body">
+<p class="noindent">Note that the core-loss resistance <math display="inline"><msubsup><mrow><mi>R</mi></mrow><mrow><mi>c</mi></mrow><mrow></mrow></msubsup></math>
+has been neglected in the derivation of <span> Eq. (<a href="#x36-115003r27">6.27</a>)</span>  and <span> Eq. (<a href="#x36-115004r28">6.28</a>)</span> . </p></div></div>
 <p class="noindent">Although this is a very commonly used approximation, its effect can be readily
 incorporated in the derivations presented here by replacing the magnetizing reactance
-(<math display="inline"><mi>j</mi><mstyle style="color:#FF0000;"><msubsup><mrow><mi>X</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup></mstyle></math>) by the magnetising
-impedance (<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>Z</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup></mstyle></math>),
+(<math display="inline"><mi>j</mi><msubsup><mrow><mi>X</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup></math>) by the magnetising
+impedance (<math display="inline"><msubsup><mrow><mi>Z</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup></math>),
 equal to the parallel combination of the core-loss resistance
-(<math display="inline"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow><mi>c</mi></mrow><mrow></mrow></msubsup></mstyle></math>) and the magnetizing
-reactance (<math display="inline"><mi>j</mi><mstyle style="color:#FF0000;"><msubsup><mrow><mi>X</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup></mstyle></math>).
+(<math display="inline"><msubsup><mrow><mi>R</mi></mrow><mrow><mi>c</mi></mrow><mrow></mrow></msubsup></math>) and the magnetizing
+reactance (<math display="inline"><mi>j</mi><msubsup><mrow><mi>X</mi></mrow><mrow><mi>m</mi></mrow><mrow></mrow></msubsup></math>).
 </p><p class="noindent">From the Thevenin-equivalent circuit (Fig. 6.12): </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-103005r29"></mstyle>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mi>Î</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle>
-<mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><mstyle style="color:#FF0000;"><msubsup><mrow><mover accent="true"><mrow><mi>V</mi> </mrow><mo accent="true">^</mo></mover></mrow><mrow><mi>e</mi><mi>q</mi></mrow><mrow></mrow></msubsup></mstyle>
-</mrow>
-<mrow>
-<mstyle style="color:#FF0000;"><msubsup><mrow><mi>Z</mi></mrow><mrow><mn>1</mn><mo class="MathClass-punc" stretchy="false">,</mo><mi>e</mi><mi>q</mi></mrow><mrow></mrow></msubsup></mstyle>
-<mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><mstyle style="color:#FF0000;"><msubsup><mrow><mi>X</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle> <mo class="MathClass-bin" stretchy="false">+</mo> <mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle><mo class="MathClass-bin" stretchy="false">/</mo><mstyle style="color:#FF0000;"><mi>s</mi></mstyle></mrow></mfrac>
+<mstyle class="label" id="x36-115005r29"></mstyle><msubsup><mrow>
+<mi>Î</mi>
+</mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup> <mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><msubsup><mrow><mover accent="true"><mrow><mi>V</mi> </mrow><mo accent="true">^</mo></mover></mrow><mrow><mi>e</mi><mi>q</mi></mrow><mrow></mrow></msubsup></mrow>
+<mrow><msubsup><mrow>
+<mi>Z</mi></mrow><mrow><mn>1</mn><mo class="MathClass-punc" stretchy="false">,</mo><mi>e</mi><mi>q</mi></mrow><mrow></mrow></msubsup> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>j</mi><msubsup><mrow><mi>X</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup> <mo class="MathClass-bin" stretchy="false">+</mo> <msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup><mo class="MathClass-bin" stretchy="false">/</mo><mi>s</mi></mrow></mfrac>
 </math></td><td class="eq-no"><span style="color:#326199;">[<math display="inline"><mstyle mathvariant="normal"><mi>A</mi></mstyle> </math>]</span>(6.29)</td></tr></table>
 <p class="noindent"></p>
-<p class="noindent">and therefore from the torque expression given in <span> Eq. (<a href="#x34-102013r25">6.25</a>)</span>  we can see:
+<p class="noindent">and therefore from the torque expression given in <span> Eq. (<a href="#x36-114013r25">6.25</a>)</span>  we can see:
 </p><math display="block"><mtable class="align" columnalign="left" displaystyle="true">
-<mtr><mtd class="align-odd" columnalign="right"><mstyle style="color:#FF0000;"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mstyle></mtd>
+<mtr><mtd class="align-odd" columnalign="right"><msubsup><mrow><mi>T</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>c</mi><mi>h</mi></mrow><mrow></mrow></msubsup></mtd>
 <mtd class="align-even"> <mo class="MathClass-rel" stretchy="false">=</mo><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mfrac><mrow><mstyle class="text"><mtext>poles</mtext></mstyle></mrow>
 <mrow>
-<mn>2</mn><msubsup><mrow><mi>ω</mi></mrow><mrow><mi>e</mi></mrow><mrow></mrow></msubsup></mrow></mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup><mstyle style="color:#FF0000;"><mi>q</mi></mstyle><mrow class="mathinner"><mspace class="negthinspace" width="-0.17em"></mspace><mrow><mo class="MathClass-open" fence="true" mathsize="1.61em">|</mo><mrow><mstyle style="color:#FF0000;"><msubsup><mrow><mi>Î</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle></mrow><mo class="MathClass-close" fence="true" mathsize="1.61em">|</mo></mrow></mrow><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mstyle style="color:#FF0000;"><msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mstyle><mo class="MathClass-bin" stretchy="false">/</mo><mstyle style="color:#FF0000;"><mi>s</mi></mstyle></mrow><mo fence="true" form="postfix">)</mo></mrow></mrow><mrow></mrow></msup><mspace width="2em"></mspace></mtd>
+<mn>2</mn><msubsup><mrow><mi>ω</mi></mrow><mrow><mi>e</mi></mrow><mrow></mrow></msubsup></mrow></mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup><mi>q</mi><mrow class="mathinner"><mspace class="negthinspace" width="-0.17em"></mspace><mrow><mo class="MathClass-open" fence="true" mathsize="1.61em">|</mo><mrow><msubsup><mrow><mi>Î</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup></mrow><mo class="MathClass-close" fence="true" mathsize="1.61em">|</mo></mrow></mrow><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><msubsup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow><mrow></mrow></msubsup><mo class="MathClass-bin" stretchy="false">/</mo><mi>s</mi></mrow><mo fence="true" form="postfix">)</mo></mrow></mrow><mrow></mrow></msup><mspace width="2em"></mspace></mtd>
 <mtd class="align-label" columnalign="right"></mtd>
 <mtd class="align-label">
 <mspace width="2em"></mspace></mtd></mtr><mtr><mtd class="align-odd" columnalign="right"></mtd>
@@ -834,9 +801,9 @@ reactance (<math display="inline"><mi>j</mi><mstyle style="color:#FF0000;"><msub
 <mi>q</mi><msubsup><mrow><mi>V</mi> </mrow><mrow><mn>1</mn><mo class="MathClass-punc" stretchy="false">,</mo><mstyle class="text"><mtext>eq</mtext></mstyle></mrow><mrow><mn>2</mn></mrow></msubsup><mo class="MathClass-open" stretchy="false">(</mo><msub><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow></msub><mo class="MathClass-bin" stretchy="false">/</mo><mi>s</mi><mo class="MathClass-close" stretchy="false">)</mo></mrow>
 <mrow><msup><mrow><mo class="MathClass-open" stretchy="false">(</mo><msub><mrow><mi>R</mi></mrow><mrow>
 <mn>1</mn><mo class="MathClass-punc" stretchy="false">,</mo><mstyle class="text"><mtext>eq</mtext></mstyle></mrow></msub> <mo class="MathClass-bin" stretchy="false">+</mo> <mo class="MathClass-open" stretchy="false">(</mo><msub><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow></msub><mo class="MathClass-bin" stretchy="false">/</mo><mi>s</mi><mo class="MathClass-close" stretchy="false">)</mo><mo class="MathClass-close" stretchy="false">)</mo></mrow><mrow><mn>2</mn></mrow></msup> <mo class="MathClass-bin" stretchy="false">+</mo> <msup><mrow><mo class="MathClass-open" stretchy="false">(</mo><msub><mrow><mi>X</mi></mrow><mrow><mn>1</mn><mo class="MathClass-punc" stretchy="false">,</mo><mstyle class="text"><mtext>eq</mtext></mstyle></mrow></msub> <mo class="MathClass-bin" stretchy="false">+</mo> <msub><mrow><mi>X</mi></mrow><mrow><mn>2</mn></mrow></msub><mo class="MathClass-close" stretchy="false">)</mo></mrow><mrow><mn>2</mn></mrow></msup></mrow></mfrac> </mrow><mo fence="true" form="postfix">]</mo></mrow><mspace width="2em"></mspace></mtd>
-<mtd class="align-label" columnalign="right"><mstyle class="maketag"><mtext>[<mstyle style="color:#326199;"></mstyle></mtext><mstyle class="math"><mstyle mathvariant="normal"><mi>N</mi></mstyle> <mspace class="thinspace" width="0.17em"></mspace> <mstyle mathvariant="normal"> <mi>m</mi></mstyle> </mstyle><mtext></mtext></mstyle>]<mspace class="nbsp" width="0.33em"></mspace><mstyle class="label" id="x34-103007r29"></mstyle>
+<mtd class="align-label" columnalign="right"><mstyle class="maketag"><mtext>[<mstyle style="color:#326199;"></mstyle></mtext><mstyle class="math"><mstyle mathvariant="normal"><mi>N</mi></mstyle> <mspace class="thinspace" width="0.17em"></mspace> <mstyle mathvariant="normal"> <mi>m</mi></mstyle> </mstyle><mtext></mtext></mstyle>]<mspace class="nbsp" width="0.33em"></mspace><mstyle class="label" id="x36-115007r29"></mstyle>
 </mtd></mtr></mtable></math>
-<p class="noindent"><span> Eq. (<a href="#x34-103007r29">[<span style="color:#326199;"><math display="inline"><mstyle mathvariant="normal"><mi>N</mi></mstyle><mspace class="thinspace" width="0.17em"></mspace><mstyle mathvariant="normal"><mi>m</mi></mstyle></math></span>]</a>)</span>
+<p class="noindent"><span> Eq. (<a href="#x36-115007r29">[<span style="color:#326199;"><math display="inline"><mstyle mathvariant="normal"><mi>N</mi></mstyle><mspace class="thinspace" width="0.17em"></mspace><mstyle mathvariant="normal"><mi>m</mi></mstyle></math></span>]</a>)</span>
 expresses the electromechanical torque as a function of slip. The general shape of a typical
 <b>torque-speed</b> or <b>torque-slip curve</b> of an <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:im">IM</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:im">Induction Machine</a></span><span class="acronym-desc"><a class="glossary" href="#glo:im">an AC electric motor in which the
 electric current in the rotor that produces torque is obtained by electromagnetic induction from the
@@ -844,17 +811,17 @@ magnetic field of the stator winding.</a></span></span></span> connected to a co
 shown in Figs. 6.13 and 6.14.
 </p>
 <p class="noindent"></p><figure class="float">
-<a id="x34-103008r12"></a>
+<a id="x36-115008r12"></a>
 <figcaption class="caption"><span class="id">Figure 6.12: </span><span class="content">Induction-machine torque-slip curve showing braking, motor, and generator regions.             </span></figcaption>
 <img alt="PIC" src="figures/Induction-Machines/figures-1.png" style=""/>
 </figure>
 <p class="noindent">During normal motor operation, the rotor <b>revolves in the direction of rotation</b> of the magnetic
 field produced by the stator currents, the speed is between zero and synchronous speed, and the
-corresponding slip is between 1.0 and <span class="margin-block">0. <span class="margin-comment"><span class="ellipsis">[163]</span>
-<span class="sidenote">labeled "Motor region" in <b>Fig.</b> <a href="#x34-103008r12">6.12</a>.</span></span></span>
+corresponding slip is between 1.0 and <span class="margin-block">0. <span class="margin-comment"><a class="ellipsis" href="#m-ref-169">[169]</a>
+<span class="sidenote">labeled "Motor region" in <b>Fig.</b> <a href="#x36-115008r12">6.12</a>.</span></span></span>
 </p><p class="noindent">Motor starting conditions are those of <math display="inline"><mi>s</mi> <mo class="MathClass-rel" stretchy="false">=</mo> <mn>1</mn><mo class="MathClass-punc" stretchy="false">.</mo><mn>0</mn></math>.
 To obtain operation in the region of <math display="inline"><mi>s</mi></math>
-greater than <span class="margin-block">1, <span class="margin-comment"><span class="ellipsis">[164]</span>
+greater than <span class="margin-block">1, <span class="margin-comment"><a class="ellipsis" href="#m-ref-170">[170]</a>
 <span class="sidenote">This corresponds to a negative motor speed.</span></span></span> the motor must be
 driven backward, against the direction of rotation of its magnetic field, by a
 source of mechanical power capable of counteracting the electromechanical torque
@@ -869,25 +836,25 @@ towards a slip of 0. However, the motor can easily be stopped if it is disconnec
 speed <math display="inline"><mo class="MathClass-open" stretchy="false">(</mo><mi>s</mi> <mo class="MathClass-rel" stretchy="false">=</mo> <mn>1</mn><mo class="MathClass-close" stretchy="false">)</mo></math>
 before the motor can start in the other direction.
 </p>
-<div class="warning"><div class="warning-upper">Warning</div><div class="body">
+<div class="block-minor warning"><div class="body">
 <p class="noindent">Accordingly, the region from <math display="inline"><mi>s</mi> <mo class="MathClass-rel" stretchy="false">=</mo> <mn>1</mn><mo class="MathClass-punc" stretchy="false">.</mo><mn>0</mn></math>
 to <math display="inline"><mi>s</mi> <mo class="MathClass-rel" stretchy="false">=</mo> <mn>2</mn><mo class="MathClass-punc" stretchy="false">.</mo><mn>0</mn></math> is
 labeled “Braking region” in Fig. 6.13. </p></div></div>
 <p class="noindent">An <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:im">IM</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:im">Induction Machine</a></span><span class="acronym-desc"><a class="glossary" href="#glo:im">an AC electric motor in which the electric current in the rotor that produces
 torque is obtained by electromagnetic induction from the magnetic field of the stator winding.</a></span></span></span> will
 operate as a generator if its stator terminals are connected to a poly-phase voltage source and its rotor
-is driven above synchronous <span class="margin-block">speed <span class="margin-comment"><span class="ellipsis">[165]</span>
+is driven above synchronous <span class="margin-block">speed <span class="margin-comment"><a class="ellipsis" href="#m-ref-171">[171]</a>
 <span class="sidenote">This results in a negative slip</span></span></span> by a prime mover, as shown in Fig.
 6.13. The source fixes the synchronous speed and supplies the reactive power input required to
 excite
 </p>
 <p class="noindent"></p><figure class="float">
-<p class="noindent"><img alt="PIC" src="figures/Induction-Machines/raster/detailed-torque-plot.png" style=""/> <a id="x34-103009r13"></a>
+<p class="noindent"><img alt="PIC" src="figures/Induction-Machines/raster/detailed-torque-plot.png" style=""/> <a id="x36-115009r13"></a>
 </p>
 <figcaption class="caption"><span class="id">Figure 6.13: </span><span class="content">Typical motor-region torque (solid line) and power (dashed line) curves.                     </span></figcaption>
 </figure>
 <p class="noindent">the air-gap magnetic field. One such application is that of an induction generator connected to a power
-system and driven by a wind turbine. <b>Fig.</b> <a href="#x34-103009r13">6.13</a> shows typical torque and power characteristics for an
+system and driven by a wind turbine. <b>Fig.</b> <a href="#x36-115009r13">6.13</a> shows typical torque and power characteristics for an
 <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:im">IM</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:im">Induction Machine</a></span><span class="acronym-desc"><a class="glossary" href="#glo:im">an AC electric motor in which the electric current in the rotor that produces torque is
 obtained by electromagnetic induction from the magnetic field of the stator winding.</a></span></span></span> operating in the motor
 region (<math display="inline"><mn>0</mn> <mo class="MathClass-rel" stretchy="false">⩽</mo> <mi>s</mi> <mo class="MathClass-rel" stretchy="false">⩽</mo> <mn>1</mn><mo class="MathClass-punc" stretchy="false">.</mo><mn>0</mn></math>).
@@ -913,7 +880,7 @@ constant equivalent voltage <math display="inline"><msub><mrow><mover accent="tr
 Thus, maximum electromechanical torque will occur at a value of slip s&lt;sub&gt;maxT&lt;/sub&gt; for which
 </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-103010r30"></mstyle>
+<mstyle class="label" id="x36-115010r30"></mstyle>
 <mfrac>
 <mrow>
 <msub><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow>
@@ -926,7 +893,7 @@ Thus, maximum electromechanical torque will occur at a value of slip s&lt;sub&gt
 <p class="noindent">The slip <math display="inline"><msub><mrow><mi>s</mi></mrow><mrow><mstyle class="text"><mtext>maxT</mtext></mstyle></mrow></msub></math> at
 maximum torque is therefore </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-103011r31"></mstyle>
+<mstyle class="label" id="x36-115011r31"></mstyle>
 <msub><mrow><mi>s</mi></mrow><mrow><mstyle class="text"><mtext>maxT</mtext></mstyle></mrow></msub> <mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><msub><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow>
 <mrow>
 <msqrt>
@@ -936,7 +903,7 @@ maximum torque is therefore </p><table class="equation"><tr><td>
 <p class="noindent"></p>
 <p class="noindent">and the corresponding torque is, from Eq. 6.36, </p><table class="equation"><tr><td>
 <math class="equation" display="block">
-<mstyle class="label" id="x34-103012r32"></mstyle>
+<mstyle class="label" id="x36-115012r32"></mstyle>
 <msub><mrow><mi>T</mi></mrow><mrow><mstyle class="text"><mtext>max</mtext></mstyle></mrow></msub> <mo class="MathClass-rel" stretchy="false">=</mo> <mrow><mo fence="true" form="prefix">(</mo><mrow><mfrac><mrow><mstyle class="text"><mtext>poles</mtext></mstyle></mrow>
 <mrow>
 <mn>2</mn><msub><mrow><mi>ω</mi></mrow><mrow><mstyle class="text"><mtext>e</mtext></mstyle></mrow></msub></mrow></mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow> <mrow><mo fence="true" form="prefix">[</mo><mrow> <mfrac>
@@ -953,7 +920,7 @@ electromagnetic induction from the magnetic field of the stator winding.</a></sp
 substantially a constant-speed motor
 </p>
 <p class="noindent"></p><figure class="float">
-<a id="x34-103013r14"></a>
+<a id="x36-115013r14"></a>
 <figcaption class="caption"><span class="id">Figure 6.14: 
           </span><span class="content">Induction-motor torque-slip curves showing effect of changing rotor-circuit resistance. Here, the higher
           the rotor resistance is, the wider the range is between synchronous speed and breakdown torque.     </span></figcaption>
@@ -976,7 +943,7 @@ When <math display="inline"><msub><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow>
 is increased by inserting external resistance in the rotor of a wound- rotor motor, the maximum
 electromechanical torque is unaffected but the speed at which it occurs can be directly controlled. This
 result can also be seen by observing that the electromechanical torque expression of <span> Eq.
-(<a href="#x34-103007r29">[<span style="color:#326199;"><math display="inline"><mstyle mathvariant="normal"><mi>N</mi></mstyle><mspace class="thinspace" width="0.17em"></mspace><mstyle mathvariant="normal"><mi>m</mi></mstyle></math></span>]</a>)
+(<a href="#x36-115007r29">[<span style="color:#326199;"><math display="inline"><mstyle mathvariant="normal"><mi>N</mi></mstyle><mspace class="thinspace" width="0.17em"></mspace><mstyle mathvariant="normal"><mi>m</mi></mstyle></math></span>]</a>)
 </span> is a function of the
 ratio <math display="inline"><msub><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow></msub><mo class="MathClass-bin" stretchy="false">/</mo><mi>s</mi></math>. Thus, the torque is
 unchanged as long as the ratio <math display="inline"><msub><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow></msub><mo class="MathClass-bin" stretchy="false">/</mo><mi>s</mi></math>
@@ -996,13 +963,13 @@ significantly with frequency, giving rise to significant variations in rotor res
 designers can tailor the shape of the rotor bars in squirrel-cage motors to obtain various speed-torque
 characteristics.
 </p>
-<div class="knowledge"><div class="knowledge-upper">Knowledge</div><div class="body">
+<div class="block-minor knowledge"><div class="body">
 <p class="noindent">Errors from these causes can be kept to a minimum by using equivalent-circuit parameters
 corresponding as closely as possible to those of the proposed operating conditions. </p></div></div>
 <div class="section-header">
 <h3 id="header-section-glossary">
 <span class="number">
-<i aria-hidden="true" class="fa fa-list-alt"></i>
+<i class="fa-regular fa-bookmark"></i>
 </span>
 <span class="title">
 <a id="page-glossary"></a>
@@ -1034,7 +1001,59 @@ stator winding.</p></dd>
 <dd class="acr-desc"><p>The magnetic pressure which drives
 magnetic flux in a magnetic circuit, and is the work done to move a unit magnetic pole.</p></dd>
 </dl>
-</div><nav class="crosslinks-bottom"><div class="navigation"><span class="nav-button"><a href="ParametersTests.html"><i class="fa-solid fa-caret-right"></i></a></span><span class="nav-button"><a href="PolyphaseInductionMachines.html"><i class="fa-solid fa-caret-left"></i></a></span><span class="nav-button"><a href="InductionMachines.html#InductionMachineEquivalentCircuit.html"><i class="fa-solid fa-caret-up"></i></a></span><span class="nav-button">
+</div>
+<div class="section-header">
+<h3 id="header-section-references">
+<span class="number">
+<i class="fa-regular fa-note-sticky"></i>
+</span>
+<span class="title">
+<a id="page-glossary"></a>
+                    Page Footnotes</span>
+</h3>
+</div>
+<div class="footnote-block">
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-163"><span class="acr-short">[163].</span></dt>
+<dd class="enumerate-enumitem"><span class="">The behaviour of a transient
+<span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:im">IM</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:im">Induction Machine</a></span><span class="acronym-desc"><a class="glossary" href="#glo:im">an AC electric motor in which the electric current in the rotor that
+produces torque is obtained by electromagnetic induction from the magnetic field of the
+stator winding.</a></span></span></span> is significantly different and will be covered in <b>M.Sc Drive Systems</b>.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-164"><span class="acr-short">[164].</span></dt>
+<dd class="enumerate-enumitem"><span class="">Unbalanced phase input will be covered in <b>M.Sc Drive Systems</b>.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-165"><span class="acr-short">[165].</span></dt>
+<dd class="enumerate-enumitem"><span class=""><math display="inline"><msup><mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mi>±</mi><mn>1</mn><mn>2</mn><mn>0</mn><mstyle mathvariant="normal"><mi>◦</mi></mstyle></mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow></mrow></msup></math>
+in the case of a three-phase machine.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-166"><span class="acr-short">[166].</span></dt>
+<dd class="enumerate-enumitem"><span class="">Remember these circuits are not physically connected and therefore we need a
+mathematical relation to explain one circuits effect onto the other.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-167"><span class="acr-short">[167].</span></dt>
+<dd class="enumerate-enumitem"><span class="">at their respective electrical frequencies.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-168"><span class="acr-short">[168].</span></dt>
+<dd class="enumerate-enumitem"><span class="">or equivalently replaced by a short circuit.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-169"><span class="acr-short">[169].</span></dt>
+<dd class="enumerate-enumitem"><span class="">labeled "Motor region" in <b>Fig.</b> <a href="#x36-115008r12">6.12</a>.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-170"><span class="acr-short">[170].</span></dt>
+<dd class="enumerate-enumitem"><span class="">This corresponds to a negative motor speed.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-171"><span class="acr-short">[171].</span></dt>
+<dd class="enumerate-enumitem"><span class="">This results in a negative slip</span></dd>
+</dl></div><nav class="crosslinks-bottom"><div class="navigation"><span class="nav-button"><a href="ParametersTests.html"><i class="fa-solid fa-caret-right"></i></a></span><span class="nav-button"><a href="PolyphaseInductionMachines.html"><i class="fa-solid fa-caret-left"></i></a></span><span class="nav-button"><a href="InductionMachines.html#InductionMachineEquivalentCircuit.html"><i class="fa-solid fa-caret-up"></i></a></span><span class="nav-button">
 <a href="index.html" rel="index" title="Index">
 <i class="fa-solid fa-table-list">
 </i>
@@ -1042,7 +1061,7 @@ magnetic flux in a magnetic circuit, and is the work done to move a unit magneti
 <a href="Index.html" rel="index" title="Index">
 <i class="fa-brands fa-git-alt"></i>
 </a></span></div></nav> <div class="footer"> <div class="footer-left"><span class="footer-lecture">D. T. McGuiness, PhD</span>
-<span class="footer-webBook"><b>Last Updated:</b> 29.9.2026, at 14:47.</span></div></div><div class="author-notes">
+<span class="footer-webBook"><b>Last Updated:</b> 16.11.2026, at 20:22.</span></div></div><div class="author-notes">
 <span class="note">Authors Note </span>
 <span class="text">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </span>
 </div>
@@ -1051,7 +1070,7 @@ magnetic flux in a magnetic circuit, and is the work done to move a unit magneti
 <div class="core-line"><div class="core-line-image"><img class="webbook-logo" src="logo/webbook-logo.svg"/></div>
 <div class="current-header">
 <span class="header-pretext">Viewing | </span>
-<span class="header-text">Section 6.2: Induction Machine Equivalent Circuit</span>
+<span class="header-text">6.2: Induction Machine Equivalent Circuit</span>
 </div>
 <div class="button-group">
 </div>

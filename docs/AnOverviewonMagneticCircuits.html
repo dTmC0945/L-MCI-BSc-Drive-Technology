@@ -10,11 +10,10 @@
 <script src="./pagefind/pagefind-component-ui.js" type="text/javascript"></script>
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <link href="https://cdn.jsdelivr.net/gh/sugina-dev/latin-modern-web@1.0.1/style/latinmodern-mono.css" rel="stylesheet"/>
-<link href="https://cdn.jsdelivr.net/gh/dTmC0945/Wb-LMS-WebBook-Infrastructure/flatweb.css" rel="stylesheet" type="text/css"/>
-<script async="true" crossorigin="anonymous" src="https://cdn.jsdelivr.net/gh/dTmC0945/Wb-LMS-WebBook-Infrastructure/flatweb.js"></script>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/default.min.css" rel="stylesheet"/>
+<link href="flatweb.css" rel="stylesheet" type="text/css"/>
+<script src="flatweb.js" type="text/javascript"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/base16/solarized-light.min.css" rel="stylesheet"/>
+<link href="style-code/gruvbox-light-hard.min.css" id="code-style" rel="stylesheet"/>
 <script src="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.js"></script>
 <link href="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.css" rel="stylesheet"/>
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
@@ -31,9 +30,9 @@
 <nav class="wide"> <div class="header"><div class="header-left"><span class="header-lecture-grade">B.Sc</span>
 <span class="header-lecture-name">Drive Technology</span>
 <span class="header-webBook">WebBook 2.1</span></div><div class="header-right"><span class="header-version">WS.2026</span>
-<span class="header-chapter">Magnetic Circuits and Materials</span></div></div><div class="toc"><pagefind-modal-trigger></pagefind-modal-trigger><pagefind-modal></pagefind-modal><div class="toc-links"><a href="https://github.com/dTmC0945" title="Lecturer GitHub Repo"><i class="fab fa-github" style="font-size:20px"></i></a><a href="https://scholar.google.com/citations?view_op=list_works\&amp;hl=en\&amp;user=lxQGADMAAAAJ" title="Lecturer Google Scholar Page"><i class="fa-brands fa-google-scholar" style="font-size:20px"></i></a><a href="https://www.researchgate.net/profile/Daniel-Mcguiness-2" title="Lecturer ResearchGate Account"><i class="fa-brands fa-researchgate" style="font-size:20px"></i></a><a href="https://dtmc0945.github.io/Th-MCI-Thesis-Topics/" title="Lecturer Thesis Ideas for B.Sc and M.Sc"><i class="fa-solid fa-book" style="font-size:20px"></i></a><a href="https://github.com/dTmC0945/C-MCI-LaTeX-Class-mcidoc/tree/main" title="mcidoc LaTeX Standard"><i class="fa-regular fa-file-lines" style="font-size:20px"></i></a></div><hr/><span class="chapterToc"><span class="number"></span><span class="title"><a href="index.html#x2-10000">Entry Point</a></span></span><span class="chapterToc"><span class="number">1</span><span class="title"><a href="MagneticCircuitsandMaterials.html#x3-20001">Magnetic Circuits and Materials</a></span></span><span class="sectionToc"><span class="number">1.1</span><span class="title"><a href="#x4-30001.1">An Overview on Magnetic Circuits</a></span></span><span class="subsectionToc"><span class="number">1.1.1</span><span class="title"><a href="#x4-40001.1.1">Maxwell’s
-Equations</a></span></span><span class="sectionToc"><span class="number">1.2</span><span class="title"><a href="FluxLinkageInductanceandEnergy.html#x5-50001.2">Flux Linkage, Inductance, and Energy</a></span></span><span class="sectionToc"><span class="number">1.3</span><span class="title"><a href="MagneticMaterialProperties.html#x6-60001.3">Magnetic Material
-Properties</a></span></span><span class="subsectionToc"><span class="number">1.3.1</span><span class="title"><a href="MagneticMaterialProperties.html#x6-70001.3.1">Ferromagnetic Materials</a></span></span><span class="sectionToc"><span class="number">1.4</span><span class="title"><a href="ACExcitation.html#x7-80001.4">AC Excitation</a></span></span><span class="chapterToc"><span class="number">2</span><span class="title"><a href="Transformers.html#x8-110002">Transformers</a></span></span><span class="sectionToc"><span class="number">2.1</span><span class="title"><a href="TheStationaryElectricMachine.html#x9-120002.1">The
+<span class="header-chapter">Magnetic Circuits and Materials</span></div></div><div class="toc"><pagefind-modal-trigger></pagefind-modal-trigger><pagefind-modal></pagefind-modal><div class="toc-links"><a href="https://github.com/dTmC0945" title="Lecturer GitHub Repo"><i class="fab fa-github" style="font-size:20px"></i></a><a href="https://scholar.google.com/citations?view_op=list_works\&amp;hl=en\&amp;user=lxQGADMAAAAJ" title="Lecturer Google Scholar Page"><i class="fa-brands fa-google-scholar" style="font-size:20px"></i></a><a href="https://www.researchgate.net/profile/Daniel-Mcguiness-2" title="Lecturer ResearchGate Account"><i class="fa-brands fa-researchgate" style="font-size:20px"></i></a><a href="https://dtmc0945.github.io/Th-MCI-Thesis-Topics/" title="Lecturer Thesis Ideas for B.Sc and M.Sc"><i class="fa-solid fa-book" style="font-size:20px"></i></a><a href="https://github.com/dTmC0945/C-MCI-LaTeX-Class-mcidoc/tree/main" title="mcidoc LaTeX Standard"><i class="fa-regular fa-file-lines" style="font-size:20px"></i></a></div><hr/><span class="chapterToc"><span class="number"></span><span class="title"><a href="index.html#x2-10000">Entry Point</a></span></span><span class="chapterToc"><span class="number">1</span><span class="title"><a href="MagneticCircuitsandMaterials.html#x3-20001">Magnetic  Circuits  and  Materials</a></span></span><span class="sectionToc"><span class="number">1.1</span><span class="title"><a href="#x4-30001.1">An  Overview  on  Magnetic
+Circuits</a></span></span><span class="subsectionToc"><span class="number">1.1.1</span><span class="title"><a href="#x4-40001.1.1">Maxwell’s Equations</a></span></span><span class="sectionToc"><span class="number">1.2</span><span class="title"><a href="FluxLinkageInductanceandEnergy.html#x5-50001.2">Flux Linkage, Inductance, and Energy</a></span></span><span class="sectionToc"><span class="number">1.3</span><span class="title"><a href="MagneticMaterialProperties.html#x6-60001.3">Magnetic
+Material Properties</a></span></span><span class="subsectionToc"><span class="number">1.3.1</span><span class="title"><a href="MagneticMaterialProperties.html#x6-70001.3.1">Ferromagnetic Materials</a></span></span><span class="sectionToc"><span class="number">1.4</span><span class="title"><a href="ACExcitation.html#x7-80001.4">AC Excitation</a></span></span><span class="chapterToc"><span class="number">2</span><span class="title"><a href="Transformers.html#x8-110002">Transformers</a></span></span><span class="sectionToc"><span class="number">2.1</span><span class="title"><a href="TheStationaryElectricMachine.html#x9-120002.1">The
 Stationary Electric Machine</a></span></span><span class="subsectionToc"><span class="number">2.1.1</span><span class="title"><a href="TheStationaryElectricMachine.html#x9-130002.1.1">An Overview of Transformers</a></span></span><span class="sectionToc"><span class="number">2.2</span><span class="title"><a href="AMathematicalModeloftheTransformer.html#x10-140002.2">A Mathematical
 Model of the Transformer</a></span></span><span class="subsectionToc"><span class="number">2.2.1</span><span class="title"><a href="AMathematicalModeloftheTransformer.html#x10-150002.2.1">Transformers under No-Load Conditions</a></span></span><span class="subsectionToc"><span class="number">2.2.2</span><span class="title"><a href="AMathematicalModeloftheTransformer.html#x10-160002.2.2">The Effect
 of Secondary Current on an Ideal Transformer</a></span></span><span class="subsectionToc"><span class="number">2.2.3</span><span class="title"><a href="AMathematicalModeloftheTransformer.html#x10-170002.2.3">Reactances and Types of Equivalent
@@ -41,46 +40,39 @@ Circuits</a></span></span><span class="sectionToc"><span class="number">2.3</spa
 Test</a></span></span><span class="sectionToc"><span class="number">2.4</span><span class="title"><a href="TransformersintheWild.html#x12-220002.4">Transformers in the Wild</a></span></span><span class="subsectionToc"><span class="number">2.4.1</span><span class="title"><a href="TransformersintheWild.html#x12-230002.4.1">Auto and Multiwinding Transformers</a></span></span><span class="subsectionToc"><span class="number">2.4.2</span><span class="title"><a href="TransformersintheWild.html#x12-270002.4.2">Poly-Phase
 Transformers</a></span></span><span class="subsectionToc"><span class="number">2.4.3</span><span class="title"><a href="TransformersintheWild.html#x12-290002.4.3">Voltage and Current Transformers</a></span></span><span class="chapterToc"><span class="number">3</span><span class="title"><a href="ElectromechanicEnergyConversion.html#x13-320003">Electromechanic Energy
 Conversion</a></span></span><span class="sectionToc"><span class="number">3.1</span><span class="title"><a href="ForcesandTorqueunderMagneticField.html#x14-330003.1">Forces and Torque under Magnetic Field</a></span></span><span class="subsectionToc"><span class="number">3.1.1</span><span class="title"><a href="ForcesandTorqueunderMagneticField.html#x14-340003.1.1">The Theory of Energy
-Balance</a></span></span><span class="subsectionToc"><span class="number">3.1.2</span><span class="title"><a href="ForcesandTorqueunderMagneticField.html#x14-360003.1.2">Energy in a Singly Excited Magnetic Circuit</a></span></span><span class="sectionToc"><span class="number">3.2</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-370003.2">Determining Force and
-Torque from Energy</a></span></span><span class="subsectionToc"><span class="number">3.2.1</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-380003.2.1">Linear Motion</a></span></span><span class="subsectionToc"><span class="number">3.2.2</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-390003.2.2">Rotating Motion</a></span></span><span class="subsectionToc"><span class="number">3.2.3</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-400003.2.3">Case Study: Inductance
-of a Solenoid</a></span></span><span class="sectionToc"><span class="number">3.3</span><span class="title"><a href="DeterminingMagneticForceandTorquefromCoEnergy.html#x16-410003.3">Determining Magnetic Force and Torque from Co-Energy</a></span></span><span class="subsectionToc"><span class="number">3.3.1</span><span class="title"><a href="DeterminingMagneticForceandTorquefromCoEnergy.html#x16-420003.3.1">Linear
-Motion</a></span></span><span class="subsectionToc"><span class="number">3.3.2</span><span class="title"><a href="DeterminingMagneticForceandTorquefromCoEnergy.html#x16-430003.3.2">Rotating Motion</a></span></span><span class="sectionToc"><span class="number">3.4</span><span class="title"><a href="MultiplyExcitedMagneticSystems.html#x17-440003.4">Multiply Excited Magnetic Systems</a></span></span><span class="subsectionToc"><span class="number">3.4.1</span><span class="title"><a href="MultiplyExcitedMagneticSystems.html#x17-450003.4.1">Linear
-Motion</a></span></span><span class="chapterToc"><span class="number">4</span><span class="title"><a href="RotatingMagneticFields.html#x18-460004">Rotating Magnetic Fields</a></span></span><span class="sectionToc"><span class="number">4.1</span><span class="title"><a href="FundamentalConcepts.html#x19-470004.1">Fundamental Concepts</a></span></span><span class="subsectionToc"><span class="number">4.1.1</span><span class="title"><a href="FundamentalConcepts.html#x19-480004.1.1">A Look at AC and DC
-Drives</a></span></span><span class="subsectionToc"><span class="number">4.1.2</span><span class="title"><a href="FundamentalConcepts.html#x19-510004.1.2">DC Machines</a></span></span><span class="sectionToc"><span class="number">4.2</span><span class="title"><a href="MMFofDistributedWindings.html#x20-520004.2">MMF of Distributed Windings</a></span></span><span class="subsectionToc"><span class="number">4.2.1</span><span class="title"><a href="MMFofDistributedWindings.html#x20-530004.2.1">AC Machines</a></span></span><span class="sectionToc"><span class="number">4.3</span><span class="title"><a href="MagneticFieldinRotatingMachinery.html#x21-540004.3">Magnetic
-Field in Rotating Machinery</a></span></span><span class="subsectionToc"><span class="number">4.3.1</span><span class="title"><a href="MagneticFieldinRotatingMachinery.html#x21-550004.3.1">Machines with Uniform Air-Gaps</a></span></span><span class="sectionToc"><span class="number">4.4</span><span class="title"><a href="DescribingRotatingMMFWavesinACMachines.html#x22-560004.4">Describing Rotating
-MMF Waves in AC Machines</a></span></span><span class="subsectionToc"><span class="number">4.4.1</span><span class="title"><a href="DescribingRotatingMMFWavesinACMachines.html#x22-570004.4.1">MMF Wave of a Single-Phase Winding</a></span></span><span class="subsectionToc"><span class="number">4.4.2</span><span class="title"><a href="DescribingRotatingMMFWavesinACMachines.html#x22-580004.4.2">MMF
-Wave of a Polyphase Winding</a></span></span><span class="sectionToc"><span class="number">4.5</span><span class="title"><a href="GeneratedVoltage.html#x23-600004.5">Generated Voltage</a></span></span><span class="subsectionToc"><span class="number">4.5.1</span><span class="title"><a href="GeneratedVoltage.html#x23-610004.5.1">AC Machines</a></span></span><span class="sectionToc"><span class="number">4.6</span><span class="title"><a href="TorqueinNonSalientPoleMachines.html#x24-620004.6">Torque
-in Non-Salient-Pole Machines</a></span></span><span class="subsectionToc"><span class="number">4.6.1</span><span class="title"><a href="TorqueinNonSalientPoleMachines.html#x24-630004.6.1">Coupled-Circuit Viewpoint</a></span></span><span class="subsectionToc"><span class="number">4.6.2</span><span class="title"><a href="TorqueinNonSalientPoleMachines.html#x24-640004.6.2">Magnetic Field
-Viewpoint</a></span></span><span class="sectionToc"><span class="number">4.7</span><span class="title"><a href="MaterialLimitations.html#x25-650004.7">Material Limitations</a></span></span><span class="subsectionToc"><span class="number">4.7.1</span><span class="title"><a href="MaterialLimitations.html#x25-660004.7.1">Magnetic Saturation</a></span></span><span class="subsectionToc"><span class="number">4.7.2</span><span class="title"><a href="MaterialLimitations.html#x25-670004.7.2">Leakage Flux</a></span></span><span class="chapterToc"><span class="number">5</span><span class="title"><a href="SynchronousMachines.html#x26-710005">Synchronous
-Machines</a></span></span><span class="sectionToc"><span class="number">5.1</span><span class="title"><a href="SynchronousMachines1.html#x27-720005.1">Synchronous Machines</a></span></span><span class="subsectionToc"><span class="number">5.1.1</span><span class="title"><a href="SynchronousMachines1.html#x27-730005.1.1">Construction</a></span></span><span class="subsectionToc"><span class="number">5.1.2</span><span class="title"><a href="SynchronousMachines1.html#x27-740005.1.2">Excitation</a></span></span><span class="subsectionToc"><span class="number">5.1.3</span><span class="title"><a href="SynchronousMachines1.html#x27-750005.1.3">Parallel
-Operation</a></span></span><span class="subsectionToc"><span class="number">5.1.4</span><span class="title"><a href="SynchronousMachines1.html#x27-760005.1.4">Starting Method</a></span></span><span class="sectionToc"><span class="number">5.2</span><span class="title"><a href="EquivalentCircuits.html#x28-770005.2">Equivalent Circuits</a></span></span><span class="subsectionToc"><span class="number">5.2.1</span><span class="title"><a href="EquivalentCircuits.html#x28-780005.2.1">The Rotor Self-Inductance</a></span></span><span class="subsectionToc"><span class="number">5.2.2</span><span class="title"><a href="EquivalentCircuits.html#x28-790005.2.2">Stator-to-Rotor
+Balance</a></span></span><span class="subsectionToc"><span class="number">3.1.2</span><span class="title"><a href="ForcesandTorqueunderMagneticField.html#x14-360003.1.2">Energy in a Singly Excited Magnetic Circuit</a></span></span><span class="sectionToc"><span class="number">3.2</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-370003.2">Determining Force
+and Torque from Energy</a></span></span><span class="subsectionToc"><span class="number">3.2.1</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-380003.2.1">Linear Motion</a></span></span><span class="subsectionToc"><span class="number">3.2.2</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-390003.2.2">Rotating Motion</a></span></span><span class="subsectionToc"><span class="number">3.2.3</span><span class="title"><a href="DeterminingForceandTorquefromEnergy.html#x15-400003.2.3">Case
+Study: Inductance of a Solenoid</a></span></span><span class="sectionToc"><span class="number">3.3</span><span class="title"><a href="DeterminingMagneticForceandTorquefromCoEnergy.html#x16-410003.3">Determining Magnetic Force and Torque from
+Co-Energy</a></span></span><span class="subsectionToc"><span class="number">3.3.1</span><span class="title"><a href="DeterminingMagneticForceandTorquefromCoEnergy.html#x16-420003.3.1">Linear Motion</a></span></span><span class="subsectionToc"><span class="number">3.3.2</span><span class="title"><a href="DeterminingMagneticForceandTorquefromCoEnergy.html#x16-430003.3.2">Rotating Motion</a></span></span><span class="sectionToc"><span class="number">3.4</span><span class="title"><a href="MultiplyExcitedMagneticSystems.html#x17-440003.4">Multiply Excited Magnetic
+Systems</a></span></span><span class="subsectionToc"><span class="number">3.4.1</span><span class="title"><a href="MultiplyExcitedMagneticSystems.html#x17-450003.4.1">Linear Motion</a></span></span><span class="chapterToc"><span class="number">4</span><span class="title"><a href="RotatingMagneticFields.html#x18-460004">Rotating Magnetic Fields</a></span></span><span class="sectionToc"><span class="number">4.1</span><span class="title"><a href="FundamentalConcepts.html#x19-470004.1">Fundamental Concepts</a></span></span><span class="subsectionToc"><span class="number">4.1.1</span><span class="title"><a href="FundamentalConcepts.html#x19-480004.1.1">A
+Look at AC and DC Drives</a></span></span><span class="subsectionToc"><span class="number">4.1.2</span><span class="title"><a href="FundamentalConcepts.html#x19-510004.1.2">DC Machines</a></span></span><span class="sectionToc"><span class="number">4.2</span><span class="title"><a href="MMFofDistributedWindings.html#x20-520004.2">MMF of Distributed Windings</a></span></span><span class="subsectionToc"><span class="number">4.2.1</span><span class="title"><a href="MMFofDistributedWindings.html#x20-530004.2.1">AC
+Machines</a></span></span><span class="sectionToc"><span class="number">4.3</span><span class="title"><a href="MagneticFieldinRotatingMachinery.html#x21-540004.3">Magnetic Field in Rotating Machinery</a></span></span><span class="subsectionToc"><span class="number">4.3.1</span><span class="title"><a href="MagneticFieldinRotatingMachinery.html#x21-550004.3.1">Machines with Uniform
+Air-Gaps</a></span></span><span class="sectionToc"><span class="number">4.4</span><span class="title"><a href="DescribingRotatingMMFWavesinACMachines.html#x22-560004.4">Describing Rotating MMF Waves in AC Machines</a></span></span><span class="subsectionToc"><span class="number">4.4.1</span><span class="title"><a href="DescribingRotatingMMFWavesinACMachines.html#x22-570004.4.1">MMF Wave
+of a Single-Phase Winding</a></span></span><span class="subsectionToc"><span class="number">4.4.2</span><span class="title"><a href="DescribingRotatingMMFWavesinACMachines.html#x22-580004.4.2">MMF Wave of a Polyphase Winding</a></span></span><span class="sectionToc"><span class="number">4.5</span><span class="title"><a href="GeneratedVoltage.html#x23-600004.5">Generated
+Voltage</a></span></span><span class="subsectionToc"><span class="number">4.5.1</span><span class="title"><a href="GeneratedVoltage.html#x23-610004.5.1">AC Machines</a></span></span><span class="sectionToc"><span class="number">4.6</span><span class="title"><a href="TorqueinNonSalientPoleMachines.html#x24-620004.6">Torque in Non-Salient-Pole Machines</a></span></span><span class="subsectionToc"><span class="number">4.6.1</span><span class="title"><a href="TorqueinNonSalientPoleMachines.html#x24-630004.6.1">Coupled-Circuit
+Viewpoint</a></span></span><span class="subsectionToc"><span class="number">4.6.2</span><span class="title"><a href="TorqueinNonSalientPoleMachines.html#x24-640004.6.2">Magnetic Field Viewpoint</a></span></span><span class="sectionToc"><span class="number">4.7</span><span class="title"><a href="MaterialLimitations.html#x25-650004.7">Material Limitations</a></span></span><span class="subsectionToc"><span class="number">4.7.1</span><span class="title"><a href="MaterialLimitations.html#x25-660004.7.1">Magnetic
+Saturation</a></span></span><span class="subsectionToc"><span class="number">4.7.2</span><span class="title"><a href="MaterialLimitations.html#x25-670004.7.2">Leakage     Flux</a></span></span><span class="chapterToc"><span class="number">5</span><span class="title"><a href="SynchronousMachines.html#x26-710005">Synchronous     Machines</a></span></span><span class="sectionToc"><span class="number">5.1</span><span class="title"><a href="SynchronousMachines1.html#x27-720005.1">Synchronous
+Machines</a></span></span><span class="subsectionToc"><span class="number">5.1.1</span><span class="title"><a href="SynchronousMachines1.html#x27-730005.1.1">Construction</a></span></span><span class="subsectionToc"><span class="number">5.1.2</span><span class="title"><a href="SynchronousMachines1.html#x27-740005.1.2">Excitation</a></span></span><span class="subsectionToc"><span class="number">5.1.3</span><span class="title"><a href="SynchronousMachines1.html#x27-750005.1.3">Parallel Operation</a></span></span><span class="subsectionToc"><span class="number">5.1.4</span><span class="title"><a href="SynchronousMachines1.html#x27-760005.1.4">Starting
+Method</a></span></span><span class="sectionToc"><span class="number">5.2</span><span class="title"><a href="EquivalentCircuits.html#x28-770005.2">Equivalent Circuits</a></span></span><span class="subsectionToc"><span class="number">5.2.1</span><span class="title"><a href="EquivalentCircuits.html#x28-780005.2.1">The Rotor Self-Inductance</a></span></span><span class="subsectionToc"><span class="number">5.2.2</span><span class="title"><a href="EquivalentCircuits.html#x28-790005.2.2">Stator-to-Rotor
 Mutual Inductance</a></span></span><span class="subsectionToc"><span class="number">5.2.3</span><span class="title"><a href="EquivalentCircuits.html#x28-800005.2.3">Synchronous Inductance</a></span></span><span class="subsectionToc"><span class="number">5.2.4</span><span class="title"><a href="EquivalentCircuits.html#x28-820005.2.4">Deriving the Equivalent
 Circuit</a></span></span><span class="sectionToc"><span class="number">5.3</span><span class="title"><a href="OpenandShortCircuitCharacteristics.html#x29-840005.3">Open and Short Circuit Characteristics</a></span></span><span class="subsectionToc"><span class="number">5.3.1</span><span class="title"><a href="OpenandShortCircuitCharacteristics.html#x29-850005.3.1">Open-Circuit Saturation
 and No-Load Rotational Losses</a></span></span><span class="subsectionToc"><span class="number">5.3.2</span><span class="title"><a href="OpenandShortCircuitCharacteristics.html#x29-860005.3.2">Short-Circuit Characteristic and Load
 Loss</a></span></span><span class="sectionToc"><span class="number">5.4</span><span class="title"><a href="SteadyStatePowerAngleCharacteristics.html#x30-870005.4">Steady-State Power-Angle Characteristics</a></span></span><span class="subsectionToc"><span class="number">5.4.1</span><span class="title"><a href="SteadyStatePowerAngleCharacteristics.html#x30-880005.4.1">Describing the Equivalent
 Circuit</a></span></span><span class="subsectionToc"><span class="number">5.4.2</span><span class="title"><a href="SteadyStatePowerAngleCharacteristics.html#x30-890005.4.2">The Power Relation</a></span></span><span class="sectionToc"><span class="number">5.5</span><span class="title"><a href="SteadyStateOperatingCharacteristics.html#x31-900005.5">Steady-State Operating Characteristics</a></span></span><span class="subsectionToc"><span class="number">5.5.1</span><span class="title"><a href="SteadyStateOperatingCharacteristics.html#x31-910005.5.1">Capability
-Curves</a></span></span><span class="subsectionToc"><span class="number">5.5.2</span><span class="title"><a href="SteadyStateOperatingCharacteristics.html#x31-920005.5.2">V-Curves</a></span></span><span class="chapterToc"><span class="number">6</span><span class="title"><a href="InductionMachines.html#x32-940006">Induction Machines</a></span></span><span class="sectionToc"><span class="number">6.1</span><span class="title"><a href="PolyphaseInductionMachines.html#x33-950006.1">Polyphase Induction Machines</a></span></span><span class="subsectionToc"><span class="number">6.1.1</span><span class="title"><a href="PolyphaseInductionMachines.html#x33-960006.1.1">Speed
-Analysis</a></span></span><span class="subsectionToc"><span class="number">6.1.2</span><span class="title"><a href="PolyphaseInductionMachines.html#x33-970006.1.2">Torque Behaviour</a></span></span><span class="subsectionToc"><span class="number">6.1.3</span><span class="title"><a href="PolyphaseInductionMachines.html#x33-980006.1.3">Current and Flux Flow</a></span></span><span class="sectionToc"><span class="number">6.2</span><span class="title"><a href="InductionMachineEquivalentCircuit.html#x34-990006.2">Induction Machine
-Equivalent Circuit</a></span></span><span class="subsectionToc"><span class="number">6.2.1</span><span class="title"><a href="InductionMachineEquivalentCircuit.html#x34-1020006.2.1">Analysing the Equivalent Circuit</a></span></span><span class="subsectionToc"><span class="number">6.2.2</span><span class="title"><a href="InductionMachineEquivalentCircuit.html#x34-1030006.2.2">Determining
-Power and Torque</a></span></span><span class="sectionToc"><span class="number">6.3</span><span class="title"><a href="ParametersTests.html#x35-1040006.3">Parameters Tests</a></span></span><span class="subsectionToc"><span class="number">6.3.1</span><span class="title"><a href="ParametersTests.html#x35-1050006.3.1">No-Load Test</a></span></span><span class="subsectionToc"><span class="number">6.3.2</span><span class="title"><a href="ParametersTests.html#x35-1080006.3.2">Blocked-Rotor
-Test</a></span></span><span class="sectionToc"><span class="number">6.4</span><span class="title"><a href="EffectsofRotorResistance.html#x36-1090006.4">Effects of Rotor Resistance</a></span></span><span class="subsectionToc"><span class="number">6.4.1</span><span class="title"><a href="EffectsofRotorResistance.html#x36-1100006.4.1">Wound-Rotor Machines</a></span></span><span class="subsectionToc"><span class="number">6.4.2</span><span class="title"><a href="EffectsofRotorResistance.html#x36-1110006.4.2">Deep-Bar
-and Double-Squirrel-Cage Rotors</a></span></span><span class="subsectionToc"><span class="number">6.4.3</span><span class="title"><a href="EffectsofRotorResistance.html#x36-1130006.4.3">Motor-Application Considerations and
-Classes</a></span></span><span class="appendixToc"><span class="number">A</span><span class="title"><a href="SIUnit.html#x37-118000A">SI Unit</a></span></span><span class="sectionToc"><span class="number">A.1</span><span class="title"><a href="AnIntroductiontoScientificQuantification.html#x38-119000A.1">An Introduction to Scientific Quantification</a></span></span><span class="subsectionToc"><span class="number">A.1.1</span><span class="title"><a href="AnIntroductiontoScientificQuantification.html#x38-120000A.1.1">A Historical
-Background</a></span></span><span class="subsectionToc"><span class="number">A.1.2</span><span class="title"><a href="AnIntroductiontoScientificQuantification.html#x38-121000A.1.2">Base Units</a></span></span><span class="subsectionToc"><span class="number">A.1.3</span><span class="title"><a href="AnIntroductiontoScientificQuantification.html#x38-124000A.1.3">Decimal Multiples and Sub-multiples of SI
-Units</a></span></span><span class="subsectionToc"><span class="number">A.1.4</span><span class="title"><a href="AnIntroductiontoScientificQuantification.html#x38-127000A.1.4">Expressing the Values of Quantities</a></span></span><span class="appendixToc"><span class="number">B</span><span class="title"><a href="DimensionalAnalysis.html#x39-128000B">Dimensional Analysis</a></span></span><span class="sectionToc"><span class="number">B.1</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-129000B.1">Physical
-Quantities and Equations</a></span></span><span class="subsectionToc"><span class="number">B.1.1</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-130000B.1.1">Physical properties</a></span></span><span class="subsectionToc"><span class="number">B.1.2</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-131000B.1.2">Physical Quantities
-and Base Quantities</a></span></span><span class="subsectionToc"><span class="number">B.1.3</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-132000B.1.3">Unit and numerical value</a></span></span><span class="subsectionToc"><span class="number">B.1.4</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-133000B.1.4">Derived quantities,
-dimensions, and dimensionless quantities</a></span></span><span class="subsectionToc"><span class="number">B.1.5</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-134000B.1.5">Physical Equations and Constants,
-Dimensional homogeneity</a></span></span><span class="subsectionToc"><span class="number">B.1.6</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-137000B.1.6">Systems of units</a></span></span><span class="subsectionToc"><span class="number">B.1.7</span><span class="title"><a href="PhysicalQuantitiesandEquations.html#x40-141000B.1.7">Recapitulation</a></span></span><span class="sectionToc"><span class="number">B.2</span><span class="title"><a href="ThePrincipleofDimensionalAnalysis.html#x41-142000B.2">The Principle
-of Dimensional Analysis</a></span></span><span class="subsectionToc"><span class="number">B.2.1</span><span class="title"><a href="ThePrincipleofDimensionalAnalysis.html#x41-143000B.2.1">The steps of dimensional analysis and Buckingham’s
-<math display="inline"><mi>Π</mi></math>-theorem</a></span></span><span class="subsectionToc"><span class="number">B.2.2</span><span class="title"><a href="ThePrincipleofDimensionalAnalysis.html#x41-148000B.2.2">An
-example: Deformation of an elastic ball striking a wall</a></span></span><span class="subsectionToc"><span class="number">B.2.3</span><span class="title"><a href="ThePrincipleofDimensionalAnalysis.html#x41-153000B.2.3">On the Utility and Difficulties
-of Dimensional Analysis</a></span></span><span class="subsectionToc"><span class="number">B.2.4</span><span class="title"><a href="ThePrincipleofDimensionalAnalysis.html#x41-163000B.2.4">When Independent Quantities Have Fixed Values</a></span></span>
-<div class="nav-footer"><div class="nav-footer-left"><span class="nav-footer-lecture">D. T. McGuiness, PhD</span> ˙<span class="nav-footer-webBook"><b>Last Updated:</b> 29.9.2026, at 14:47.</span></div></div><p class="nav-comments">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </p></div></nav>
+Curves</a></span></span><span class="subsectionToc"><span class="number">5.5.2</span><span class="title"><a href="SteadyStateOperatingCharacteristics.html#x31-920005.5.2">V-Curves</a></span></span><span class="sectionToc"><span class="number">5.6</span><span class="title"><a href="AStudyindqAxisTheory.html#x32-940005.6">A Study in dq-Axis Theory</a></span></span><span class="subsectionToc"><span class="number">5.6.1</span><span class="title"><a href="AStudyindqAxisTheory.html#x32-950005.6.1">FLux and MMF Waves</a></span></span><span class="subsectionToc"><span class="number">5.6.2</span><span class="title"><a href="AStudyindqAxisTheory.html#x32-980005.6.2">Phasor
+Diagrams for Salient-Pole Machines</a></span></span><span class="subsectionToc"><span class="number">5.6.3</span><span class="title"><a href="AStudyindqAxisTheory.html#x32-990005.6.3">Power Angle Characteristics</a></span></span><span class="sectionToc"><span class="number">5.7</span><span class="title"><a href="PermanentMagnetACMachines.html#x33-1000005.7">Permanent Magnet
+AC Machines</a></span></span><span class="subsectionToc"><span class="number">5.7.1</span><span class="title"><a href="PermanentMagnetACMachines.html#x33-1010005.7.1">Merits and Demerits</a></span></span><span class="subsectionToc"><span class="number">5.7.2</span><span class="title"><a href="PermanentMagnetACMachines.html#x33-1020005.7.2">Case Study: A Machine with Permanent
+Magnets</a></span></span><span class="subsectionToc"><span class="number">5.7.3</span><span class="title"><a href="PermanentMagnetACMachines.html#x33-1040005.7.3">Interior Magnet Design</a></span></span><span class="subsectionToc"><span class="number">5.7.4</span><span class="title"><a href="PermanentMagnetACMachines.html#x33-1050005.7.4">Applications</a></span></span><span class="chapterToc"><span class="number">6</span><span class="title"><a href="InductionMachines.html#x34-1060006">Induction Machines</a></span></span><span class="sectionToc"><span class="number">6.1</span><span class="title"><a href="PolyphaseInductionMachines.html#x35-1070006.1">Polyphase
+Induction Machines</a></span></span><span class="subsectionToc"><span class="number">6.1.1</span><span class="title"><a href="PolyphaseInductionMachines.html#x35-1080006.1.1">Speed Analysis</a></span></span><span class="subsectionToc"><span class="number">6.1.2</span><span class="title"><a href="PolyphaseInductionMachines.html#x35-1090006.1.2">Torque Behaviour</a></span></span><span class="subsectionToc"><span class="number">6.1.3</span><span class="title"><a href="PolyphaseInductionMachines.html#x35-1100006.1.3">Current and
+Flux Flow</a></span></span><span class="sectionToc"><span class="number">6.2</span><span class="title"><a href="InductionMachineEquivalentCircuit.html#x36-1110006.2">Induction Machine Equivalent Circuit</a></span></span><span class="subsectionToc"><span class="number">6.2.1</span><span class="title"><a href="InductionMachineEquivalentCircuit.html#x36-1140006.2.1">Analysing the Equivalent
+Circuit</a></span></span><span class="subsectionToc"><span class="number">6.2.2</span><span class="title"><a href="InductionMachineEquivalentCircuit.html#x36-1150006.2.2">Determining Power and Torque</a></span></span><span class="sectionToc"><span class="number">6.3</span><span class="title"><a href="ParametersTests.html#x37-1160006.3">Parameters Tests</a></span></span><span class="subsectionToc"><span class="number">6.3.1</span><span class="title"><a href="ParametersTests.html#x37-1170006.3.1">No-Load
+Test</a></span></span><span class="subsectionToc"><span class="number">6.3.2</span><span class="title"><a href="ParametersTests.html#x37-1200006.3.2">Blocked-Rotor Test</a></span></span><span class="sectionToc"><span class="number">6.4</span><span class="title"><a href="EffectsofRotorResistance.html#x38-1210006.4">Effects of Rotor Resistance</a></span></span><span class="subsectionToc"><span class="number">6.4.1</span><span class="title"><a href="EffectsofRotorResistance.html#x38-1220006.4.1">Wound-Rotor
+Machines</a></span></span><span class="subsectionToc"><span class="number">6.4.2</span><span class="title"><a href="EffectsofRotorResistance.html#x38-1230006.4.2">Deep-Bar and Double-Squirrel-Cage Rotors</a></span></span><span class="subsectionToc"><span class="number">6.4.3</span><span class="title"><a href="EffectsofRotorResistance.html#x38-1250006.4.3">Motor-Application
+Considerations and Classes</a></span></span>
+<div class="nav-footer"><div class="nav-footer-left"><span class="nav-footer-lecture">D. T. McGuiness, PhD</span>
+<span class="nav-footer-webBook"><b>Last Updated:</b> 16.11.2026, at 20:22.</span></div></div><p class="nav-comments">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </p></div></nav>
 <article class="chapter">
-<nav class="crosslinks-top"> <span class="nav-button"><i class="fa-solid fa-caret-right"></i><a class="nav-link" href="FluxLinkageInductanceandEnergy.html">Flux Linkage, Inductance, and Energy</a></span><span class="nav-button"><i class="fa-solid fa-caret-left"></i><a class="nav-link" href="MagneticCircuitsandMaterials.html">Chapter: Magnetic
-Circuits and Materials</a></span><span class="nav-button"><i class="fa-solid fa-caret-up"></i><a class="nav-link" href="MagneticCircuitsandMaterials.html#AnOverviewonMagneticCircuits.html">Chapter: Magnetic
-Circuits and Materials</a></span><span class="nav-button">
+<nav class="crosslinks-top"> <span class="nav-button"><i class="fa-solid fa-caret-right"></i><a class="nav-link" href="FluxLinkageInductanceandEnergy.html">Flux Linkage, Inductance, and Energy</a></span><span class="nav-button"><i class="fa-solid fa-caret-left"></i><a class="nav-link" href="MagneticCircuitsandMaterials.html">Chapter: Magnetic Circuits and Materials</a></span><span class="nav-button"><i class="fa-solid fa-caret-up"></i><a class="nav-link" href="MagneticCircuitsandMaterials.html#AnOverviewonMagneticCircuits.html">Chapter: Magnetic Circuits and Materials</a></span><span class="nav-button">
 <a href="index.html" rel="index" title="Visit Entry Point">
 <i class="fa-solid fa-table-list">
 </i>
@@ -90,18 +82,18 @@ Circuits and Materials</a></span><span class="nav-button">
 <i class="fa-brands fa-git-alt"></i>
 <span class="nav-info">Visit Material GitHub Repo</span>
 </a></span></nav>
-<div class="section-header"> <h3 id="header-section-1.1"> <a class="pdf-icon" href="DriveTechnologyLectureBook.pdf#section.1.1"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a> <span class="number">1.1</span> <span class="title"> <a id="x4-30001.1"></a>An Overview on
-Magnetic Circuits</span></h3></div>
+<div class="section-header"><h3 id="header-section-1.1"><span class="number">1.1</span><a class="pdf-icon" href="DriveTechnologyLectureBook.pdf#section.1.1"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x4-30001.1"></a>An Overview on Magnetic
+Circuits</span></h3></div>
 <p class="noindent">In this chapter we will develop the necessary tools for analysing of magnetic field systems and will
 provide a brief introduction to the properties of practical magnetic materials.
 </p>
-<p class="noindent"><div class="subsection-header"> <h4 id="header-subsection-1.1.1"> <a class="pdf-icon" href="DriveTechnologyLectureBook.pdf#subsection.1.1.1"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="number">1.1.1</span> <span class="title"> <a id="x4-40001.1.1"></a>Maxwell’s Equations</span></h4></div>
-</p><p class="noindent">The complete, detailed solution for magnetic fields in most situations of practical engineering interest
-involves the solution of <i>Maxwell’s equations</i><span class="margin-block"> <span class="margin-comment"><span class="ellipsis">[3]</span>
+<div class="subsection-header"><h4 id="header-subsection-1.1.1"><span class="number">1.1.1</span><a class="pdf-icon" href="DriveTechnologyLectureBook.pdf#subsection.1.1.1"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x4-40001.1.1"></a>Maxwell’s Equations</span></h4></div>
+<p class="noindent">The complete, detailed solution for magnetic fields in most situations of practical engineering interest
+involves the solution of <i>Maxwell’s equations</i><span class="margin-block"> <span class="margin-comment"><a class="ellipsis" href="#m-ref-3">[3]</a>
 <span class="sidenote">A topic which becomes the center-point in <b>M.Sc
 Electrodynamics</b>.</span></span></span> along with various constitutive relationships which describe material properties.
 While, in practice, <b>exact</b> solutions are often <b>unattainable</b>, various simplifying assumptions allow us
-to have approximate <span class="margin-block">solutions. <span class="margin-comment"><span class="ellipsis">[4]</span>
+to have approximate <span class="margin-block">solutions. <span class="margin-comment"><a class="ellipsis" href="#m-ref-4">[4]</a>
 <span class="sidenote">Although exact analytical solutions cannot be obtained,
 numerical solutions are quite common and have become indispensable tools for analysis and
 design. However, their use contributes little to a fundamental understanding of the principles
@@ -113,7 +105,7 @@ lecture, the frequencies and sizes involved are such that the displacement-curre
 in <i>Maxwell’s equations</i> can be neglected. This term accounts for magnetic fields being produced in
 space by time-varying electric fields and is associated with electromagnetic radiation. Neglecting this
 term results in the magneto-quasistatic form of the relevant Maxwell’s equations which relate magnetic
-fields to the currents which produce them <span class="cite"><span class="cite-show">[†]</span><span class="cite-detail"><a id="x4-4001"></a>Griffiths, D. J. Introduction to electrodynamics
+fields to the currents which produce them <span class="cite"><a class="cite-show" href="#w3-20001">[†-1]</a><span class="cite-detail" id="griffiths2023introduction"> <a id="x4-4001"></a>Griffiths, D. J. Introduction to electrodynamics
 (Cambridge University Press, 2023)</span></span>:
 </p><math display="block"><mtable class="align" columnalign="left" displaystyle="true">
 <mtr><mtd class="align-odd" columnalign="right"><munder class="msub"><mrow><mi>∮</mi>
@@ -145,7 +137,7 @@ is the current density <math display="inline"><mstyle mathvariant="bold"><mi>J</
 <dt class="enumerate-enumitem">
 2. 
 </dt><dd class="enumerate-enumitem"><span> Eq. (<a href="#x4-4003r2">1.2</a>)</span> states that the magnetic flux density (<math display="inline"><mstyle mathvariant="bold"><mi>B</mi></mstyle></math>)
-is <span class="margin-block">conserved. <span class="margin-comment"><span class="ellipsis">[5]</span>
+is <span class="margin-block">conserved. <span class="margin-comment"><a class="ellipsis" href="#m-ref-5">[5]</a>
 <span class="sidenote">i.e., that no net flux enters or leaves a closed surface.</span></span></span></dd></dl>
 <p class="noindent">From these equations we see that the magnetic field quantities can be determined <span class="alert">solely</span> from the
 instantaneous values of the source currents and time variations of the magnetic fields follow directly
@@ -155,7 +147,7 @@ from time variations of the sources.
 flux density (<math display="inline"><mstyle mathvariant="bold"><mi>B</mi></mstyle></math>)
 in a structure of complex geometry is extremely difficult. However, a three-dimensional field problem
 can often be reduced to what is essentially a one dimensional circuit equivalent, giving solutions of
-<b>within acceptable engineering accuracy</b> <span class="cite"><span class="cite-show">[†]</span><span class="cite-detail"><a id="x4-4006"></a>Fitzgerald, A. E., Kingsley, C. &amp; Umans, S. D.
+<b>within acceptable engineering accuracy</b> <span class="cite"><a class="cite-show" href="#w3-20001">[†-2]</a><span class="cite-detail" id="fitzgerald2003electric"> <a id="x4-4006"></a>Fitzgerald, A. E., Kingsley, C. &amp; Umans, S. D.
 Electric machinery (2003)</span></span>.
 </p><p class="noindent">A magnetic circuit consists of a structure composed for the most part of <span class="alert">high-permeability</span>
 (<math display="inline"><mi>μ</mi> <mi>≫</mi> <mn>0</mn></math>)
@@ -166,7 +158,7 @@ an electric circuit.
 <div class="sidenote"> <span class="figure">
 <a id="x4-4007r1"></a>
 <figcaption class="caption"><span class="id">Figure 1.1: </span><span class="content">An example of a magnetic circuit in action. Relays are used in places where a signal needs to be cut-off
-at will. These electromechanical relays use magnetism to control the flow of electricity <span class="cite"><span class="cite-show">[†]</span><span class="cite-detail">Spekking. Delta Electronics
+at will. These electromechanical relays use magnetism to control the flow of electricity <span class="cite"><a class="cite-show" href="#w3-20001">[†-3]</a><span class="cite-detail" id="Spekking2021"> Spekking. Delta Electronics
 DPS-350FB A - board 1 - OEG SDT-SS-112M - case removed 2021</span></span>.                                 </span></figcaption>
 <img alt="PIC" src="figures/Magnetic-Circuits-and-Materials/raster/magnetic-relay.jpg" style=""/>
 </span>
@@ -199,7 +191,7 @@ magnetic flux in a magnetic circuit, and is the work done to move a unit magneti
 (<math display="inline"><mstyle mathvariant="script"><mi>F</mi></mstyle></math>)
 acting on the magnetic circuit.
 </p>
-<div class="knowledge"><div class="knowledge-upper">Knowledge</div><div class="body">
+<div class="block-minor knowledge"><div class="body">
 <p class="noindent">Although <b>Fig.</b> <a href="#x4-4009r2">1.2</a> shows only a single coil, transformers and most rotating machines have at least two
 (<span class="alert">2</span>) windings, and <math display="inline"><mi>N</mi><mi>i</mi></math>
 therefore needs to be replaced by the <span class="alert">algebraic sum</span> of the ampere-turns of all the windings. </p></div></div>
@@ -213,7 +205,7 @@ Therefore </p><table class="equation"><tr><td>
  </mo></mrow><mrow><mstyle mathvariant="script"><mi>S</mi></mstyle></mrow></msub><mstyle mathvariant="bold"><mi>B</mi></mstyle> <mi>·</mi> <mspace class="thinspace" width="0.17em"></mspace><mstyle class="text"><mtext>d</mtext></mstyle><mstyle mathvariant="bold"><mi>a</mi></mstyle>
 </math></td><td class="eq-no">(1.3)</td></tr></table>
 <p class="noindent"></p>
-<p class="noindent">In SI <span class="margin-block"><span class="margin"><span>units, <span class="ellipsis">[6]</span></span><span class="sidenote"><span class="sidenote-image"><img alt="PIC" src="figures/Magnetic-Circuits-and-Materials/raster/siunit.png" style=""/></span><span class="sidenote-text"><span class="ellipsis">[6]</span>The International System of Units, internationally known by the abbreviation SI (from
+<p class="noindent">In SI <span class="margin-block"><span class="margin"><span>units, <a class="ellipsis" href="#m-ref-6">[6]</a></span><span class="sidenote"><a class="copiable-link" href="#m-ref-6" id="m-ref-6"> ¶</a><span class="sidenote-image"><img alt="PIC" src="figures/Magnetic-Circuits-and-Materials/raster/siunit.png" style=""/></span><span class="sidenote-text"><span class="ellipsis">[6]</span>The International System of Units, internationally known by the abbreviation SI (from
 French <i>Système international d’unités</i>), is the modern form of the metric system and the world’s most
 widely used system of measurement. It is the only system of measurement with official status in nearly
 every country in the world, employed in science, technology, industry, and everyday commerce.</span></span></span></span> the unit of
@@ -223,7 +215,7 @@ can see, <span> Eq. (<a href="#x4-4003r2">1.2</a>)</span>  states the net magnet
 integral of <math display="inline"><mstyle mathvariant="bold"><mi>B</mi></mstyle></math>
 over that closed surface, is zero (<span class="alert">0</span>).
 </p>
-<div class="knowledge"><div class="knowledge-upper">Knowledge</div><div class="body">
+<div class="block-minor knowledge"><div class="body">
 <p class="noindent">This is equivalent to saying all flux entering the surface enclosing a volume must leave that
 volume over some other portion of that surface as magnetic flux lines form closed loops.
 </p></div></div>
@@ -274,9 +266,9 @@ magnetic field intensity can be written in magnetic circuit terminology as:
 magnitude</b> of <math display="inline"><mstyle mathvariant="bold"><mi>H</mi></mstyle></math>
 in the core.
 </p>
-<div class="warning"><div class="warning-upper">Warning</div><div class="body">
+<div class="block-minor warning"><div class="body">
 <p class="noindent">The direction of <math display="inline"><msub><mrow><mi>H</mi></mrow><mrow><mstyle class="text"><mtext class="textup" mathvariant="normal">c</mtext></mstyle></mrow></msub></math>
-in the core can be found from the right-hand <span class="margin-block"><span class="margin"><span>rule. <span class="ellipsis">[7]</span></span><span class="sidenote"><span class="sidenote-image"> <img alt="PIC" src="figures/Magnetic-Circuits-and-Materials/figures-8.png" style=""/> </span><span class="sidenote-text"><span class="ellipsis">[7]</span>A mnemonic, used to define the orientation of
+in the core can be found from the right-hand <span class="margin-block"><span class="margin"><span>rule. <a class="ellipsis" href="#m-ref-7">[7]</a></span><span class="sidenote"><a class="copiable-link" href="#m-ref-7" id="m-ref-7"> ¶</a><span class="sidenote-image"> <img alt="PIC" src="figures/Magnetic-Circuits-and-Materials/figures-8.png" style=""/> </span><span class="sidenote-text"><span class="ellipsis">[7]</span>A mnemonic, used to define the orientation of
 axes in three-dimensional space and to determine the direction of the cross product of two vectors, as
 well as to establish the direction of the force on a current-carrying conductor in a magnetic field.</span></span></span></span>
 </p></div></div>
@@ -308,7 +300,7 @@ is known as the <b>magnetic permeability</b>.
 </p><p class="noindent">In SI units, <math display="inline"><mstyle mathvariant="bold"><mi>H</mi></mstyle></math> is
 measured in units of <math display="inline"><mstyle mathvariant="normal"><mi>A</mi></mstyle><mspace class="thinspace" width="0.17em"></mspace><msup><mrow><mstyle mathvariant="normal"><mi>m</mi></mstyle></mrow><mrow><mo class="MathClass-bin" stretchy="false">−</mo><mn>1</mn></mrow></msup></math>,
 <math display="inline"><mstyle mathvariant="bold"><mi>B</mi></mstyle></math> is in
-<math display="inline"><mstyle mathvariant="normal"><mi>W</mi><mi>b</mi></mstyle><mspace class="thinspace" width="0.17em"></mspace><msup><mrow><mstyle mathvariant="normal"><mi>m</mi></mstyle></mrow><mrow><mo class="MathClass-bin" stretchy="false">−</mo><mn>2</mn></mrow></msup></math>, also known as <span class="margin-block"><span class="margin"><span>teslas <span class="ellipsis">[8]</span></span><span class="sidenote"><span class="sidenote-image"><img alt="PIC" src="figures/Magnetic-Circuits-and-Materials/raster/portrait-tesla.jpeg" style=""/></span><span class="sidenote-text"><span class="ellipsis">[8]</span><b>Nikola Tesla</b>
+<math display="inline"><mstyle mathvariant="normal"><mi>W</mi><mi>b</mi></mstyle><mspace class="thinspace" width="0.17em"></mspace><msup><mrow><mstyle mathvariant="normal"><mi>m</mi></mstyle></mrow><mrow><mo class="MathClass-bin" stretchy="false">−</mo><mn>2</mn></mrow></msup></math>, also known as <span class="margin-block"><span class="margin"><span>teslas <a class="ellipsis" href="#m-ref-8">[8]</a></span><span class="sidenote"><a class="copiable-link" href="#m-ref-8" id="m-ref-8"> ¶</a><span class="sidenote-image"><img alt="PIC" src="figures/Magnetic-Circuits-and-Materials/raster/portrait-tesla.jpeg" style=""/></span><span class="sidenote-text"><span class="ellipsis">[8]</span><b>Nikola Tesla</b>
 <i>(1856  - 1943)</i>
 A Serbian-American engineer, futurist, and inventor. He is known for his contributions to the design of the
 modern alternating current (AC) electricity supply system. The SI unit is magnetic flux density is named
@@ -326,7 +318,7 @@ range from <math display="inline"><mn>2</mn><mi>,</mi><mn>0</mn><mn>0</mn><mn>0<
 to <math display="inline"><mn>8</mn><mn>0</mn><mi>,</mi><mn>0</mn><mn>0</mn><mn>0</mn></math> for
 materials used in transformers and rotating machines.
 </p>
-<div class="knowledge"><div class="knowledge-upper">Knowledge</div><div class="body">
+<div class="block-minor knowledge"><div class="body">
 <p class="noindent">For now we will assume <math display="inline"><msub><mrow><mi>μ</mi></mrow><mrow><mstyle class="text"><mtext class="textup" mathvariant="normal">r</mtext></mstyle></mrow></msub></math>
 is a <b>known</b> constant, although it actually varies appreciably with the magnitude of the magnetic flux
 density. </p></div></div>
@@ -380,7 +372,7 @@ and length <math display="inline"><mi>g</mi></math>.</p></li></ul>
 </math></td><td class="eq-no">(1.10)</td></tr></table>
 <p class="noindent"></p>
 <p class="noindent">and using the <b>linear</b> <math display="inline"><mstyle mathvariant="bold"><mi>B</mi></mstyle></math>-<math display="inline"><mstyle mathvariant="bold"><mi>H</mi></mstyle></math>
-<span class="margin-block">relationship <span class="margin-comment"><span class="ellipsis">[9]</span>
+<span class="margin-block">relationship <span class="margin-comment"><a class="ellipsis" href="#m-ref-9">[9]</a>
 <span class="sidenote">This is, again, just an assumption of simplification.</span></span></span> of <span> Eq. (<a href="#x4-4014r7">1.7</a>)</span>  gives </p><table class="equation"><tr><td>
 <math class="equation" display="block">
 <mstyle class="label" id="x4-4018r11"></mstyle>
@@ -404,7 +396,7 @@ is required to produce magnetic field in the core whereas the remainder,
 <math display="inline"><msub><mrow><mi>F</mi></mrow><mrow><mstyle class="text"><mtext class="textup" mathvariant="normal">g</mtext></mstyle></mrow></msub> <mo class="MathClass-rel" stretchy="false">=</mo> <msub><mrow><mi>H</mi></mrow><mrow><mstyle class="text"><mtext class="textup" mathvariant="normal">g</mtext></mstyle></mrow></msub><mi>g</mi></math>
 produces magnetic field in the air gap.
 </p>
-<div class="warning"><div class="warning-upper">Warning</div><div class="body">
+<div class="block-minor warning"><div class="body">
 <p class="noindent">For practical applications, <math display="inline"><msub><mrow><mi>B</mi></mrow><mrow><mstyle class="text"><mtext class="textup" mathvariant="normal">c</mtext></mstyle></mrow></msub></math>
 and <math display="inline"><msub><mrow><mi>H</mi></mrow><mrow><mstyle class="text"><mtext class="textup" mathvariant="normal">c</mtext></mstyle></mrow></msub></math> are related <b>NOT</b> only
 to constant permeability <math display="inline"><mi>μ</mi></math>.
@@ -416,7 +408,7 @@ relating the <span class="acronym"><span class="acronym-short"><a class="glossar
 magnetic circuit, and is the work done to move a unit magnetic pole.</a></span></span></span> and the flux densities, such as
 that of <span> Eq. (<a href="#x4-4018r11">1.11</a>)</span> .
 </p>
-<div class="knowledge"><div class="knowledge-upper">Knowledge</div><div class="body">
+<div class="block-minor knowledge"><div class="body">
 <p class="noindent">Instead, the specifics of the nonlinear <math display="inline"><msub><mrow><mi>B</mi></mrow><mrow><mstyle class="text"><mtext class="textup" mathvariant="normal">c</mtext></mstyle></mrow></msub> <mo class="MathClass-bin" stretchy="false">−</mo> <msub><mrow><mi>H</mi></mrow><mrow><mstyle class="text"><mtext class="textup" mathvariant="normal">c</mtext></mstyle></mrow></msub></math>
 relation must be used, either graphically or analytically. However, in many cases, the concept of
 constant material permeability gives results of acceptable engineering accuracy and is frequently used.
@@ -434,7 +426,7 @@ constant material permeability gives results of acceptable engineering accuracy 
 <mi>μ</mi></mrow><mrow><mn>0</mn></mrow></msub><msub><mrow><mi>A</mi></mrow><mrow><mstyle class="text"><mtext class="textup" mathvariant="normal">g</mtext></mstyle></mrow></msub></mrow></mfrac> </mrow><mo fence="true" form="postfix">)</mo></mrow>
 </math></td><td class="eq-no">(1.12)</td></tr></table>
 <p class="noindent"></p>
-<p class="noindent">The terms that multiply the flux in <span> Eq. (<a href="#x4-4019r12">1.12</a>)</span> , are known as the <span class="margin-block">reluctance <span class="margin-comment"><span class="ellipsis">[10]</span>
+<p class="noindent">The terms that multiply the flux in <span> Eq. (<a href="#x4-4019r12">1.12</a>)</span> , are known as the <span class="margin-block">reluctance <span class="margin-comment"><a class="ellipsis" href="#m-ref-10">[10]</a>
 <span class="sidenote">A concept
 used in the analysis of magnetic circuits and defined as the ratio of <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:mmf">MMF</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:mmf">Magneto-motive
 Force</a></span><span class="acronym-desc"><a class="glossary" href="#glo:mmf">The magnetic pressure which drives magnetic flux in a magnetic circuit, and
@@ -499,7 +491,7 @@ flux can be found as </p><table class="equation"><tr><td>
 <p class="noindent"></p>
 <p class="noindent">The term which multiplies the <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:mmf">MMF</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:mmf">Magneto-motive Force</a></span><span class="acronym-desc"><a class="glossary" href="#glo:mmf">The magnetic pressure which drives
 magnetic flux in a magnetic circuit, and is the work done to move a unit magnetic pole.</a></span></span></span> is known as the
-<span class="margin-block">permeance <span class="margin-comment"><span class="ellipsis">[11]</span>
+<span class="margin-block">permeance <span class="margin-comment"><a class="ellipsis" href="#m-ref-11">[11]</a>
 <span class="sidenote">The inverse of reluctance and is a measure of the quantity of magnetic flux for a
 number of current-turns. A magnetic circuit almost acts as though the flux is conducted,
 therefore permeance is larger for large cross-sections of a material and smaller for smaller cross
@@ -517,7 +509,7 @@ is the inverse of the reluctance. With that in mind, the total permeance of a ma
 </mrow><mrow><mstyle class="text"><mtext>tot</mtext></mstyle></mrow></msub></mrow></mfrac>
 </math></td><td class="eq-no">(1.19)</td></tr></table>
 <p class="noindent"></p>
-<div class="knowledge"><div class="knowledge-upper">Knowledge</div><div class="body">
+<div class="block-minor knowledge"><div class="body">
 <p class="noindent">As can be seen, <span> Eq. (<a href="#x4-4022r15">1.15</a>)</span>  and <span> Eq. (<a href="#x4-4023r16">1.16</a>)</span>  are analogous to the relationships between the current and
 voltage in an electric circuit. </p></div></div>
 <p class="noindent">This analogy is illustrated in <b>Fig.</b> <a href="#x4-4027r3">1.3</a>. In the figure (a) shows an electric circuit in which a voltage
@@ -543,10 +535,12 @@ simple solutions for the fluxes in magnetic circuits of considerable complexity.
 </figure>
 <p class="noindent">The fraction of the <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:mmf">MMF</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:mmf">Magneto-motive Force</a></span><span class="acronym-desc"><a class="glossary" href="#glo:mmf">The magnetic pressure which drives magnetic flux in a
 magnetic circuit, and is the work done to move a unit magnetic pole.</a></span></span></span> required to drive flux through
-each portion of the magnetic circuit, commonly referred to as the <span class="alert">\gls {mmf} drop</span> across that portion of the magnetic
-circuit, varies in proportion to its <span class="margin-block">reluctance. <span class="margin-comment"><span class="ellipsis">[12]</span>
-<span class="sidenote">This is directly analogous to the voltage drop across a
-resistive element in an electric circuit.</span></span></span>
+each portion of the magnetic circuit, commonly referred to as the <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:mmf">MMF</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:mmf">Magneto-motive Force</a></span><span class="acronym-desc"><a class="glossary" href="#glo:mmf">The
+magnetic pressure which drives magnetic flux in a magnetic circuit, and is the work done to move a
+unit magnetic pole.</a></span></span></span> drop across that portion of the magnetic circuit, varies in proportion to its
+<span class="margin-block">reluctance. <span class="margin-comment"><a class="ellipsis" href="#m-ref-12">[12]</a>
+<span class="sidenote">This is directly analogous to the voltage drop across a resistive element in an electric
+circuit.</span></span></span>
 </p><p class="noindent">Consider the magnetic circuit of <b>Fig.</b> <a href="#x4-4009r2">1.2</a>. From <span> Eq. (<a href="#x4-4020r13">1.13</a>)</span>  we see that high material permeability can
 result in low core reluctance, which can often be made much smaller than that of the air gap. In this
 case, the reluctance of the core can be neglected and the flux can be found from <span> Eq. (<a href="#x4-4023r16">1.16</a>)</span>  in terms of
@@ -564,7 +558,7 @@ the air-gap properties alone: </p><table class="equation"><tr><td>
 <mi>g</mi></mrow></mfrac>
 </math></td><td class="eq-no">(1.20)</td></tr></table>
 <p class="noindent"></p>
-<div class="info-block" id="info-block-1.1"> <a class="copiable-link" href="#info-block-1.1"> ¶</a> <span class="info-upper"> <span class="info-header"> <b>Information 1.<a id="x4-4029r1"></a>1: </b> </span> <span class="info-title"> Understanding the Assumptions </span> </span> <div class="body">
+<dl class="def-block block-major info-block"> <a class="copiable-link" href="#info-block-1.1" id="info-block-1.1"> ¶</a> <dt class="def-line"> <span class="upper"> <span class="header"> <b>Information 1.<a id="x4-4029r1"></a>1: </b> </span> <span class="title"> Understanding the Assumptions </span> </span> <input class="body-button" type="button" value="Show/Hide"/> </dt> <dd class="body">
 <p class="noindent">While we treat permeability as constant here, it is worth remembering that practical magnetic
 materials have permeabilities which are not constant but vary with the flux level. However, from <span> Eq.
 (<a href="#x4-4020r13">1.13</a>)
@@ -572,7 +566,7 @@ materials have permeabilities which are not constant but vary with the flux leve
 will not significantly affect the performance of a magnetic circuit in which the dominant reluctance is
 that of an air gap.
 </p>
-</div></div>
+</dd></dl>
 <p class="noindent">In practical systems, the magnetic field lines “fringe” outward somewhat as they cross the air
 gap. Provided this fringing effect is <b>NOT</b> excessive, the magnetic-circuit concept remains
 applicable. The effect of these fringing fields is to increase the effective cross-sectional area
@@ -584,7 +578,7 @@ effects.
 <div class="section-header">
 <h3 id="header-section-glossary">
 <span class="number">
-<i aria-hidden="true" class="fa fa-list-alt"></i>
+<i class="fa-regular fa-bookmark"></i>
 </span>
 <span class="title">
 <a id="page-glossary"></a>
@@ -598,7 +592,86 @@ effects.
 <dd class="acr-desc"><p>The magnetic pressure which drives
 magnetic flux in a magnetic circuit, and is the work done to move a unit magnetic pole.</p></dd>
 </dl>
-</div><nav class="crosslinks-bottom"><div class="navigation"><span class="nav-button"><a href="FluxLinkageInductanceandEnergy.html"><i class="fa-solid fa-caret-right"></i></a></span><span class="nav-button"><a href="MagneticCircuitsandMaterials.html"><i class="fa-solid fa-caret-left"></i></a></span><span class="nav-button"><a href="MagneticCircuitsandMaterials.html#AnOverviewonMagneticCircuits.html"><i class="fa-solid fa-caret-up"></i></a></span><span class="nav-button">
+</div>
+<div class="section-header">
+<h3 id="header-section-references">
+<span class="number">
+<i class="fa-solid fa-magnifying-glass"></i>
+</span>
+<span class="title">
+<a id="page-glossary"></a>
+            Page References</span>
+</h3>
+</div>
+<div class="cite-block">
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="w3-20001"><span class="acr-short">1.</span><span class="acr-long"></span></dt>
+<dd class="enumerate-enumitem"> Griffiths, D. J. Introduction to electrodynamics (Cambridge University Press, 2023)</dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="w3-20001"><span class="acr-short">2.</span><span class="acr-long"></span></dt>
+<dd class="enumerate-enumitem"> Fitzgerald, A. E., Kingsley, C. &amp; Umans, S. D. Electric machinery (2003)</dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="w3-20001"><span class="acr-short">3.</span><span class="acr-long"></span></dt>
+<dd class="enumerate-enumitem"> Spekking. Delta Electronics DPS-350FB A - board 1 - OEG SDT-SS-112M - case removed 2021</dd>
+</dl></div>
+<div class="section-header">
+<h3 id="header-section-references">
+<span class="number">
+<i class="fa-regular fa-note-sticky"></i>
+</span>
+<span class="title">
+<a id="page-glossary"></a>
+                    Page Footnotes</span>
+</h3>
+</div>
+<div class="footnote-block">
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-3"><span class="acr-short">[3].</span></dt>
+<dd class="enumerate-enumitem"><span class="">A topic which becomes the center-point in <b>M.Sc
+Electrodynamics</b>.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-4"><span class="acr-short">[4].</span></dt>
+<dd class="enumerate-enumitem"><span class="">Although exact analytical solutions cannot be obtained,
+numerical solutions are quite common and have become indispensable tools for analysis and
+design. However, their use contributes little to a fundamental understanding of the principles
+and basic performance of electric machines and therefore should be used after learning the
+fundamentals.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-5"><span class="acr-short">[5].</span></dt>
+<dd class="enumerate-enumitem"><span class="">i.e., that no net flux enters or leaves a closed surface.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-9"><span class="acr-short">[9].</span></dt>
+<dd class="enumerate-enumitem"><span class="">This is, again, just an assumption of simplification.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-10"><span class="acr-short">[10].</span></dt>
+<dd class="enumerate-enumitem"><span class="">A concept
+used in the analysis of magnetic circuits and defined as the ratio of <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:mmf">MMF</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:mmf">Magneto-motive
+Force</a></span><span class="acronym-desc"><a class="glossary" href="#glo:mmf">The magnetic pressure which drives magnetic flux in a magnetic circuit, and
+is the work done to move a unit magnetic pole.</a></span></span></span> to magnetic flux. It represents the
+opposition to magnetic flux, and depends on the geometry and composition of an object.
+It is analogous to electrical resistance in an electrical circuit in that resistance is a measure of
+the opposition to the electric current. The definition of magnetic reluctance is analogous
+to Ohm’s law in this respect. However, magnetic flux passing through a reluctance
+does <b>NOT</b> give rise to dissipation of heat as it does for current through a resistance.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-11"><span class="acr-short">[11].</span></dt>
+<dd class="enumerate-enumitem"><span class="">The inverse of reluctance and is a measure of the quantity of magnetic flux for a
+number of current-turns. A magnetic circuit almost acts as though the flux is conducted,
+therefore permeance is larger for large cross-sections of a material and smaller for smaller cross
+section lengths. This concept is analogous to electrical conductance in the electric circuit.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-12"><span class="acr-short">[12].</span></dt>
+<dd class="enumerate-enumitem"><span class="">This is directly analogous to the voltage drop across a resistive element in an electric
+circuit.</span></dd>
+</dl></div><nav class="crosslinks-bottom"><div class="navigation"><span class="nav-button"><a href="FluxLinkageInductanceandEnergy.html"><i class="fa-solid fa-caret-right"></i></a></span><span class="nav-button"><a href="MagneticCircuitsandMaterials.html"><i class="fa-solid fa-caret-left"></i></a></span><span class="nav-button"><a href="MagneticCircuitsandMaterials.html#AnOverviewonMagneticCircuits.html"><i class="fa-solid fa-caret-up"></i></a></span><span class="nav-button">
 <a href="index.html" rel="index" title="Index">
 <i class="fa-solid fa-table-list">
 </i>
@@ -606,7 +679,7 @@ magnetic flux in a magnetic circuit, and is the work done to move a unit magneti
 <a href="Index.html" rel="index" title="Index">
 <i class="fa-brands fa-git-alt"></i>
 </a></span></div></nav> </p><div class="footer"> <div class="footer-left"><span class="footer-lecture">D. T. McGuiness, PhD</span>
-<span class="footer-webBook"><b>Last Updated:</b> 29.9.2026, at 14:47.</span></div></div><div class="author-notes">
+<span class="footer-webBook"><b>Last Updated:</b> 16.11.2026, at 20:22.</span></div></div><div class="author-notes">
 <span class="note">Authors Note </span>
 <span class="text">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </span>
 </div>
@@ -615,7 +688,7 @@ magnetic flux in a magnetic circuit, and is the work done to move a unit magneti
 <div class="core-line"><div class="core-line-image"><img class="webbook-logo" src="logo/webbook-logo.svg"/></div>
 <div class="current-header">
 <span class="header-pretext">Viewing | </span>
-<span class="header-text">Section 1.1: An Overview on Magnetic Circuits</span>
+<span class="header-text">1.1: An Overview on Magnetic Circuits</span>
 </div>
 <div class="button-group">
 </div>
